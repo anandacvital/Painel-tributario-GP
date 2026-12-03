@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "id": "b-20261203-pl174",
+    "aba": "reforma",
+    "date": "2026-12-03",
+    "title": "PL 174/2026 na Alems: aumento do ICMS modal de 17% para 19%",
+    "summary": "Faz parte do pacote de 26 projetos do governo de MS entregue à Alems. Em 01/12/2026 a Assembleia aprovou outro projeto do pacote, o PL 157/2026 (Refis do ICMS), mas não localizei votação do PL 174/2026: até lá, a alíquota geral segue em 17%. Contribuição sobre benefícios fiscais e benefícios vencendo em 31/12 seguem a confirmar.",
+    "impact": "alto",
+    "segs": [
+      "agro",
+      "frigorifico",
+      "mineracao",
+      "varejo"
+    ],
+    "esfera": "Estadual MS",
+    "status": "Em tramitação",
+    "tipo": "Estadual (MS)",
+    "acao": "Acompanhar a tramitação e levantar quais benefícios de ICMS do Grupo vencem em 31/12.",
+    "fonte": "Alems; imprensa local (Correio do Estado, Midiamax)",
+    "url": "https://www.al.ms.gov.br/",
+    "urlLabel": "Conferir no site da Alems"
+  },
+  {
+    "id": "b-20261202-dec13194",
+    "aba": "reforma",
+    "date": "2026-12-02",
+    "title": "Decreto 13.194/2026 e Resolução CGIBS 23/2026 revisam os regulamentos da CBS e do IBS",
+    "summary": "Confirmado no CGIBS: decreto e resolução de 02/12/2026 ajustam os regulamentos (brindes e doações, correção de documentos fiscais, DeRE, produtor rural, permuta e incorporação, cooperativas, estoque de abertura com memória de cálculo). Por decisão judicial, o prazo de opção das cooperativas termina em 15/12/2026. Segundo o CGIBS, não cria tributo nem amplia a carga.",
+    "impact": "alto",
+    "segs": [
+      "agro",
+      "frigorifico",
+      "imobiliario",
+      "varejo"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Decreto / Resolução",
+    "acao": "Ler o texto no Planalto e no CGIBS e revisar produtor rural, permuta, cooperativas e memória de cálculo do crédito de estoque.",
+    "fonte": "CGIBS (notícia de 02/12/2026)",
+    "url": "https://www.cgibs.gov.br/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica",
+    "urlLabel": "Abrir a notícia no CGIBS"
+  },
+  {
+    "id": "b-20261202-ato9",
+    "aba": "reforma",
+    "date": "2026-12-02",
+    "title": "Ato Conjunto RFB/CGIBS regulamenta o PNCT de 2027: boa-fé sem penalidade até 31/12/2027",
+    "summary": "Confirmado no CGIBS (02/12/2026): o ato regulamenta o Programa Nacional de Conformidade Tributária para 2027 e afasta penalidade por divergência de interpretação de boa-fé nas obrigações acessórias de IBS e CBS. A página não informa o número do ato (o rótulo \"9/2026\" não foi confirmado).",
+    "impact": "medio",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato Conjunto",
+    "acao": "Obter o texto do ato, conferir o número e os requisitos de enquadramento e alinhar o Fiscal.",
+    "fonte": "CGIBS (notícia de 02/12/2026)",
+    "url": "https://www.cgibs.gov.br/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+    "urlLabel": "Abrir a notícia no CGIBS"
+  },
+  {
+    "id": "b-20261202-atc13",
+    "aba": "reforma",
+    "date": "2026-12-02",
+    "title": "Ato Técnico Conjunto 13/2026 aprova a versão 1.4.0 da documentação técnica da DeRE",
+    "summary": "Confirmado no CGIBS: Ato Técnico Conjunto nº 13, de 30/11/2026, com a DeRE v1.4.0 (a página cita 02/12 e 03/12 como data de publicação). Não localizei a data de produção de 14/12 nem a NT 2026.006; a página cita 15/12/2026 para a primeira entrega dos eventos de novembro.",
+    "impact": "medio",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato Técnico",
+    "acao": "Atualizar o leiaute da DeRE no ERP conforme a v1.4.0 e conferir o prazo de 15/12.",
+    "fonte": "CGIBS e Receita Federal",
+    "url": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+    "urlLabel": "Abrir a notícia no CGIBS"
+  },
+  {
+    "id": "b-20261111-plp",
+    "aba": "reforma",
+    "date": "2026-11-11",
+    "title": "Receita anuncia projeto de lei complementar para a transição do recolhimento da CBS",
+    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar.",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "A confirmar",
+    "tipo": "Projeto de lei",
+    "acao": "Não planejar o fluxo de caixa de 2027 contando com essa regra até a aprovação.",
+    "fonte": "Migalhas; Congresso em Foco; Folha de Pernambuco",
+    "url": "https://www.camara.leg.br/",
+    "urlLabel": "Conferir a tramitação na Câmara"
+  },
+  {
+    "id": "e-20261104-selic",
+    "aba": "economia",
+    "date": "2026-11-04",
+    "title": "Copom mantém a Selic em 13,75% e interrompe os cortes",
+    "summary": "A imprensa informa que a reunião de 3 e 4/11 manteve a taxa por unanimidade, após cinco cortes seguidos; a ata saiu em 10/11. Próxima decisão em 09/12/2026. A série 432 do BCB devolveu 13,75 com data 09/12/2026, posterior a hoje, então não usei como confirmação; o comunicado não foi aberto.",
+    "impact": "medio",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Nacional",
+    "status": "A confirmar",
+    "tipo": "Juros",
+    "acao": "Rever o custo dos financiamentos e das aplicações do caixa depois da decisão de 09/12.",
+    "fonte": "Imprensa (Metrópoles, O Liberal, Folha de Pernambuco); comunicado do BCB não conferido",
+    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros",
+    "urlLabel": "Conferir no Banco Central"
+  },
+  {
+    "id": "b-20261019-stf",
+    "aba": "reforma",
+    "date": "2026-10-19",
+    "title": "STF (Tema 1.348): imunidade de ITBI na integralização de capital com imóveis",
+    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem.",
+    "impact": "info",
+    "segs": [
+      "holdings"
+    ],
+    "esfera": "Judiciário",
+    "status": "A confirmar",
+    "tipo": "STF",
+    "acao": "Confirmar a publicação do acórdão e eventual modulação antes de pedir restituição.",
+    "fonte": "Machado Meyer; Capital Aberto; Istoé Dinheiro (acórdão não localizado)",
+    "url": "https://portal.stf.jus.br/",
+    "urlLabel": "Conferir no STF"
+  }
+]
