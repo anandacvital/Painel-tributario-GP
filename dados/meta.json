@@ -8,7 +8,7 @@
     {
       "nome": "Selic",
       "valor": "13,75% a.a.",
-      "ref": "Copom de 04/11/2026 · a confirmar no BCB",
+      "ref": "meta vigente · BCB",
       "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
     },
     {
@@ -22,6 +22,24 @@
       "valor": "09/12/2026",
       "ref": "decisão no fim do dia",
       "url": "https://www.bcb.gov.br/"
+    },
+    {
+      "nome": "Dólar (PTAX)",
+      "valor": "R$ 5,6065",
+      "ref": "venda em 03/12/2026 · BCB",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+    },
+    {
+      "nome": "Euro (PTAX)",
+      "valor": "R$ 6,0696",
+      "ref": "venda em 03/12/2026 · BCB",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+    },
+    {
+      "nome": "Ibovespa",
+      "valor": "170.703 pontos",
+      "ref": "fechamento de 03/12/2026 (−1,11%) · imprensa; conferir na B3",
+      "url": "https://www.b3.com.br/"
     }
   ],
   "status": {

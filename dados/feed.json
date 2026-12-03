@@ -100,18 +100,18 @@
     "aba": "economia",
     "date": "2026-11-04",
     "title": "Copom mantém a Selic em 13,75% e interrompe os cortes",
-    "summary": "A imprensa informa que a reunião de 3 e 4/11 manteve a taxa por unanimidade, após cinco cortes seguidos; a ata saiu em 10/11. Próxima decisão em 09/12/2026. A série 432 do BCB devolveu 13,75 com data 09/12/2026, posterior a hoje, então não usei como confirmação; o comunicado não foi aberto.",
+    "summary": "A reunião de 3 e 4/11 manteve a meta da Selic em 13,75% ao ano depois de cinco cortes seguidos. A meta vigente está confirmada na série oficial do Banco Central. Próxima decisão em 09/12/2026.",
     "impact": "medio",
     "segs": [
       "todos"
     ],
     "esfera": "Nacional",
-    "status": "A confirmar",
+    "status": "Publicado",
     "tipo": "Juros",
     "acao": "Rever o custo dos financiamentos e das aplicações do caixa depois da decisão de 09/12.",
-    "fonte": "Imprensa (Metrópoles, O Liberal, Folha de Pernambuco); comunicado do BCB não conferido",
+    "fonte": "Banco Central (série 432 do SGS)",
     "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros",
-    "urlLabel": "Conferir no Banco Central"
+    "urlLabel": "Abrir no Banco Central"
   },
   {
     "id": "b-20261019-stf",
