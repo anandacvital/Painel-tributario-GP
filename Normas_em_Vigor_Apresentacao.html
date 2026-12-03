@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Normas em vigor — Reforma Tributária do Consumo</title>
+<style>
+  :root { --azul:#1F4E79; --azul-medio:#2E75B6; --azul-claro:#DEEAF6; --azul-suave:#F3F8FC; --cinza:#595959; --alerta:#C55A11; --alerta-claro:#FBE3D2; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, Helvetica, sans-serif; color:#1b1b1b; background:#f5f8fb; line-height:1.5; }
+  header { background:var(--azul); color:#fff; padding:24px 28px; }
+  header h1 { margin:0 0 4px; font-size:24px; }
+  header p { margin:0; font-size:14px; opacity:.9; }
+  .barra { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:12px 28px; background:#fff; border-bottom:1px solid #d5e3f0; position:sticky; top:0; z-index:5; }
+  .barra button { font:inherit; font-size:13px; padding:7px 12px; border:1px solid var(--azul-medio); background:#fff; color:var(--azul); border-radius:6px; cursor:pointer; }
+  .barra button:hover { background:var(--azul-claro); }
+  .barra button.primario { background:var(--azul); color:#fff; border-color:var(--azul); }
+  .barra .status { font-size:13px; color:var(--cinza); margin-left:auto; }
+  .layout { display:grid; grid-template-columns: 260px 1fr; gap:0; min-height:calc(100vh - 140px); }
+  nav { background:#fff; border-right:1px solid #d5e3f0; padding:16px 0; }
+  nav a { display:block; padding:9px 20px; color:var(--azul); text-decoration:none; font-size:14px; border-left:4px solid transparent; }
+  nav a:hover { background:var(--azul-claro); }
+  nav a.ativo { border-left-color:var(--azul-medio); background:var(--azul-claro); font-weight:bold; }
+  nav .fase-t { font-size:12px; text-transform:uppercase; letter-spacing:.5px; color:var(--cinza); padding:14px 20px 4px; }
+  main { padding:24px 28px 60px; }
+  .fase { margin:8px 0 14px; }
+  .fase h2 { font-size:20px; color:var(--azul); margin:0 0 4px; }
+  .fase .intro { font-size:14px; color:var(--cinza); margin:0 0 12px; }
+  .card { background:#fff; border:1px solid #d5e3f0; border-radius:8px; margin-bottom:10px; box-shadow:0 1px 2px rgba(31,78,121,.05); }
+  .card summary { list-style:none; cursor:pointer; padding:14px 18px; display:flex; gap:12px; align-items:center; }
+  .card summary::-webkit-details-marker { display:none; }
+  .card summary::before { content:"▸"; color:var(--azul-medio); font-size:14px; }
+  .card[open] summary::before { content:"▾"; }
+  .card .nome { font-weight:bold; color:var(--azul); font-size:16px; flex:1; }
+  .card .data { font-size:13px; color:var(--cinza); }
+  .tag { font-size:11px; font-weight:bold; padding:2px 8px; border-radius:10px; background:var(--azul-claro); color:var(--azul); white-space:nowrap; }
+  .tag.alerta { background:var(--alerta-claro); color:#7a3206; }
+  .corpo { padding:0 18px 16px 42px; border-top:1px solid #eef3f8; }
+  .corpo p { margin:10px 0 0; font-size:14.5px; }
+  .corpo .rotulo { font-weight:bold; color:var(--azul); }
+  .atencao { margin-top:12px; padding:10px 12px; background:var(--alerta-claro); border-radius:6px; font-size:14px; }
+  .atencao b { color:var(--alerta); }
+  [contenteditable="true"] { outline:none; border-radius:3px; }
+  [contenteditable="true"]:focus { background:#fffbe6; box-shadow:0 0 0 2px #f2e4a2; }
+  .editando [contenteditable="true"] { background:#fffbe6; }
+  .editando .card summary .nome, .editando .card summary .data { cursor:text; }
+  .anexo { margin-top:24px; padding:16px 18px; background:#fff; border:1px dashed var(--azul-medio); border-radius:8px; font-size:14px; }
+  .anexo h3 { margin:0 0 8px; color:var(--azul); font-size:16px; }
+  .anexo ul { margin:0; padding-left:20px; }
+  .anexo li { margin-bottom:4px; }
+  .dica { font-size:12.5px; color:var(--cinza); margin-top:8px; }
+  @media (max-width: 800px) { .layout { grid-template-columns:1fr; } nav { border-right:none; border-bottom:1px solid #d5e3f0; } }
+  @media print {
+    .barra, nav, .dica { display:none !important; }
+    .layout { display:block; }
+    details { display:block; } details > summary { display:block; }
+    .card { break-inside:avoid; }
+    body { background:#fff; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Reforma Tributária do Consumo — Normas em vigor</h1>
+  <p>Fase por fase · situação em 03/12/2026 · Grupo Paraná, Contábil e Fiscal</p>
+</header>
+
+<div class="barra">
+  <button onclick="expandir(true)">Abrir todas</button>
+  <button onclick="expandir(false)">Fechar todas</button>
+  <button id="btnEditar" onclick="alternarEdicao()">Editar texto</button>
+  <button class="primario" onclick="salvar()">Salvar edições</button>
+  <button onclick="restaurar()">Restaurar original</button>
+  <button onclick="imprimir()">Imprimir / PDF</button>
+  <span class="status" id="status">Clique em "Editar texto" para alterar o conteúdo.</span>
+</div>
+
+<div class="layout" id="layout">
+  <nav id="menu"></nav>
+  <main id="principal"></main>
+</div>
+
+<script>
+/* Conteúdo. Cada item traz: fase, nome, data, tag, resumo e atenção. */
+const FASES = [
+  { id: "f1", nome: "1. Desenho constitucional (2019–2023)", intro: "Vigora apenas o texto promulgado como EC 132. As PECs e o PL de 2019–2020 não vigoram como norma." },
+  { id: "f2", nome: "2. Leis complementares (2024–jan/2026)", intro: "Os PLP 68/2024 e 108/2024 viraram leis complementares. Os projetos não vigoram mais." },
+  { id: "f3", nome: "3. Ano-teste e regulamentação (2026)", intro: "Ano de teste: CBS de 0,9% e IBS de 0,1% destacados e compensáveis, sem recolhimento. Regulamentação publicada em ondas ao longo do ano." },
+  { id: "f4", nome: "4. Transição (2027–2033)", intro: "Nenhum marco desta fase está em vigor. Vale só a regra transitória da EC 132 (ADCT)." }
+];
+
+const NORMAS = [
+  { f:"f1", nome:"EC 132/2023 — Emenda Constitucional", data:"20/12/2023", tag:"Vigente",
+    resumo:"Cria o IBS (art. 156-A da CF), a CBS (art. 195, V) e o Imposto Seletivo (art. 153, VIII). Institui o Comitê Gestor do IBS e a não cumulatividade plena. Prevê a extinção gradual de PIS/Cofins, ICMS, ISS e IPI (este último mantido para a Zona Franca de Manaus).",
+    atencao:"A vigência da EC não significa cobrança imediata. A alíquota e o recolhimento entram gradualmente, pelo cronograma de transição (ADCT, arts. 124 a 135)." },
+
+  { f:"f2", nome:"LC 214/2025 — Lei geral do IBS, da CBS e do IS", data:"16/01/2025", tag:"Vigente com vetos",
+    resumo:"Define fato gerador e contribuintes do IBS, da CBS e do IS; base de cálculo e alíquotas; não cumulatividade e créditos; split payment; regimes diferenciados e específicos (agro e imobiliário, entre outros); Simples Nacional; Zona Franca de Manaus; transição. O art. 347 fixa a alíquota da CBS em 2027 como a referência menos 0,1 p.p. O cronograma de 2026–2027 está nos arts. 343 a 353 e a PNCT nos arts. 471-A a 471-C.",
+    atencao:"VET 7/2025: em 17/06/2025 o Congresso derrubou o veto ao art. 26 (fundos de investimento e patrimoniais voltam a ser não contribuintes; promulgação em 02/07/2025). Os demais vetos seguem pendentes e não produzem efeito até a deliberação." },
+
+  { f:"f2", nome:"LC 224/2025 — correlata (incentivos e Lucro Presumido)", data:"26/12/2025", tag:"Vigente",
+    resumo:"Reduz incentivos federais e aumenta os percentuais de presunção do Lucro Presumido.",
+    atencao:"O alcance sobre as empresas do Grupo no Lucro Presumido ainda precisa ser conferido [validar alcance]." },
+
+  { f:"f2", nome:"Lei 15.270/2025 — correlata (reforma da renda)", data:"26/11/2025", tag:"Vigente",
+    resumo:"Isenção do IR até R$ 5 mil por mês; retenção de 10% sobre dividendos acima de R$ 50 mil por mês por empresa; IR mínimo para rendas acima de R$ 600 mil por ano.",
+    atencao:"Não é lei do consumo, mas altera a distribuição de lucros das empresas do Grupo. Validar a vigência de cada dispositivo." },
+
+  { f:"f3", nome:"LC 225/2026 — Código de Defesa do Contribuinte", data:"08/01/2026", tag:"Vigente com vetos",
+    resumo:"Direitos do contribuinte na relação com o fisco (VET 5/2026).",
+    atencao:"" },
+
+  { f:"f3", nome:"LC 227/2026 — CGIBS e processo administrativo do IBS", data:"13/01/2026", tag:"Vigente com vetos",
+    resumo:"Cria o CGIBS. Institui o processo administrativo do IBS e a distribuição da arrecadação. Traz regras gerais do ITCMD. Altera a LC 214, a LC 87 e a LC 123.",
+    atencao:"O capítulo do ITCMD trata de holdings, o que interessa ao Grupo. Os 14 dispositivos vetados (VET 8/2026) não produzem efeito até a deliberação do Congresso." },
+
+  { f:"f3", nome:"LC 236/2026 — Normas gerais do processo administrativo", data:"04/09/2026", tag:"Vigente com vetos",
+    resumo:"Normas gerais do processo administrativo tributário e aduaneiro, que organiza o contencioso (VET 48/2026).",
+    atencao:"" },
+
+  { f:"f3", nome:"MP 1.399/2026 — Imposto Seletivo em 2027", data:"04/11/2026", tag:"Vigente (precária)", alerta:true,
+    resumo:"Define as alíquotas do IS para 2027, atreladas às alíquotas do IPI vigentes, com fatores de conversão. O projeto definitivo tem prazo até 31/05/2027.",
+    atencao:"Em vigor desde a publicação, mas perde eficácia se não for convertida em lei em 120 dias. A Constituição remete a matéria à lei ordinária; há risco de judicialização." },
+
+  { f:"f3", nome:"Decreto 12.955/2026 — Regulamento da CBS", data:"29/04/2026", tag:"Vigente",
+    resumo:"Livro I: normas comuns ao IBS. Livro II: CBS. Livro III: vigência. Alterado pelos Decretos 13.075, 13.133 e 13.194; complementado pelo 13.140.",
+    atencao:"" },
+
+  { f:"f3", nome:"Decreto 13.194/2026 — Revisão do Regulamento da CBS", data:"02/12/2026", tag:"Vigente", alerta:true,
+    resumo:"Trata de substituição de documento com erro, emissão e dispensa, eventos da DeRE, produtor rural e integrado, permuta imobiliária, redutor de ajuste, cooperativas, ZFM/Suframa e memória de cálculo do crédito de estoque.",
+    atencao:"Em vigor na publicação, exceto as regras de importação na ZFM e nos acordos de livre comércio (ALCs). Ler o texto integral antes do fechamento de dezembro." },
+
+  { f:"f3", nome:"Resolução CGIBS 6/2026 — Regulamento do IBS", data:"30/04/2026", tag:"Vigente",
+    resumo:"Estrutura espelhada à do Regulamento da CBS. Alterada pelas Resoluções 13 e 23/2026.",
+    atencao:"" },
+
+  { f:"f3", nome:"Resolução CGIBS 13/2026", data:"22/07/2026", tag:"Vigente",
+    resumo:"Altera o art. 617 do Regulamento do IBS, que trata do início de vigência e dos efeitos.",
+    atencao:"" },
+
+  { f:"f3", nome:"Resolução CGIBS 23/2026", data:"02/12/2026", tag:"Vigente", alerta:true,
+    resumo:"Alteração do Regulamento do IBS espelhada ao Decreto 13.194/2026.",
+    atencao:"Na data de corte ainda não aparecia na página de Resoluções do CGIBS. Conferir o texto oficial." },
+
+  { f:"f3", nome:"Atos Conjuntos RFB/CGIBS em vigor (1, 2, 3, 4, 5, 6 e 7/2026)", data:"dez/2025 a nov/2026", tag:"Vigentes",
+    resumo:"Ato 1/2025: apuração de 2026 informativa, com dispensa de recolhimento se cumpridas as obrigações acessórias. Ato 2/2026: Manual do Split Payment. Ato 3/2026: documentação da DeRE. Ato 4/2026: datas de obrigatoriedade dos DF-e, alterado pelo Ato 7. Ato 5/2026: PNCT para 2026. Ato 6/2026: nanoempreendedor dispensado de CNPJ e DF-e até 31/12/2028. Ato 7/2026: locações e demais serviços em 01/01/2027; plataformas digitais, serviços de ISS, transporte e NF-e ABI em 01/03/2027.",
+    atencao:"Os Atos 8/2026 (produtor rural PF) e 9/2026 (PNCT 2027) foram publicados, mas seus efeitos começam em 2027. Estão no anexo." },
+
+  { f:"f3", nome:"Atos Técnicos Conjuntos (1 a 12) e notas técnicas em uso", data:"jul a nov/2026", tag:"Vigentes",
+    resumo:"NF-e: NT 2025.002 v1.53 (produção desde 16/11/2026), NT 2026.002 (DANFE Simplificado), NT 2026.003, NT 2026.007 (produção desde 16/11/2026) e NT 2026.010 (novo DANFE, produção desde 01/12/2026). NFS-e: NT 004 v2.0 (produção desde 05/01/2026), NT 005, NT 006, NT 007, NT 008 e NT 009 v1.00. Demais DF-e: NT 2025.001, NT 2026.001 e NT 2026.002 (CT-e e demais). DeRE v1.3.0 e Ajuste SINIEF 15/2026.",
+    atencao:"Confirmar no portal a data de produção de cada NT antes de citar. As versões com produção em 14/12/2026 ou em 2027 estão no anexo." },
+
+  { f:"f4", nome:"Transição 2027 a 2033 (ADCT, arts. 124 a 135)", data:"2027–2033", tag:"Regra vigente",
+    resumo:"2027: CBS plena, com alíquota de referência menos 0,1 p.p.; PIS/Cofins extintos; IPI zerado, exceto ZFM; IS começa; IBS de 0,1% (ADCT arts. 125 a 127; LC 214, art. 347). 2028: mesmo modelo. 2029 a 2032: ICMS e ISS reduzidos em 10%, 20%, 30% e 40%, com IBS subindo na mesma proporção (ADCT art. 128). 2033: ICMS e ISS extintos (ADCT art. 129).",
+    atencao:"A alíquota de referência da CBS para 2027 depende de resolução do Senado (prazo 15/12/2026). Sem resolução, vale o número do TCU: 11,3%." }
+];
+
+const ANEXO = [
+  "Ato Conjunto RFB/CGIBS 8/2026: produtor rural PF e transportador autônomo dispensados de CNPJ de 01/01/2027 a 31/12/2028.",
+  "Ato Conjunto RFB/CGIBS 9/2026: PNCT para 2027, sem multa por divergência de interpretação com boa-fé, até 31/12/2027.",
+  "ATC 13/2026 e NTs com produção em 14/12/2026 (NT 2026.004, 2026.005, 2026.006, NF-e ABI, NFS-e NT 009 v1.02, DeRE v1.4.0).",
+  "NT 2026.008 (valor líquido): rejeição sem ICMS previsto a partir de 01/03/2027.",
+  "Não vigoram: PEC 45, PEC 110 (prejudicada), PL 3.887/2020, PLP 42/2026, PLP de transição da CBS (anunciado em 11/11/2026) e projeto do IS (prazo 31/05/2027).",
+  "Pendente: Resolução do Senado sobre a alíquota da CBS 2027 (CAE; prazo 15/12/2026)."
+];
+
+const ESTADO_KEY = "normas_vigentes_edicoes_v1";
+let editando = false;
+
+function esc(s) { return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+function renderizar() {
+  const menu = document.getElementById("menu");
+  const princ = document.getElementById("principal");
+  menu.innerHTML = "";
+  princ.innerHTML = "";
+  FASES.forEach(f => {
+    const a = document.createElement("a");
+    a.href = "#" + f.id; a.textContent = f.nome; a.className = "";
+    menu.appendChild(a);
+    const sec = document.createElement("section");
+    sec.className = "fase"; sec.id = f.id;
+    sec.innerHTML = `<h2 contenteditable="true" data-k="${f.id}-nome">${esc(f.nome)}</h2><p class="intro" contenteditable="true" data-k="${f.id}-intro">${esc(f.intro)}</p>`;
+    NORMAS.filter(n => n.f === f.id).forEach((n, i) => {
+      const k = f.id + "-" + i;
+      const det = document.createElement("details");
+      det.className = "card";
+      det.innerHTML = `
+        <summary>
+          <span class="nome" contenteditable="true" data-k="${k}-nome">${esc(n.nome)}</span>
+          <span class="data" contenteditable="true" data-k="${k}-data">${esc(n.data)}</span>
+          <span class="tag ${n.alerta ? "alerta" : ""}" contenteditable="true" data-k="${k}-tag">${esc(n.tag)}</span>
+        </summary>
+        <div class="corpo">
+          <p><span class="rotulo">O que estabelece: </span><span contenteditable="true" data-k="${k}-resumo">${esc(n.resumo)}</span></p>
+          ${n.atencao ? `<div class="atencao"><b>Atenção: </b><span contenteditable="true" data-k="${k}-atencao">${esc(n.atencao)}</span></div>` : `<div class="atencao" style="display:none" data-vazio="1"><b>Atenção: </b><span contenteditable="true" data-k="${k}-atencao"></span></div>`}
+        </div>`;
+      sec.appendChild(det);
+    });
+    princ.appendChild(sec);
+  });
+  const anexo = document.createElement("div");
+  anexo.className = "anexo";
+  anexo.innerHTML = `<h3>Anexo: fora do corpo, para acompanhamento</h3><ul>${ANEXO.map((t,i)=>`<li contenteditable="true" data-k="anexo-${i}">${esc(t)}</li>`).join("")}</ul><p class="dica">Este material organiza a situação normativa para estudo. Não substitui a análise do texto integral nem a validação de quem assina as obrigações do Grupo.</p>`;
+  princ.appendChild(anexo);
+  aplicarEdicoesSalvas();
+  ativarEdicao();
+  observarMenu();
+}
+
+/* Edições ficam no navegador de quem edita (localStorage). */
+function coletar() {
+  const dados = {};
+  document.querySelectorAll("[data-k]").forEach(el => { dados[el.dataset.k] = el.innerHTML; });
+  return dados;
+}
+function aplicarEdicoesSalvas() {
+  let salvo = null;
+  try { salvo = JSON.parse(localStorage.getItem(ESTADO_KEY) || "null"); } catch (e) { salvo = null; }
+  if (!salvo) return;
+  document.querySelectorAll("[data-k]").forEach(el => {
+    if (salvo[el.dataset.k] !== undefined) el.innerHTML = salvo[el.dataset.k];
+  });
+}
+function salvar() {
+  try {
+    localStorage.setItem(ESTADO_KEY, JSON.stringify(coletar()));
+    mostrarStatus("Edições salvas neste navegador.");
+  } catch (e) {
+    mostrarStatus("Não foi possível salvar aqui. Use Imprimir / PDF para guardar.");
+  }
+}
+let restaurarArmado = false;
+function restaurar() {
+  /* Sem caixa de diálogo: o primeiro clique arma, o segundo confirma. */
+  if (!restaurarArmado) {
+    restaurarArmado = true;
+    mostrarStatus("Clique de novo em Restaurar original para desfazer todas as edições.");
+    setTimeout(() => { restaurarArmado = false; }, 6000);
+    return;
+  }
+  restaurarArmado = false;
+  try { localStorage.removeItem(ESTADO_KEY); } catch (e) {}
+  editando = false;
+  document.body.classList.remove("editando");
+  document.getElementById("btnEditar").textContent = "Editar texto";
+  renderizar();
+  mostrarStatus("Texto original restaurado.");
+}
+
+function imprimir() {
+  expandir(true);
+  try {
+    window.print();
+    mostrarStatus("Use Salvar como PDF na janela de impressão.");
+  } catch (e) {
+    mostrarStatus("A impressão foi bloqueada aqui. Abra o arquivo no navegador (fora do visualizador) e use Ctrl+P.");
+  }
+}
+function mostrarStatus(t) { document.getElementById("status").textContent = t; }
+
+function ativarEdicao() {
+  document.querySelectorAll("[contenteditable]").forEach(el => el.setAttribute("contenteditable", editando ? "true" : "false"));
+  document.querySelectorAll("[contenteditable]").forEach(el => { if (!editando) el.setAttribute("contenteditable", "false"); });
+}
+function alternarEdicao() {
+  editando = !editando;
+  document.body.classList.toggle("editando", editando);
+  document.getElementById("btnEditar").textContent = editando ? "Concluir edição" : "Editar texto";
+  document.querySelectorAll("[data-k]").forEach(el => el.setAttribute("contenteditable", editando ? "true" : "false"));
+  mostrarStatus(editando ? "Modo de edição: clique em qualquer texto para alterar. Não esqueça de salvar." : "Edição concluída.");
+  if (editando) {
+    document.querySelectorAll("details.card").forEach(d => { d.open = true; });
+  }
+}
+/* Ao clicar dentro de um texto editável, o cartão não fecha. */
+document.addEventListener("click", e => {
+  if (e.target.closest("[contenteditable='true']")) e.stopPropagation();
+}, true);
+
+function expandir(abrir) {
+  document.querySelectorAll("details.card").forEach(d => d.open = abrir);
+}
+
+/* Destaca o item do menu conforme a rolagem. */
+function observarMenu() {
+  const links = document.querySelectorAll("#menu a");
+  const secs = document.querySelectorAll("section.fase");
+  window.onscroll = () => {
+    let atual = secs[0].id;
+    secs.forEach(s => { if (s.getBoundingClientRect().top < 160) atual = s.id; });
+    links.forEach((a, i) => a.classList.toggle("ativo", FASES[i].id === atual));
+  };
+  window.onscroll();
+}
+
+renderizar();
+</script>
+
+</body>
+</html>

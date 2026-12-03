@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa Mental — Reforma Tributária do Consumo</title>
+<style>
+  :root {
+    --azul: #1F4E79;
+    --azul-medio: #2E75B6;
+    --azul-claro: #DEEAF6;
+    --azul-suave: #F3F8FC;
+    --cinza: #595959;
+    --alerta: #C55A11;
+    --linha: #8FB3D6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1b1b1b;
+    background: #fff;
+  }
+  header {
+    background: var(--azul);
+    color: #fff;
+    padding: 28px 24px 22px;
+  }
+  header h1 { margin: 0 0 4px; font-size: 24px; }
+  header p { margin: 0; font-size: 14px; opacity: 0.9; }
+  .barra {
+    max-width: 1200px;
+    margin: 16px auto 0;
+    padding: 0 24px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .barra button {
+    font: inherit;
+    font-size: 13px;
+    padding: 7px 14px;
+    border: 1px solid var(--azul-medio);
+    background: #fff;
+    color: var(--azul);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .barra button:hover { background: var(--azul-claro); }
+  .barra span { font-size: 13px; color: var(--cinza); margin-left: auto; }
+
+  .mapa {
+    max-width: 1200px;
+    margin: 18px auto 40px;
+    padding: 0 24px;
+    overflow-x: auto;
+  }
+  .tree, .tree ul {
+    list-style: none;
+    margin: 0;
+    padding-left: 34px;
+    position: relative;
+  }
+  .tree > li { padding-left: 0; }
+  .tree > li::before, .tree > li::after { display: none; }
+  .tree li {
+    position: relative;
+    padding: 5px 0 5px 22px;
+  }
+  .tree li::before {
+    content: "";
+    position: absolute;
+    top: 19px; left: 0;
+    width: 22px;
+    border-top: 2px solid var(--linha);
+  }
+  .tree li::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0; left: 0;
+    border-left: 2px solid var(--linha);
+  }
+  .tree li:last-child::after { bottom: auto; height: 19px; }
+
+  .raiz {
+    display: inline-block;
+    background: var(--azul);
+    color: #fff;
+    font-weight: bold;
+    font-size: 17px;
+    padding: 14px 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(31,78,121,0.25);
+  }
+  .no {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.35;
+    cursor: default;
+  }
+  summary {
+    list-style: none;
+    cursor: pointer;
+    display: inline-block;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::before {
+    content: "▸ ";
+    color: var(--azul-medio);
+    font-size: 12px;
+  }
+  details[open] > summary::before { content: "▾ "; }
+
+  .l1 { background: var(--azul-medio); color: #fff; font-weight: bold; font-size: 15px; padding: 8px 14px; }
+  .l2 { background: var(--azul-claro); color: var(--azul); font-weight: bold; border: 1px solid #b8d0ea; }
+  .l3 { background: var(--azul-suave); color: #1b1b1b; border: 1px solid #d5e3f0; }
+  .alerta { background: #fbe3d2; color: #7a3206; border: 1px solid #f1c9a8; }
+  .pend { background: #fff; border: 1px dashed var(--azul-medio); color: var(--azul); }
+  .sub { font-size: 12px; color: var(--cinza); display: block; margin-top: 2px; }
+
+  @media (max-width: 600px) {
+    header h1 { font-size: 20px; }
+    .raiz { font-size: 15px; }
+  }
+  @media print {
+    details { display: block; }
+    details > summary { display: none; }
+    details > * { display: block; }
+    .barra { display: none; }
+    header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mapa mental — Reforma Tributária do Consumo</h1>
+  <p>IBS, CBS e Imposto Seletivo · normas, notas técnicas, cronograma, pendências e impactos no Grupo Paraná · corte em 03/12/2026</p>
+</header>
+
+<div class="barra">
+  <button onclick="setAll(true)">Expandir tudo</button>
+  <button onclick="setAll(false)">Recolher tudo</button>
+  <span>Clique nos ramos para abrir ou fechar.</span>
+</div>
+
+<div class="mapa">
+<ul class="tree">
+<li><span class="raiz">Reforma do Consumo</span>
+<ul>
+
+  <li><details open><summary class="no l1">1. Constituição</summary>
+    <ul>
+      <li><span class="no l3">EC 132/2023 (promulgada 20/12/2023)<span class="sub">IBS art. 156-A · CBS art. 195, V · IS art. 153, VIII</span></span></li>
+      <li><span class="no l3">Transição: ADCT arts. 124 a 135</span></li>
+      <li><span class="no l3">Desenho: PEC 45/2019 e PEC 110/2019</span></li>
+    </ul>
+  </details></li>
+
+  <li><details open><summary class="no l1">2. Leis complementares</summary>
+    <ul>
+      <li><details open><summary class="no l2">LC 214/2025 (lei geral)</summary>
+        <ul>
+          <li><span class="no l3">Núcleo: arts. 1 a 60 (fato gerador, base, créditos)</span></li>
+          <li><span class="no l3">Regimes do agro e imobiliário</span></li>
+          <li><span class="no l3">Split payment e Simples</span></li>
+          <li><span class="no l3">Cronograma 2026–2027: arts. 343 a 353</span></li>
+          <li><span class="no l3">PNCT: arts. 471-A a 471-C</span></li>
+          <li><span class="no pend">VET 7/2025: parte pendente</span></li>
+        </ul>
+      </details></li>
+      <li><details open><summary class="no l2">LC 227/2026</summary>
+        <ul>
+          <li><span class="no l3">Cria o CGIBS e o PAT do IBS</span></li>
+          <li><span class="no l3">Regras gerais do ITCMD (holdings)</span></li>
+          <li><span class="no pend">VET 8/2026: 14 dispositivos</span></li>
+        </ul>
+      </details></li>
+      <li><details open><summary class="no l2">MP 1.399/2026 (IS)</summary>
+        <ul>
+          <li><span class="no l3">Alíquotas do IS para 2027, pelo IPI vigente</span></li>
+          <li><span class="no alerta">Projeto definitivo até 31/05/2027</span></li>
+        </ul>
+      </details></li>
+      <li><details><summary class="no l2">Correlatas</summary>
+        <ul>
+          <li><span class="no l3">Lei 15.270/2025 (IR e dividendos)</span></li>
+          <li><span class="no l3">LC 224/2025 (Lucro Presumido) <span class="sub">validar alcance</span></span></li>
+          <li><span class="no l3">LC 225/2026 (Código de Defesa do Contribuinte)</span></li>
+          <li><span class="no l3">LC 236/2026 (processo administrativo)</span></li>
+        </ul>
+      </details></li>
+    </ul>
+  </details></li>
+
+  <li><details open><summary class="no l1">3. Regulamentos</summary>
+    <ul>
+      <li><span class="no l3">Decreto 12.955/2026 (CBS, 29/04)</span></li>
+      <li><span class="no l3">Decreto 13.194/2026 (revisão, 02/12)</span></li>
+      <li><span class="no l3">Resolução CGIBS 6/2026 (Regulamento do IBS)</span></li>
+      <li><span class="no l3">Resoluções 13/2026 e 23/2026 (alteram o Regulamento do IBS)</span></li>
+      <li><span class="no l3">Portaria Conjunta MF/CGIBS 7/2026</span></li>
+    </ul>
+  </details></li>
+
+  <li><details><summary class="no l1">4. CGIBS (Resoluções 1 a 23)</summary>
+    <ul>
+      <li><span class="no l3">Só 6, 13 e 23 mudam regra para o contribuinte</span></li>
+      <li><span class="no l3">Regimento Interno Procedimental: Res. 4/2026</span></li>
+      <li><span class="no l3">Orçamento, licitações e estrutura: demais resoluções</span></li>
+    </ul>
+  </details></li>
+
+  <li><details open><summary class="no l1">5. Atos Conjuntos RFB/CGIBS (1 a 9)</summary>
+    <ul>
+      <li><span class="no l3">Ato 1/2025: apuração informativa de 2026</span></li>
+      <li><span class="no l3">Ato 4/2026: datas de obrigatoriedade dos DF-e</span></li>
+      <li><span class="no alerta">Ato 7/2026: substitui as datas do Ato 4</span></li>
+      <li><span class="no alerta">Ato 8/2026: produtor rural PF dispensado de CNPJ</span></li>
+      <li><span class="no alerta">Ato 9/2026: PNCT para 2027 até 31/12/2027</span></li>
+      <li><span class="no l3">Atos 2, 3, 5 e 6: split payment, DeRE, PNCT 2026, nanoempreendedor</span></li>
+    </ul>
+  </details></li>
+
+  <li><details><summary class="no l1">6. Atos Técnicos Conjuntos (1 a 13)</summary>
+    <ul>
+      <li><span class="no l3">ATC 10/2026: NF-e v1.53, NTs 2026.005 a 2026.008, cClassTrib v1.71</span></li>
+      <li><span class="no l3">ATC 13/2026: produção adiada para 14/12/2026</span></li>
+      <li><span class="no l3">ATCs 11 e 12: importação (DUIMP, remessa)</span></li>
+    </ul>
+  </details></li>
+
+  <li><details open><summary class="no l1">7. Notas técnicas</summary>
+    <ul>
+      <li><details open><summary class="no l2">NF-e e NFC-e</summary>
+        <ul>
+          <li><span class="no l3">NT 2025.002 v1.53 (NT central, vigente)</span></li>
+          <li><span class="no l3">NT 2026.002 e 2026.003: DANFE Simplificado (varejo)</span></li>
+          <li><span class="no l3">NT 2026.006: vínculo com o pagamento (split)</span></li>
+          <li><span class="no l3">NT 2026.007: contribuinte exclusivo de IBS/CBS</span></li>
+          <li><span class="no alerta">NT 2026.008: valor líquido; rejeição a partir de 01/03/2027</span></li>
+          <li><span class="no l3">NT 2026.010: novo DANFE (01/12/2026)</span></li>
+        </ul>
+      </details></li>
+      <li><details open><summary class="no l2">NFS-e Nacional</summary>
+        <ul>
+          <li><span class="no l3">NT 004 v2.0: leiaute RTC (produção desde 05/01/2026)</span></li>
+          <li><span class="no l3">NT 005: bens imateriais, imóveis e locações</span></li>
+          <li><span class="no l3">NT 006: NFS-e Via (concessionárias)</span></li>
+          <li><span class="no l3">NT 008: DANFSe; NT 009 v1.02: consolidação</span></li>
+          <li><span class="no pend">NT 010: data a validar</span></li>
+        </ul>
+      </details></li>
+      <li><details><summary class="no l2">Demais DF-e</summary>
+        <ul>
+          <li><span class="no l3">CT-e, CT-e OS, BP-e, NF3e, NFCom, NFAg, NFGás</span></li>
+          <li><span class="no l3">NF-e ABI (modelo 77): imóveis, obrigatória em 01/03/2027</span></li>
+          <li><span class="no l3">DeRE: v1.3.0 e v1.4.0</span></li>
+        </ul>
+      </details></li>
+    </ul>
+  </details></li>
+
+  <li><details open><summary class="no l1">8. Cronograma</summary>
+    <ul>
+      <li><span class="no l3">01/01/2026: início do ano-teste (CBS 0,9%, IBS 0,1%)</span></li>
+      <li><span class="no l3">01/07/2026: pessoas físicas passam a se inscrever no CNPJ</span></li>
+      <li><span class="no alerta">01/12/2026: novo DANFE em produção</span></li>
+      <li><span class="no alerta">14/12/2026: produção das NTs do ATC 13</span></li>
+      <li><span class="no alerta">01/01/2027: locações e demais serviços (Ato 7)</span></li>
+      <li><span class="no alerta">01/03/2027: plataformas digitais, ISS, transporte e NF-e ABI</span></li>
+      <li><span class="no l3">2027: CBS plena e IS; ICMS e ISS em redução a partir de 2029</span></li>
+      <li><span class="no l3">2033: ICMS e ISS extintos</span></li>
+    </ul>
+  </details></li>
+
+  <li><details open><summary class="no l1">9. Pendências</summary>
+    <ul>
+      <li><span class="no alerta">Alíquota da CBS 2027: Senado até 15/12/2026 (TCU: 11,3%)</span></li>
+      <li><span class="no alerta">PLP da regra de transição da CBS (pagamento no 2º mês seguinte)</span></li>
+      <li><span class="no pend">Imposto Seletivo: conversão da MP; PLP 42/2026 (oposição, teto de 5%)</span></li>
+      <li><span class="no pend">VET 7/2025 e VET 8/2026: dispositivos não apreciados</span></li>
+      <li><span class="no pend">Validar: SINIEF 13/2026, NT 010, LC 224 e alínea XVII do Ato 4</span></li>
+    </ul>
+  </details></li>
+
+  <li><details open><summary class="no l1">10. Impactos no Grupo Paraná</summary>
+    <ul>
+      <li><details open><summary class="no l2">Agro</summary>
+        <ul>
+          <li><span class="no l3">Produtor rural PF: Ato 8 e Decreto 13.194</span></li>
+          <li><span class="no l3">Vendas: NT 2025.002 v1.53 e NT 2026.008</span></li>
+        </ul>
+      </details></li>
+      <li><details open><summary class="no l2">Varejo</summary>
+        <ul>
+          <li><span class="no l3">DANFE Simplificado Tipo 2 (NT 2026.002)</span></li>
+          <li><span class="no l3">Novo DANFE com IBS/CBS (NT 2026.010)</span></li>
+        </ul>
+      </details></li>
+      <li><details open><summary class="no l2">Imobiliário e serviços</summary>
+        <ul>
+          <li><span class="no l3">NF-e ABI e NFS-e com locações (NT 005, NT 009)</span></li>
+          <li><span class="no l3">Permuta e crédito de estoque (Decreto 13.194)</span></li>
+        </ul>
+      </details></li>
+      <li><details open><summary class="no l2">Financeiro e TI</summary>
+        <ul>
+          <li><span class="no l3">Split payment: NT 2026.006 e ATC 4/2026</span></li>
+          <li><span class="no l3">Plano de contas e parametrização pelas datas do Ato 7</span></li>
+        </ul>
+      </details></li>
+      <li><details open><summary class="no l2">Tributário e holdings</summary>
+        <ul>
+          <li><span class="no l3">ITCMD (LC 227) e Lucro Presumido (LC 224)</span></li>
+          <li><span class="no l3">Simples Nacional: NT 2026.005 e datas próprias</span></li>
+          <li><span class="no l3">Penalidades: PNCT (Atos 5 e 9)</span></li>
+        </ul>
+      </details></li>
+    </ul>
+  </details></li>
+
+</ul>
+</li>
+</ul>
+</div>
+
+<script>
+  function setAll(open) {
+    document.querySelectorAll("details").forEach(function (d) { d.open = open; });
+  }
+</script>
+
+</body>
+</html>

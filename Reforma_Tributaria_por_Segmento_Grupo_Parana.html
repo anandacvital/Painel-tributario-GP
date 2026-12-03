@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reforma Tributária por segmento · Grupo Paraná</title>
+<style>
+  :root{
+    --navy:#0B2545; --azul:#1F4E79; --azul-medio:#2E75B6; --azul-vivo:#3B8FD9; --azul-claro:#DEEAF6; --azul-suave:#F2F7FC;
+    --linha:#DCE6F1; --texto:#1A2433; --cinza:#5B6878; --cinza-claro:#8A97A8;
+    --ok:#1E8E5A; --ok-claro:#E3F4EB; --alerta:#C96A14; --alerta-claro:#FCEBDA; --risco:#B03A2E;
+    --sombra:0 1px 2px rgba(11,37,69,.06), 0 8px 24px rgba(11,37,69,.07);
+    --fonte:"Segoe UI", "Inter", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:var(--fonte);color:var(--texto);background:#EEF3F8;line-height:1.5;-webkit-font-smoothing:antialiased}
+  header{background:linear-gradient(110deg,var(--navy) 0%,var(--azul) 60%,var(--azul-medio) 100%);color:#fff;padding:14px 28px;display:flex;align-items:center;gap:16px}
+  header .selo{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.14);display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:.5px;border:1px solid rgba(255,255,255,.25)}
+  header h1{margin:0;font-size:18px;font-weight:600;letter-spacing:.2px}
+  header p{margin:1px 0 0;font-size:12.5px;opacity:.8}
+  header .marca{margin-left:auto;font-size:12px;opacity:.8;text-align:right}
+  .topfix{position:sticky;top:0;z-index:6;background:#fff;box-shadow:0 1px 0 var(--linha)}
+  .barra{display:flex;flex-wrap:nowrap;gap:6px;align-items:center;padding:9px 28px;background:#fff;overflow-x:auto;scrollbar-width:thin}
+  .barra button{white-space:nowrap;flex:0 0 auto;font:inherit;font-size:12.5px;padding:6px 12px;border:1px solid var(--linha);background:#fff;color:var(--azul);border-radius:8px;cursor:pointer;transition:all .15s}
+  .barra button:hover{border-color:var(--azul-medio);background:var(--azul-suave)}
+  .barra button.primario{background:var(--azul);color:#fff;border-color:var(--azul)}
+  .barra button.destaque{background:linear-gradient(110deg,var(--azul),var(--azul-medio));color:#fff;border:none;font-weight:600;padding:7px 14px}
+  .barra .sep{width:1px;height:22px;background:var(--linha);margin:0 4px}
+  .barra .status{font-size:11.5px;color:var(--cinza);margin-left:auto;white-space:nowrap}
+  .progresso{height:3px;background:var(--linha)}
+  @media (max-width:1320px){.barra .status{display:none}}
+  .progresso i{display:block;height:100%;background:linear-gradient(90deg,var(--azul-medio),var(--azul-vivo));transition:width .35s ease}
+  .layout{display:grid;grid-template-columns:262px 1fr;min-height:calc(100vh - 115px);transition:grid-template-columns .25s ease}
+  body.menu-fechado .layout{grid-template-columns:0 1fr}
+  body.menu-fechado nav{visibility:hidden;padding:0;border:none}
+  body.menu-fechado .slide{margin:0 auto}
+  nav{background:#fff;border-right:1px solid var(--linha);padding:10px 0 30px;overflow:auto}
+  nav .grupo{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cinza-claro);padding:16px 22px 5px}
+  nav a{display:block;margin:1px 10px;padding:6px 12px;color:var(--texto);text-decoration:none;font-size:13px;border-radius:7px;cursor:pointer;line-height:1.35}
+  nav a:hover{background:var(--azul-suave);color:var(--azul)}
+  nav a.ativo{background:var(--azul);color:#fff;font-weight:600}
+  main{padding:26px 32px 50px}
+  .slide{display:none;background:#fff;border-radius:16px;box-shadow:var(--sombra);max-width:1180px;overflow:hidden}
+  .slide.ativo{display:block;animation:entra .35s ease}
+  @keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .topo{padding:26px 34px 22px;background:linear-gradient(180deg,var(--azul-suave),#fff);border-bottom:1px solid var(--linha);position:relative}
+  .topo .linha1{display:flex;align-items:center;gap:10px}
+  .chip{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--azul);background:#fff;border:1px solid var(--linha);padding:4px 10px;border-radius:20px}
+  .chip i{width:7px;height:7px;border-radius:50%;background:var(--azul-medio);display:inline-block}
+  .topo .num{margin-left:auto;font-size:12px;color:var(--cinza-claro);font-variant-numeric:tabular-nums;font-weight:600}
+  .slide h2{margin:12px 0 0;color:var(--navy);font-size:28px;line-height:1.2;font-weight:700;letter-spacing:-.3px}
+  .corpo{padding:24px 34px 22px}
+  .chave{position:relative;font-size:17.5px;line-height:1.55;color:var(--navy);padding:16px 20px 16px 54px;border-radius:12px;background:linear-gradient(100deg,#EAF2FB,#F7FAFD);margin-bottom:22px;font-weight:500}
+  .chave::before{content:"\201C";position:absolute;left:16px;top:2px;font-size:56px;line-height:1;color:var(--azul-vivo);font-family:Georgia,serif;opacity:.55}
+  .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:16px;align-items:start}
+  .bloco{border:1px solid var(--linha);border-radius:12px;padding:18px 18px 14px;position:relative;background:#fff;transition:transform .15s, box-shadow .15s;overflow:hidden}
+  .bloco::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--azul-medio)}
+  .bloco.ok::before{background:var(--ok)} .bloco.alerta::before{background:var(--alerta)}
+  .bloco:hover{transform:translateY(-2px);box-shadow:var(--sombra)}
+  .bloco .rot{font-size:11px;font-weight:700;color:var(--cinza);text-transform:uppercase;letter-spacing:.7px;padding-right:46px}
+  .bloco .valor{font-size:25px;font-weight:700;color:var(--azul);margin:6px 0 6px;line-height:1.2;letter-spacing:-.3px}
+  .bloco.alerta .valor{color:var(--alerta)} .bloco.ok .valor{color:var(--ok)}
+  .bloco .txt{font-size:13.8px;color:#2C3A4B}
+  .selo-t{display:inline-block;margin-top:10px;font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:2px 8px;border-radius:20px;background:var(--azul-claro);color:var(--azul)}
+  .bloco.ok .selo-t{background:var(--ok-claro);color:var(--ok)} .bloco.alerta .selo-t{background:var(--alerta-claro);color:#8A4308}
+  .info{position:absolute;top:14px;right:12px;width:26px;height:26px;border-radius:50%;border:1px solid var(--linha);background:#fff;color:var(--azul-medio);font:700 13px Georgia,serif;cursor:pointer;line-height:24px;text-align:center;padding:0;transition:all .15s}
+  .info:hover,.info.aberto{background:var(--azul-medio);color:#fff;border-color:var(--azul-medio)}
+  .det{display:none;margin-top:12px;padding-top:10px;border-top:1px dashed var(--linha);font-size:13.2px;color:#2C3A4B}
+  .det.aberto{display:block;animation:entra .25s ease}
+  .det ul{margin:4px 0 0;padding-left:18px} .det li{margin-bottom:5px}
+  .det .base{margin-top:8px;font-size:12px;color:var(--cinza);background:var(--azul-suave);padding:6px 9px;border-radius:6px}
+  .extra{margin-top:20px}
+  .extra>button,.rodape button{font:inherit;font-size:12.5px;font-weight:600;padding:7px 14px;border:1px solid var(--azul-medio);background:#fff;color:var(--azul);border-radius:8px;cursor:pointer;transition:all .15s}
+  .extra>button:hover,.rodape button:hover{background:var(--azul);color:#fff}
+  .extra>button::after{content:" ▾"}
+  .extra .det{border-top:none;padding-top:0}
+  table{border-collapse:separate;border-spacing:0;width:100%;font-size:12.8px;margin-top:10px;border:1px solid var(--linha);border-radius:10px;overflow:hidden}
+  th{background:var(--navy);color:#fff;text-align:left;padding:9px 11px;font-weight:600;font-size:12px;letter-spacing:.3px}
+  td{border-top:1px solid var(--linha);padding:8px 11px;vertical-align:top}
+  tr:nth-child(even) td{background:#F7FAFD}
+  tr:hover td{background:#EAF2FB}
+  .grafico{margin-top:22px;border:1px solid var(--linha);border-radius:12px;padding:16px 18px 10px}
+  .grafico h3,.linha-tempo h3{margin:0 0 2px;font-size:14px;color:var(--navy)}
+  .grafico .sub,.linha-tempo .sub{font-size:12px;color:var(--cinza);margin-bottom:6px}
+  .grafico svg{width:100%;height:auto;display:block}
+  .linha-tempo{margin:4px 0 22px;border:1px solid var(--linha);border-radius:12px;padding:16px 18px 18px}
+  .marcos{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;position:relative;margin-top:16px}
+  .marcos::before{content:"";position:absolute;left:4%;right:4%;top:9px;height:3px;background:linear-gradient(90deg,var(--alerta),var(--azul-medio));border-radius:3px}
+  .marco{position:relative;text-align:center;padding:0 6px}
+  .marco i{display:block;width:21px;height:21px;margin:0 auto 8px;border-radius:50%;background:#fff;border:4px solid var(--azul-medio);position:relative}
+  .marco.urg i{border-color:var(--alerta)}
+  .marco b{display:block;font-size:13px;color:var(--navy)}
+  .marco span{display:block;font-size:12px;color:var(--cinza);line-height:1.35;margin-top:2px}
+  .plano td:first-child{font-weight:600;color:var(--azul);white-space:nowrap}
+  .plano tr.urg td:nth-child(4){color:var(--alerta);font-weight:700}
+  .plano tr.prox td:nth-child(4){color:var(--azul-medio);font-weight:700}
+  .legenda{display:flex;gap:16px;font-size:12px;color:var(--cinza);margin-top:10px;flex-wrap:wrap}
+  .legenda i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .nota-t{margin-top:22px;font-size:10.5px;font-weight:700;color:var(--cinza-claro);text-transform:uppercase;letter-spacing:1px}
+  .notas{margin-top:5px;min-height:40px;border:1px dashed #C9D8E8;border-radius:10px;padding:9px 12px;font-size:13.2px;background:#FBFDFF}
+  .notas:empty::before{content:"Notas para a apresentação (clique para escrever; salva sozinho neste navegador).";color:#A3B0BF}
+  .notas:focus{outline:none;background:#FFFBEA;border-color:#E6D48A}
+  .rodape{display:flex;align-items:center;gap:10px;margin-top:20px;padding:12px 34px 16px;border-top:1px solid var(--linha);font-size:12px;color:var(--cinza)}
+  .slide .corpo + .rodape{margin-top:0}
+  .rodape .cont{margin:0 auto;font-weight:600;color:var(--cinza-claro)}
+  .rodape button:disabled{opacity:.35;cursor:default}
+  .tagv{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 9px;border-radius:20px;background:var(--alerta-claro);color:#8A4308;letter-spacing:.3px}
+  .tagv.ok{background:var(--ok-claro);color:var(--ok)}
+  body.editando [data-k]{background:#FFFBEA;outline:1px dashed #E6D48A;border-radius:3px}
+  [contenteditable="true"]:focus{outline:2px solid #E6C85A}
+  /* capa */
+  .capa{padding:0}
+  .heroi{position:relative;color:#fff;padding:46px 44px 40px;background:radial-gradient(circle at 85% 20%,rgba(59,143,217,.55),transparent 45%),linear-gradient(120deg,var(--navy) 0%,var(--azul) 55%,var(--azul-medio) 100%);overflow:hidden}
+  .heroi::after{content:"";position:absolute;right:-80px;bottom:-120px;width:380px;height:380px;border-radius:50%;border:56px solid rgba(255,255,255,.06)}
+  .heroi .sobre{font-size:11.5px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:.8}
+  .heroi .grande{font-size:38px;font-weight:700;line-height:1.15;margin:12px 0 12px;max-width:780px;letter-spacing:-.5px}
+  .heroi .sub{font-size:17px;opacity:.88;max-width:700px}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px;max-width:860px;position:relative;z-index:1}
+  .kpi{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 16px;backdrop-filter:blur(4px)}
+  .kpi b{display:block;font-size:30px;line-height:1.1;font-weight:700}
+  .kpi span{font-size:12px;opacity:.85}
+  .roteiro{padding:26px 34px 6px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+  .roteiro .card{border:1px solid var(--linha);border-radius:12px;padding:14px 16px;cursor:pointer;display:flex;gap:12px;align-items:flex-start;transition:all .15s;background:#fff}
+  .roteiro .card:hover{border-color:var(--azul-medio);box-shadow:var(--sombra);transform:translateY(-2px)}
+  .mono{flex:0 0 38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:13px;color:#fff;background:linear-gradient(135deg,var(--azul),var(--azul-vivo))}
+  .roteiro .card b{display:block;color:var(--navy);font-size:14px}
+  .roteiro .card small{color:var(--cinza);font-size:12px}
+  .termo{display:flex;height:5px;border-radius:4px;overflow:hidden;margin-top:7px;background:var(--linha);width:100%}
+  .termo .o{background:var(--ok)} .termo .a{background:var(--alerta)} .termo .n{background:var(--azul-medio)}
+  .cont-t{font-size:11px;margin-top:5px;font-weight:600}
+  .aviso{padding:6px 34px 0;font-size:12.5px;color:var(--cinza)}
+  /* modo apresentação */
+  body.apresentando{background:var(--navy)}
+  body.apresentando header,body.apresentando .barra,body.apresentando nav,body.apresentando .nota-t,body.apresentando .notas{display:none}
+  body.apresentando .layout{display:block}
+  body.apresentando main{padding:24px;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  body.apresentando .slide{max-width:1320px;width:100%;zoom:1.12}
+  body.apresentando .topfix{position:fixed;top:0;left:0;right:0;background:transparent;box-shadow:none}
+  .sair{display:none;position:fixed;right:18px;bottom:16px;z-index:20;font:600 12px var(--fonte);padding:7px 12px;border-radius:20px;border:none;background:rgba(255,255,255,.15);color:#fff;cursor:pointer}
+  body.apresentando .sair{display:block}
+  @media print{
+    header,.topfix,nav,.rodape,.info,.extra>button,.sair{display:none !important}
+    .layout{display:block} main{padding:0}
+    .slide{display:block !important;page-break-after:always;box-shadow:none;max-width:none;border-radius:0;animation:none}
+    .det{display:block !important} .notas:empty,.nota-t{display:none} body{background:#fff}
+    .heroi,.chave,.topo,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="selo">GP</div>
+  <div>
+    <h1>Reforma Tributária por segmento · Grupo Paraná</h1>
+    <p>Grupo Paraná · Departamento Contábil e Fiscal · Situação em 03/12/2026</p>
+  </div>
+  <div class="marca">Material de estudo interno<br>Detalhes no botão <b>i</b> de cada bloco</div>
+</header>
+
+<div class="topfix">
+<div class="barra">
+  <button id="btnMenu" onclick="alternarMenu()" title="Recolher ou mostrar o menu (M)">☰ Recolher menu</button>
+  <button class="destaque" onclick="apresentar()">▶ Apresentar</button>
+  <span class="sep"></span>
+  <button onclick="ir(-1)">◀ Anterior</button>
+  <button onclick="ir(1)">Próxima ▶</button>
+  <button onclick="abrirTodos(true)">Abrir detalhes da tela</button>
+  <button onclick="abrirTodos(false)">Fechar detalhes</button>
+  <button id="btnEditar" onclick="alternarEdicao()">Editar texto</button>
+  <button class="primario" onclick="salvar(true)">Salvar edições</button>
+  <button onclick="restaurar()">Restaurar original</button>
+  <button onclick="imprimir()">Imprimir / PDF</button>
+  <span class="status" id="status">← → navegam · M menu · F apresenta</span>
+</div>
+<div class="progresso"><i id="barraProg"></i></div>
+</div>
+<button class="sair" onclick="apresentar(false)">Sair da apresentação (Esc)</button>
+
+<div class="layout">
+  <nav id="menu"></nav>
+  <main id="palco"></main>
+</div>
+
+<script>
+/* ============================================================
+   CONTEÚDO
+   Cada tela: grupo, titulo, chave (mensagem principal) e blocos.
+   Cada bloco: rot (rótulo), valor (destaque), txt (resumo),
+   det (lista de detalhes que abre no "i"), base (fundamento),
+   tipo: "alerta" | "ok" | "" (cor do bloco).
+   Telas podem ter "extra": tabela ou lista que abre por botão.
+   ============================================================ */
+const TELAS = [
+  { id:"capa", grupo:"Abertura", titulo:"Abertura", capa:true },
+
+  /* ---------------- VISÃO CONSOLIDADA ---------------- */
+  { id:"vg", grupo:"Visão consolidada", titulo:"Visão consolidada · O Grupo em 2027",
+    chave:"Nenhum segmento fica sem mudança. A maioria troca PIS/Cofins por CBS com crédito; o ganho ou a perda depende de três fatores: quem compra credita, o que se compra gera crédito e se há redução ou imunidade.",
+    grafico:{ titulo:"Efeito estimado por R$ 1 milhão por ano (R$ mil)", sub:"Faixas com CBS de 2027 entre 8,8% e 11,3%. Frigorífico: por R$ 1 milhão de gado comprado (caixa retido até o ressarcimento).",
+      itens:[
+        { rot:"Paraná Energética · rateio", min:54, max:59 },
+        { rot:"Auto Peças · regime regular", min:49, max:63 },
+        { rot:"Rádio FM · imunidade", min:36, max:65 },
+        { rot:"Pedra e Areia · CBS da brita no DAS", min:-51, max:-40 },
+        { rot:"Frigorífico · saldo credor (caixa)", min:-113, max:-35 }
+      ] },
+    blocos:[
+      { rot:"Ganham ou ficam neutros", valor:"7 frentes", tipo:"ok", txt:"Rádio, supermercado (cesta e reduções), loteamentos com opção de 3,65%, Auto Peças, Paraná Energética (rateio), Serviços Administrativos e clientes externos.",
+        det:["Rádio: +R$ 36 a 65 mil por R$ 1 milhão.","Auto Peças no regime regular: +R$ 49 a 63 mil por R$ 1 milhão.","Rateio da PCH como contraprestação: +R$ 54 a 59 mil por R$ 1 milhão."] },
+      { rot:"Pressão de carga", valor:"Pedreira e PF", tipo:"alerta", txt:"Pedreira: +0,8 a +3,0 p.p. de carga líquida. Produtor PF: gado em pé sem redução confirmada.",
+        det:["Pedreira: folha e frete próprio não geram crédito; risco de ICMS sobre a CBS.","Produtor PF: soja e milho com redução de 60%; carga plena só em 2033."] },
+      { rot:"Pressão de caixa", valor:"Frigorífico", tipo:"alerta", txt:"Carne a 0% e boi com crédito: saldo credor de R$ 35 a 113 mil por R$ 1 milhão de gado.",
+        det:["O Grupo paga CBS no produtor PF e espera ressarcimento no frigorífico.","Montar a rotina de ressarcimento antes do primeiro mês."] },
+      { rot:"Decisões com prazo", valor:"31/12/2026 a mar/2027", tipo:"alerta", txt:"Redutor de ajuste, inventário do supermercado, Funrural, opção do art. 486 e opções do Simples.",
+        det:["31/12/2026: redutor de ajuste dos imóveis e inventário valorizado.","31/01/2027: opção do Funrural.","Março/2027: opções do Simples para o 2º semestre."] }
+    ],
+    extra:{ botao:"Ver quadro por segmento", tabela:{ cab:["Segmento","Regime","2027 em uma linha","Decisão principal","Prazo"],
+      linhas:[
+        ["Holdings patrimoniais","Lucro Presumido","Aluguel troca PIS/Cofins por CBS com redução de 70%","Redutor de ajuste e transição dos contratos antigos","31/12/2026"],
+        ["Produtor rural PF","Contribuinte (> R$ 3,6 mi)","Soja e milho com redução de 60%; gado em pé a confirmar","NCM do gado e opção do Funrural","31/01/2027"],
+        ["Imobiliário","Lucro Presumido / RET","Loteamento no caixa; opção de 3,65%; MCMV no RET","Opção do art. 486 por loteamento","1º tri/2027"],
+        ["Supermercado","Lucro Real","Quatro tratamentos por produto: 0%, 60%, padrão e IS","Inventário de 31/12 e cadastro no CISS","31/12/2026"],
+        ["Pedreira","Lucro Presumido","CBS cheia com crédito; carga líquida sobe","Preço por tipo de cliente; ICMS sobre a CBS","Dez/2026"],
+        ["Frigorífico","Lucro Real","Carne a 0%; saldo credor","Rotina de ressarcimento","Dez/2026"],
+        ["Rádio FM","Lucro Presumido","Receita imune","Confirmar manutenção de créditos","Dez/2026"],
+        ["Paraná Energética","Lucro Presumido","GD compartilhada fora da exclusão; rateio com CBS","Natureza do rateio e potência","Dez/2026"],
+        ["Empresas do Simples","Simples","Auto Peças no regime regular; demais no DAS","Pedra e Areia e Serviços Adm. em março","Mar/2027"],
+        ["Clientes externos","Simples / imunes","Pouca mudança","Convênios das associações","Jan/2027"]
+      ] },
+      nota:"Valores por R$ 1 milhão com CBS de 2027 estimada entre 8,8% e 11,3%; a alíquota depende de resolução do Senado (prazo 15/12/2026)." } },
+
+  { id:"val", grupo:"Visão consolidada", titulo:"Pontos ainda a validar",
+    chave:"As conclusões do estudo dependem destes pontos. Os quatro primeiros mudam números do Grupo; os demais mudam procedimentos.",
+    blocos:[
+      { rot:"Alíquota da CBS 2027", valor:"15/12/2026", tipo:"alerta", txt:"Todas as simulações usam a faixa de 8,8% a 11,3%.",
+        det:["Refazer as simulações quando o Senado publicar a resolução."] },
+      { rot:"Gado em pé (NCM 0102)", valor:"Redução?", tipo:"alerta", txt:"Define a carga do produtor PF e o saldo credor do frigorífico.",
+        det:["Conferir Anexo IX e regulamento da CBS."] },
+      { rot:"GD compartilhada", valor:"Regulamento", tipo:"alerta", txt:"Exclusão da energia compensada não alcança consórcio, pelos regulamentos.",
+        det:["Decreto 12.955/2026 e Resolução CGIBS 6/2026, art. 15, § 2º, II.","Conferir potência da usina no SIGA."] },
+      { rot:"ICMS sobre a CBS", valor:"Disputa", tipo:"alerta", txt:"MS indica incluir IBS e CBS na base do ICMS a partir de 2027.",
+        det:["Afeta pedreira e todos que pagam ICMS.","Avaliar medida preventiva."] }
+    ],
+    extra:{ botao:"Ver lista completa", tabela:{ cab:["Ponto","Segmento","Como validar"],
+      linhas:[
+        ["Alíquota de referência da CBS 2027","Todos","Resolução do Senado (prazo 15/12/2026)"],
+        ["Redução para gado em pé (NCM 0102)","Produtor PF / Frigorífico","Anexo IX da LC 214 e Decreto 12.955/2026"],
+        ["Registro MAPA da semente de capim","Produtor PF","Renasem e regra da redução de 60%"],
+        ["Percentual do crédito presumido do produtor não contribuinte","Frigorífico","Ato da RFB e do Comitê Gestor"],
+        ["Alcance do art. 486 sobre contratos de lotes até 2026","Imobiliário","Consulta formal ou regulamento"],
+        ["Transição do RET de construção por contrato (1068/02)","Imobiliário","Regulamento e IN da RFB"],
+        ["Receita do RET no limite da LC 224","Imobiliário","IN da RFB sobre a LC 224"],
+        ["Manutenção de créditos da radiodifusão","Rádio","Decreto 12.955/2026 e entidade do setor"],
+        ["Benefício de ICMS da brita em MS","Pedreira","Legislação de MS e PL 174/2026"],
+        ["IBS e CBS na base do ICMS","Todos com ICMS","Posição de MS e decisões judiciais"],
+        ["Renovação dos benefícios de ICMS de MS após 31/12/2026","Frigorífico / outros","Sefaz-MS"],
+        ["GD compartilhada e potência da usina","Paraná Energética","Regulamentos e SIGA/ANEEL"],
+        ["Volta ao DAS na janela de março para quem optou pelo regime regular","Simples","Portal do Simples / CGSN"],
+        ["Natureza dos convênios das associações","Clientes externos","Objeto de cada convênio"]
+      ] } } },
+
+  /* ---------------- HOLDINGS ---------------- */
+  { id:"h1", grupo:"Holdings patrimoniais", titulo:"Holdings · Resumo executivo",
+    chave:"A estrutura continua eficiente. O custo de entrada (ITBI e IR) está protegido, mas o custo de saída (ITCMD na doação) e o custo de manter (IPTU e tributos sobre locação) tendem a subir a partir de 2027.",
+    blocos:[
+      { rot:"ITBI na integralização", valor:"Imune", tipo:"ok", txt:"STF confirmou a imunidade para qualquer holding, inclusive imobiliária.",
+        det:["Tema 1.348 (RE 1.495.108/SP), out/2026: imunidade incondicionada, indiferente à atividade preponderante.","Limite: só até o valor do capital subscrito (Tema 796). O excesso lançado em reserva de capital pode ser tributado.","Decisão em plenário virtual: confirmar acórdão, trânsito em julgado e modulação antes de dispensar o ITBI ou pedir restituição."],
+        base:"CF, art. 156, §2º, I; STF Temas 796 e 1.348." },
+      { rot:"IR do sócio na integralização", valor:"Sem ganho", tipo:"ok", txt:"Integralização pelo valor declarado na DIRPF não gera ganho de capital.",
+        det:["Opção do art. 23 da Lei 9.249/1995: valor declarado (sem ganho) ou valor de mercado (ganho tributado a 15% sobre a diferença).","Custo baixo hoje significa ganho maior na venda futura pela holding.","Imóvel rural: a Cosit 183/2026 usa o VTN do DIAT como referência quando o valor integralizado supera o declarado."],
+        base:"Lei 9.249/1995, art. 23; SC Cosit 183/2026." },
+      { rot:"Carga federal sobre aluguel (2026)", valor:"11,3% a 12,9%", txt:"Lucro Presumido: presunção de 32%, PIS/Cofins cumulativos.",
+        det:["R$ 30 mil/mês de aluguel: R$ 3.399 de tributos (11,33%).","R$ 125 mil/mês: R$ 16.163 (12,93%), por causa do adicional de IRPJ acima de R$ 20 mil de base.","Adicional de 10% da LC 224/2025 só sobre a receita acima de R$ 5 milhões no ano."],
+        base:"Lei 9.249/1995, art. 15; LC 224/2025." },
+      { rot:"ITCMD na doação de quotas", valor:"3% → progressivo", tipo:"alerta", txt:"MS ainda cobra 3%; a LC 227/2026 obriga a progressividade.",
+        det:["PL 175/2026 na Alems: alíquota progressiva por faixas, janela de 1 ano para doações sucessivas.","Doação de R$ 2 milhões: R$ 60 mil a 3%; R$ 160 mil se chegar a 8%.","A base das quotas pode passar a valor de mercado (LC 227/2026, art. 154): leitura a confirmar."],
+        base:"LC 227/2026; PL 175/2026 (MS)." }
+    ] },
+
+  { id:"h2", grupo:"Holdings patrimoniais", titulo:"Entrada dos imóveis: ITBI e IR",
+    chave:"Integralizar pelo valor declarado, até o limite do capital subscrito, é a forma de menor custo. O risco está no excesso sobre o capital e na diferença grande entre custo e mercado.",
+    blocos:[
+      { rot:"Valor declarado", valor:"Custo da DIRPF", txt:"Sem ganho de capital no ato; base menor e ganho maior na venda futura.",
+        det:["O bem precisa estar declarado pelo mesmo valor na DIRPF, na escritura, na ata e no registro na Junta.","Não há retificação posterior que mude o custo reconhecido.","Se a holding vender logo após integralizar a valor muito abaixo do mercado, a estrutura fica exposta."] },
+      { rot:"Valor de mercado", valor:"Ganho a 15%", txt:"Exige laudo; reduz o ganho futuro da holding.",
+        det:["Ganho de capital do sócio = mercado − custo de aquisição.","Base maior no ativo da holding reduz o ganho na venda futura.","Menor risco de questionamento por ser documentado em laudo."] },
+      { rot:"Impedimentos", valor:"4 pontos", tipo:"alerta", txt:"Bem não declarado, bem com ônus, falta de substância, imóvel rural (VTN).",
+        det:["Penhora, hipoteca ou execução: risco de fraude contra credores.","Operação sem propósito negocial: art. 116, parágrafo único, do CTN.","Imóvel rural: conferir VTN do DIAT antes de usar o valor declarado."],
+        base:"CTN, art. 116, parágrafo único; SC Cosit 183/2026." },
+      { rot:"Compra de imóvel pela holding", valor:"ITBI pleno", txt:"A imunidade não alcança compra. Base em disputa.",
+        det:["STJ, Tema 1.113: base é o valor da transação declarado.","LC 227/2026 trouxe valor de mercado com estimativa municipal: divergência ainda sem solução.","Progressividade do ITBI sobre valor venal é inconstitucional (Súmula 656 do STF)."] }
+    ] },
+
+  { id:"h3", grupo:"Holdings patrimoniais", titulo:"Aluguel: Lucro Presumido em 2026 e CBS/IBS a partir de 2027",
+    chave:"Em 2027 a CBS substitui PIS/Cofins sobre o aluguel, com redução de 70%. A carga pode até cair um pouco, mas depende da alíquota que o Senado fixar e dos contratos firmados até 16/01/2025.",
+    blocos:[
+      { rot:"Hoje (2026)", valor:"3,65%", txt:"PIS e Cofins cumulativos sobre o aluguel, além de IRPJ e CSLL.",
+        det:["IRPJ 15% e CSLL 9% sobre 32% da receita.","Adicional de IRPJ de 10% sobre a base que passar de R$ 20 mil/mês."] },
+      { rot:"2027: CBS no aluguel", valor:"≈ 2,6% a 3,4%", txt:"Estimativa: CBS com redução de 70% (art. 261). IBS de teste de 0,1%.",
+        det:["Faixa calculada com CBS de referência entre 8,8% e 11,3%, aplicada a 30% (redução de 70%).","A alíquota da CBS 2027 depende de resolução do Senado (prazo 15/12/2026).","IPTU, tributos sobre o imóvel e condomínio ficam fora da base (art. 255, §2º).","Regime pleno (CBS + IBS) só em 2033: com referência estimada de 27,97%, a carga seria de cerca de 8,4%.","Locação residencial: redutor social de R$ 600 por mês por imóvel (LC 227/2026)."],
+        base:"LC 214/2025, arts. 252, III, 255, 261 e 347.", tipo:"alerta" },
+      { rot:"Contratos antigos", valor:"3,65% opcional", txt:"Contratos por prazo determinado firmados até 16/01/2025 podem usar a transição (art. 487).",
+        det:["Comparar 3,65% sobre a receita com a CBS reduzida antes de optar.","Vale até 31/12/2028 ou até o fim do contrato, o que ocorrer primeiro.","Revisar cláusulas: quem arca com CBS/IBS e reajuste se a carga mudar."] },
+      { rot:"Receita financeira e venda", valor:"Base integral", txt:"Aplicações e ganho na venda de imóvel não seguem a presunção de 32%.",
+        det:["Receita financeira entra integral na base (Lei 9.430/1996, art. 25).","Venda de imóvel do ativo imobilizado: ganho de capital sobre o custo fiscal (Cosit 95/2026).","Quanto menor o custo de integralização, maior o ganho tributável na venda."] }
+    ],
+    extra:{ botao:"Ver simulação mensal (2026, federal)", tabela:{ cab:["Aluguel/mês","Base 32%","IRPJ","CSLL","PIS/Cofins","Total","% receita"],
+      linhas:[["R$ 30.000","R$ 9.600","R$ 1.440","R$ 864","R$ 1.095","R$ 3.399","11,33%"],["R$ 62.500","R$ 20.000","R$ 3.000","R$ 1.800","R$ 2.281","R$ 7.081","11,33%"],["R$ 125.000","R$ 40.000","R$ 8.000","R$ 3.600","R$ 4.563","R$ 16.163","12,93%"]] } } },
+
+  { id:"h3b", grupo:"Holdings patrimoniais", titulo:"Redutor de ajuste: decisão até 31/12/2026",
+    chave:"Imóvel que estiver na holding em 31/12/2026 pode usar o valor de referência (próximo do mercado) como redutor na venda futura. Para imóveis integralizados pelo custo da DIRPF, isso reduz muito o IBS e a CBS na venda.",
+    blocos:[
+      { rot:"Imóvel na holding em 31/12/2026", valor:"Custo ou valor de referência", tipo:"ok", txt:"Opção do contribuinte (art. 258, I).",
+        det:["Sem valor de referência disponível, a lei admite estimativa de valor de mercado (art. 257, § 2º).","Vale só para IBS e CBS; o ganho de capital continua pelo custo fiscal."],
+        base:"LC 214/2025, arts. 257 e 258 (redação da LC 227/2026)." },
+      { rot:"Integralizado depois", valor:"Só o custo", tipo:"alerta", txt:"A partir de 2027 a opção deixa de existir.",
+        det:["Conferir se cada integralização já está registrada na matrícula.","Transferências entre empresas do Grupo depois de 2026 também perdem a opção."] },
+      { rot:"Efeito ilustrativo", valor:"R$ 238 mil → R$ 56 mil", txt:"Venda de R$ 2 milhões, custo de R$ 300 mil, valor de referência de R$ 1,6 milhão.",
+        det:["Alíquota estimada de 14% (28% com redução de 50%).","Base pelo custo: R$ 1,7 milhão; pelo valor de referência: R$ 400 mil."] },
+      { rot:"O que fazer agora", valor:"28 dias", tipo:"alerta", txt:"Reunir prova de custo e comparar imóvel a imóvel.",
+        det:["Escritura, ITBI, benfeitorias e matrícula atualizada.","Concluir registros pendentes até 31/12/2026."] }
+    ] },
+
+  { id:"h4", grupo:"Holdings patrimoniais", titulo:"Sucessão: ITCMD e doação de quotas",
+    chave:"A janela de 3% em MS tende a fechar. Antecipar a doação é planejamento lícito se tiver substância e documentação, mas depende da regra de transição do PL 175/2026.",
+    blocos:[
+      { rot:"Hoje em MS", valor:"3% / 6%", txt:"3% na doação e 6% na herança, alíquota fixa.",
+        det:["A LC 227/2026 tornou a progressividade obrigatória em todos os estados.","MS ainda não adequou a lei estadual."] },
+      { rot:"PL 175/2026", valor:"Progressivo", tipo:"alerta", txt:"Faixas marginais, janela de 1 ano para doações sucessivas.",
+        det:["Ainda em comissões; faixas e tetos podem mudar.","Prevê ajuste automático se o Senado fixar teto menor."] },
+      { rot:"Base das quotas", valor:"Contábil ou mercado?", tipo:"alerta", txt:"O art. 154 da LC 227/2026 admite leituras diferentes.",
+        det:["Cenário conservador: base de mercado.","Doação de R$ 10 milhões a valor de mercado: R$ 300 mil a 3%."] },
+      { rot:"Doação com usufruto", valor:"Modelar", txt:"Altera base e momento da incidência.",
+        det:["Simular com a lei estadual aprovada.","Decidir antes da vigência da progressividade."] }
+    ],
+    extra:{ botao:"Ver simulação de doação", tabela:{ cab:["Cenário","Base","Alíquota","ITCMD"],
+      linhas:[["Doação hoje, alíquota de MS","R$ 2.000.000","3%","R$ 60.000"],["Mesma doação, teto de 8%","R$ 2.000.000","8%","R$ 160.000"],["Base de mercado, alíquota atual","R$ 10.000.000","3%","R$ 300.000"]] } } },
+
+  { id:"h5", grupo:"Holdings patrimoniais", titulo:"IPTU, ITBI municipal e distribuição de lucros",
+    chave:"O IPTU segue a planta de valores, não o custo integralizado. Faltam os dados de Costa Rica, Figueirão e Paraíso das Águas para projetar 2027.",
+    blocos:[
+      { rot:"IPTU", valor:"Planta de valores", txt:"Base é o valor venal da PGV; integralização não altera o imposto.",
+        det:["Aumento real depende de lei municipal (STF, Tema 211).","Campo Grande reajustou 4,47% para 2027 (IPCA-E): referência de inflação.","No presumido o IPTU não reduz a base: é custo de caixa."] },
+      { rot:"Municípios do Grupo", valor:"3 sem dados", tipo:"alerta", txt:"Costa Rica, Figueirão e Paraíso das Águas.",
+        det:["Levantar Código Tributário, alíquotas de ITBI e IPTU e PGV de cada prefeitura.","Com a lista de inscrições imobiliárias, projetar IPTU e ITBI por imóvel."] },
+      { rot:"Distribuição de lucros", valor:"10% acima de R$ 50 mil", txt:"Retenção mensal por sócio, por fonte pagadora.",
+        det:["Antecipação do imposto, compensada no ajuste anual.","Pró-labore não sofre essa retenção.","Fracionar sem substância para fugir do limite é risco de planejamento abusivo."],
+        base:"Lei 15.270/2025." },
+      { rot:"Imposto mínimo", valor:"Renda > R$ 600 mil", txt:"Sócios com renda alta passam pela tributação mínima.",
+        det:["Somar lucros de todas as empresas do Grupo por sócio para medir o efeito.","Planejar o calendário de distribuição em 2027."] }
+    ] },
+
+  /* ---------------- PRODUTOR RURAL PF ---------------- */
+  { id:"p1", grupo:"Produtor rural PF", titulo:"Produtor rural PF · Resumo executivo",
+    chave:"Com receita acima de R$ 3,6 milhões, o produtor é contribuinte obrigatório de CBS e IBS. Soja e milho a granel têm redução de 60%; o gado em pé ainda não tem redução confirmada e é o maior ponto de caixa.",
+    blocos:[
+      { rot:"Enquadramento", valor:"Contribuinte", tipo:"alerta", txt:"Receita acima de R$ 3,6 milhões: regime regular obrigatório.",
+        det:["Limite somado por todos os estabelecimentos e empresas rurais (art. 164, LC 214/2025).","Vantagem: ADM, Cargill e frigoríficos recebem crédito integral, o que sustenta o preço.","Desvantagem: apuração mensal, documentos fiscais e gestão de créditos."] },
+      { rot:"Soja e milho a granel", valor:"Redução de 60%", tipo:"ok", txt:"In natura: a venda a granel, sem embalagem, cumpre o requisito.",
+        det:["Secagem, limpeza e debulha não tiram a condição de in natura (art. 137, §1º).","NCM soja 1201.90.00; milho 1005.90.10."] },
+      { rot:"Gado em pé", valor:"Sem redução confirmada", tipo:"alerta", txt:"NCM 0102 não aparece no Anexo IX na pesquisa feita.",
+        det:["Tratar como alíquota cheia até confirmação.","É o item de maior impacto de caixa a partir de 2027."] },
+      { rot:"Funrural", valor:"1,63% → 1,76%", txt:"Aumento a partir de 01/03/2027, retido pelo comprador.",
+        det:["R$ 1 milhão de venda: R$ 16.300 hoje e R$ 17.600 depois de março de 2027.","CBS e IBS não entram na base do Funrural."],
+        base:"Lei 8.212/1991, art. 25; LC 239/2026 (a conferir no DOU)." }
+    ] },
+
+  { id:"p2", grupo:"Produtor rural PF", titulo:"Carga por produto (base: R$ 1 milhão de venda)",
+    chave:"Em 2027 entra só a CBS (o IBS é de teste e o ICMS continua até 2032). A carga plena de 11,19% para soja e milho só aparece em 2033. Os créditos sobre insumos reduzem o valor a recolher.",
+    blocos:[
+      { rot:"Soja e milho · 2027", valor:"≈ 3,5% a 4,5%", txt:"CBS com redução de 60%, antes dos créditos.",
+        det:["Faixa calculada com CBS de referência entre 8,8% e 11,3%, aplicada a 40%.","A alíquota depende de resolução do Senado (prazo 15/12/2026).","ICMS segue diferido na venda para ADM e Cargill."] },
+      { rot:"Soja e milho · 2033", valor:"≈ 11,19%", txt:"CBS + IBS plenos com redução de 60% (referência estimada de 27,97%).",
+        det:["R$ 111.900 por R$ 1 milhão, antes dos créditos.","Com R$ 400 mil de insumos com nota de contribuinte, o crédito seria de cerca de R$ 44.800."] },
+      { rot:"Gado em pé · 2027", valor:"≈ 8,8% a 11,3%", tipo:"alerta", txt:"CBS cheia se não houver redução; ≈ 27,97% em 2033.",
+        det:["Confirmar NCM 0102 no Anexo IX ou regra específica antes de janeiro de 2027.","ICMS diferido até a saída do frigorífico."] },
+      { rot:"Semente de capim", valor:"Redução de 60%?", txt:"Venda avulsa, com Renasem. Falta o registro do produto no MAPA.",
+        det:["NCM 1209.2 (sementes forrageiras) está no grupo de insumos do Anexo IX.","Sem registro do produto, a redução não se aplica."] }
+    ],
+    extra:{ botao:"Ver tabela completa", tabela:{ cab:["Produto","CBS 2027 (estimada)","Regime pleno 2033","ICMS hoje","Funrural"],
+      linhas:[["Soja a granel","R$ 35 mil a R$ 45 mil","R$ 111.900","Diferido","R$ 16.300 → R$ 17.600"],["Milho a granel","R$ 35 mil a R$ 45 mil","R$ 111.900","Diferido","R$ 16.300 → R$ 17.600"],["Semente de capim (com registro)","R$ 35 mil a R$ 45 mil","R$ 111.900","A validar","R$ 16.300 → R$ 17.600"],["Gado em pé (sem redução)","R$ 88 mil a R$ 113 mil","R$ 279.700","Diferido","R$ 16.300 → R$ 17.600"]] },
+      nota:"Valores antes dos créditos sobre insumos. Percentuais de referência são estimativas de estudo do setor (Aprosoja/MS) e do TCU, não alíquotas fixadas em lei." } },
+
+  { id:"p3", grupo:"Produtor rural PF", titulo:"Funrural, ICMS em MS e obrigações",
+    chave:"Os custos sobre a receita sobem em 2027 (Funrural) e podem subir no Estado (ICMS de 19% em votação). O diferimento do ICMS protege a venda de grãos e gado, mas precisa de termo de opção em dia.",
+    blocos:[
+      { rot:"Funrural · opção pela folha", valor:"Até 31/01", txt:"Opção anual; sem comunicar ao comprador, a retenção padrão continua.",
+        det:["Só compensa com folha relevante; simular por fazenda.","SENAR de 0,2% continua sobre a receita.","STF pode definir a sub-rogação do Funrural: acompanhar."] },
+      { rot:"ICMS em MS", valor:"17% → 19%?", tipo:"alerta", txt:"PL 174/2026 em votação na Alems; contribuição de até 7% sobre incentivos.",
+        det:["77 benefícios fiscais valem até 31/12/2026.","Afeta insumos, rações e benefícios da pecuária."] },
+      { rot:"Diferimento", valor:"Hoje: diferido", tipo:"ok", txt:"Soja, milho e gado saem com ICMS diferido.",
+        det:["Gado: diferimento encerra na saída do frigorífico.","Conferir o termo de opção e a regra de encerramento no RICMS-MS vigente."] },
+      { rot:"CNPJ do produtor PF", valor:"Conferir", tipo:"alerta", txt:"O Ato Conjunto RFB/CGIBS 8/2026 dispensa o CNPJ de 2027 a 2028.",
+        det:["O documento de estudo previa CNPJ obrigatório em 2027: há divergência a resolver.","Confirmar se a dispensa alcança o produtor contribuinte do regime regular."] }
+    ] },
+
+  { id:"p4", grupo:"Produtor rural PF", titulo:"Arrendamento ou parceria",
+    chave:"A partir de 2027, o arrendamento passa a ter CBS/IBS, além do IR de aluguel. A parceria tem carga menor, mas só se a partilha de risco for real: o Carf tem reclassificado contratos.",
+    blocos:[
+      { rot:"Arrendamento · IRPF", valor:"Até 27,5%", txt:"Aluguel no carnê-leão; não é atividade rural.",
+        det:["Sem dedução de custeio da atividade rural.","Receita previsível, sem risco de safra."] },
+      { rot:"Arrendamento · CBS/IBS", valor:"Redução de 70%", tipo:"alerta", txt:"Entra no campo de incidência em 2027 (art. 252, III).",
+        det:["Contratos por prazo determinado firmados até 16/01/2025: transição de 3,65% até 31/12/2028.","Não está confirmado se o limite de R$ 3,6 milhões alcança o proprietário que só arrenda."] },
+      { rot:"Parceria · IRPF", valor:"Atividade rural", tipo:"ok", txt:"Proprietário divide produção, custos e risco.",
+        det:["Custeio dedutível pelo livro caixa.","Carga reportada menor que a do arrendamento: simular caso a caso."] },
+      { rot:"Risco de reclassificação", valor:"9 casos no Carf", tipo:"alerta", txt:"Parcerias com preço fixo por hectare viraram arrendamento.",
+        det:["Sinais de risco: valor fixo em produto, adiantamento sem acerto pela produtividade, nenhuma participação na quebra.","Contrato, execução da safra e contabilidade precisam contar a mesma história."] }
+    ] },
+
+  { id:"p5", grupo:"Produtor rural PF", titulo:"Imposto de renda do produtor",
+    chave:"O IRPF da atividade rural não muda com a reforma do consumo, mas a Lei 15.270/2025 e o aumento da fiscalização eletrônica exigem planejamento da receita por CPF.",
+    blocos:[
+      { rot:"Apuração", valor:"Livro caixa ou 20%", txt:"Resultado real ou presunção de 20% da receita bruta, escolhida por ano.",
+        det:["Simular anualmente com o custo real de insumos."] },
+      { rot:"LCDPR", valor:"> R$ 4,8 milhões", txt:"Obrigatório acima desse limite de receita bruta.",
+        det:["A Receita tem feito ações de autorregularização sobre o livro."] },
+      { rot:"Imposto mínimo", valor:"Renda > R$ 600 mil", tipo:"alerta", txt:"Concentração de receita em um CPF eleva o imposto mínimo.",
+        det:["Base de cálculo na atividade rural ainda com leituras divergentes: confirmar na regulamentação."] },
+      { rot:"Lucros do Grupo", valor:"10% retido", txt:"Distribuições acima de R$ 50 mil/mês por fonte.",
+        det:["Somar com a renda rural para medir o imposto mínimo do produtor."] }
+    ] },
+
+  /* ---------------- IMOBILIÁRIO ---------------- */
+  { id:"i1", grupo:"Imobiliário", titulo:"Imobiliário · Resumo executivo",
+    chave:"O regime de caixa continua para loteamentos e a CBS também segue o recebimento. As decisões estão em três pontos: a carteira de contratos antigos, a opção de 3,65% por loteamento e o RET do MCMV até 2028.",
+    blocos:[
+      { rot:"Regime de caixa", valor:"Continua", tipo:"ok", txt:"Foi extinto só no Simples Nacional. No Presumido imobiliário, segue o art. 30 da Lei 8.981/1995.",
+        det:["CBS e IBS do loteamento também são devidos a cada pagamento (LC 214/2025, art. 262).","Juros e correção do contrato continuam na base; juros de mora seguem como receita financeira."] },
+      { rot:"Contratos de lotes até 2026", valor:"2 leituras", tipo:"alerta", txt:"Seguem em PIS/Cofins ou entram na CBS a cada parcela a partir de 2027.",
+        det:["A leitura com mais apoio no texto: parcelas de 2027 em diante entram na CBS/IBS, com redutores proporcionais.","Carteira grande e ainda não medida: levantar contratos e saldo a receber.","Formular consulta à Receita antes do primeiro recolhimento de 2027."] },
+      { rot:"MCMV (DARF 1068)", valor:"RET 4% mantido", txt:"Se afetação e RET forem formalizados até 31/12/2028.",
+        det:["Nova divisão: 2,08% de CBS/IBS + 1,92% de IRPJ/CSLL.","Vale até receber todas as unidades do empreendimento.","1% só para a Faixa Urbano 1."] },
+      { rot:"Paraná Imobiliária", valor:"LC 224 aplicável", txt:"Receita acima de R$ 5 milhões: presunção maior sobre o excedente.",
+        det:["Venda de imóveis: cerca de 0,31% a mais sobre o excedente.","Administração: cerca de 1,09% a mais sobre o excedente.","Os dois CNPJs só de loteamento têm limite próprio."] }
+    ] },
+
+  { id:"i2", grupo:"Imobiliário", titulo:"Loteamentos: opção de 3,65% ou regime regular",
+    chave:"Loteamentos com registro pedido até 31/12/2028 podem travar 3,65% sobre o recebido por todo o prazo das parcelas. Com recebimento em até 30 anos, a maior parte da receita cai no regime pleno, o que tende a favorecer a opção.",
+    blocos:[
+      { rot:"Opção do art. 486", valor:"3,65%", tipo:"ok", txt:"CBS e IBS sobre a receita bruta recebida, sem créditos nem redutores.",
+        det:["Inclui loteamentos já registrados e os novos com registro pedido até 2028.","Pagamento definitivo, salvo distrato.","Se alcançar as parcelas de contratos antigos, também resolve a dúvida das duas leituras: confirmar."],
+        base:"LC 214/2025, art. 486 (redação da LC 227/2026)." },
+      { rot:"Regular 2027–2028", valor:"≈ 2,6% a 3,4%", txt:"Lote de R$ 100 mil, só CBS, antes dos créditos.",
+        det:["Redução de 50%, redutor de ajuste do terreno (R$ 10 mil) e redutor social de R$ 30 mil por lote.","Créditos sobre obras de infraestrutura reduzem ainda mais."] },
+      { rot:"Regular pleno (2033)", valor:"≈ 8,4%", tipo:"alerta", txt:"Mesmo lote, CBS + IBS plenos (estimativa de 28%), antes dos créditos.",
+        det:["Parcelas de 30 anos ficam quase todas nesse período.","Lotes baratos ou com muita infraestrutura podem inverter a conta: simular por loteamento."] },
+      { rot:"Banco de terrenos", valor:"31/12/2026", tipo:"alerta", txt:"Áreas da empresa nessa data podem usar o valor de referência no redutor.",
+        det:["Vale para o regime regular.","Reunir custo e matrícula atualizada de cada área."] }
+    ],
+    extra:{ botao:"Ver comparação por lote", tabela:{ cab:["Cenário","Base","Alíquota","Imposto","% do preço"],
+      linhas:[["Opção de 3,65%","R$ 100.000","3,65%","R$ 3.650","3,65%"],["Regular 2027–2028 (só CBS)","R$ 60.000","4,4% a 5,65%","R$ 2.640 a R$ 3.390","2,6% a 3,4%"],["Regular pleno (2033)","R$ 60.000","14%","R$ 8.400","8,4%"]] },
+      nota:"Premissas: redutor de ajuste de R$ 10 mil por lote, redutor social de R$ 30 mil, CBS de referência entre 8,8% e 11,3% e alíquota plena estimada de 28%, com redução de 50%. Antes dos créditos sobre infraestrutura." } },
+
+  { id:"i3", grupo:"Imobiliário", titulo:"Minha Casa Minha Vida: RET ou regime regular",
+    chave:"Até 2028, manter o RET preserva os 4%. Mas, para casas populares, o regime regular tem redutor social de R$ 100 mil por unidade e créditos da obra, e pode sair mais barato em CBS/IBS. A decisão é por empreendimento.",
+    blocos:[
+      { rot:"1068/01 · incorporação", valor:"4% → 2,08% + 1,92%", txt:"Exige patrimônio de afetação e opção pelo RET antes de 01/01/2029.",
+        det:["Sem créditos e sem redutores durante a transição.","Lançamentos a partir de 2029 vão para o regime regular; o RET continua só para IRPJ e CSLL."] },
+      { rot:"1068/02 · construção por contrato", valor:"Regra a confirmar", tipo:"alerta", txt:"Serviço de construção: redução de 50% com créditos.",
+        det:["Há transição de 0,53% para o RET de construção de interesse social.","Não localizamos regra expressa para o RET de construção de 4%."] },
+      { rot:"Regular: casa de R$ 200 mil", valor:"Base de R$ 70 mil", tipo:"ok", txt:"Redutor social de R$ 100 mil e terreno de R$ 30 mil.",
+        det:["2027–2028: R$ 3.080 a R$ 3.955 de CBS antes dos créditos, contra R$ 4.160 dos 2,08%.","Pleno: R$ 9.800 antes dos créditos da obra."] },
+      { rot:"IRPJ e CSLL fora do RET", valor:"Presumido", tipo:"alerta", txt:"8% e 12% de presunção, com o acréscimo da LC 224 no excedente.",
+        det:["Carga de renda maior que os 1,92% do RET.","Comparar o pacote completo, não só CBS/IBS."] }
+    ] },
+
+  { id:"i4", grupo:"Imobiliário", titulo:"Administração de terceiros e LC 224",
+    chave:"A taxa de administração passa a ter CBS com redução de 50% no recebimento, convivendo com o ISS até 2032. É a receita mais penalizada pela LC 224 na Paraná Imobiliária.",
+    blocos:[
+      { rot:"Administração · 2027", valor:"CBS com redução de 50%", txt:"Fato gerador no pagamento da taxa (percentual fixo sobre o recebido).",
+        det:["ISS cai gradualmente até 2032; IBS sobe até 2033.","Loteador contribuinte aproveita crédito sobre a taxa."],
+        base:"LC 214/2025, art. 252, IV, e art. 261." },
+      { rot:"Base da administradora", valor:"Só a taxa", tipo:"alerta", txt:"O repasse ao loteador não é receita da administradora.",
+        det:["Separar taxa e repasse no contrato, no extrato e no documento fiscal.","Sem separação, a base pode ser questionada."] },
+      { rot:"LC 224 · venda de imóveis", valor:"+0,31%", txt:"Sobre a receita que passa de R$ 5 milhões no ano.",
+        det:["IRPJ 8% → 8,8%; CSLL 12% → 13,2%.","Pelo regime de caixa, o limite é medido sobre o recebido."] },
+      { rot:"LC 224 · administração", valor:"+1,09%", tipo:"alerta", txt:"Presunção de 32% → 35,2% no excedente.",
+        det:["Receita do RET no limite: não confirmado; há argumento para excluir.","Liminares no TRF3 valem só para quem ajuizou."] }
+    ] },
+
+  /* ---------------- VAREJO · SUPERMERCADO ---------------- */
+  { id:"v1", grupo:"Varejo · Supermercado", titulo:"Supermercado · Resumo executivo",
+    chave:"Lucro Real, matriz e duas filiais. A partir de 2027 o mesmo cupom terá quatro tratamentos por produto. O cadastro no CISS passa a decidir o imposto, e o estoque de 31/12/2026 precisa ser inventariado agora.",
+    blocos:[
+      { rot:"Tributação por produto", valor:"0% · 60% · padrão · IS", txt:"Definida por NCM e descrição da lei, não pelo tipo de loja.",
+        det:["Cesta básica e hortifrúti: zero.","Anexos VII e VIII: redução de 60%.","Bebidas e demais: alíquota padrão, com Imposto Seletivo da indústria no custo."] },
+      { rot:"Estoque em 31/12/2026", valor:"Crédito restrito", tipo:"alerta", txt:"No Lucro Real, só itens monofásicos ou com ST da lista legal geram crédito presumido.",
+        det:["Inventário físico valorizado por NCM nas três lojas.","Guardar as notas de entrada; a regulamentação da valoração ainda é aguardada."],
+        base:"LC 214/2025, art. 381." },
+      { rot:"Saldo de PIS/Cofins", valor:"Preservado", tipo:"ok", txt:"Compensa CBS, com prazo de 5 anos mantido.",
+        det:["Precisa estar escriturado nos registros 1100 e 1500 da EFD-Contribuições."],
+        base:"LC 214/2025, art. 378." },
+      { rot:"Imposto Seletivo", valor:"02/02/2027", tipo:"alerta", txt:"Refrigerante 2,6%; cerveja 4,2%; demais alcoólicas 8% a 24%; cigarros 66,7% + R$ 3,50.",
+        det:["Cobrado do fabricante ou importador, chega pelo custo de compra.","MP 1.399/2026 precisa ser convertida em lei."] }
+    ] },
+
+  { id:"v2", grupo:"Varejo · Supermercado", titulo:"Categorias: o que paga quanto em 2027",
+    chave:"Em 2027 entra só a CBS (referência estimada de 8,8% a 11,3%). A margem passa a ser lida por categoria: na alíquota zero não há débito nem crédito de compra, mas os créditos de despesas são mantidos.",
+    blocos:[
+      { rot:"Cesta Básica Nacional (Anexo I)", valor:"0%", tipo:"ok", txt:"Arroz, feijão, leite, carnes, queijos listados, café, pão francês, massas, farinhas básicas.",
+        det:["Carnes bovina, suína, ovina, caprina, aves e peixes (exceto foie gras e peixes nobres listados).","Queijos: muçarela, minas, prato, coalho, ricota, requeijão, provolone, parmesão, fresco e do reino.","Leite, fórmulas infantis, manteiga, margarina, açúcar, sal, aveia, mate, raízes e tubérculos."],
+        base:"LC 214/2025, art. 125 e Anexo I." },
+      { rot:"Hortícolas, frutas e ovos", valor:"0%", tipo:"ok", txt:"Regra própria de alíquota zero.",
+        det:["Itens processados (cortados e embalados) podem mudar de NCM e de tratamento."],
+        base:"LC 214/2025, art. 148 e Anexo XV." },
+      { rot:"Outros alimentos e higiene listados", valor:"≈ 3,5% a 4,5%", txt:"Redução de 60%: Anexos VII e VIII.",
+        det:["Detalhe nas duas próximas telas."] },
+      { rot:"Bebidas e demais produtos", valor:"≈ 8,8% a 11,3%", tipo:"alerta", txt:"Alíquota padrão; bebidas com Imposto Seletivo no custo.",
+        det:["Monofásicos (bebidas frias, higiene e perfumaria) passam a ter CBS na venda, com crédito na compra: refazer preço."] }
+    ],
+    extra:{ botao:"Ver tabela por categoria", tabela:{ cab:["Categoria","Base legal","Tratamento","CBS 2027 estimada"],
+      linhas:[["Cesta Básica Nacional","Art. 125 e Anexo I","Alíquota zero","0%"],["Hortícolas, frutas e ovos","Art. 148 e Anexo XV","Alíquota zero","0%"],["Outros alimentos listados","Art. 135 e Anexo VII","Redução de 60%","≈ 3,5% a 4,5%"],["Higiene e limpeza listados","Art. 136 e Anexo VIII","Redução de 60%","≈ 3,5% a 4,5%"],["Bebidas","Regra geral + Imposto Seletivo","Padrão","≈ 8,8% a 11,3%"],["Demais produtos","Regra geral","Padrão","≈ 8,8% a 11,3%"]] } } },
+
+  { id:"v3", grupo:"Varejo · Supermercado", titulo:"Anexo VII: alimentos com redução de 60%",
+    chave:"O Anexo VII é uma lista fechada por NCM e descrição. Produtos parecidos na mesma gôndola podem ter tratamentos diferentes: pão francês zero, pão de forma 60%; leite zero, iogurte 60%; massa comum zero, massa recheada 60%.",
+    blocos:[
+      { rot:"Lácteos processados", valor:"60%", txt:"Iogurte, leite fermentado, bebidas e compostos lácteos.",
+        det:["NCM 0403.20.00, 0403.90.00 e 2202.99.00.","Leite comum continua no Anexo I (zero)."] },
+      { rot:"Padaria e massas", valor:"60%", txt:"Pão de forma (1905.90.10); massas recheadas e instantâneas (1902.20 e 1902.30).",
+        det:["Pão francês: zero (Anexo I).","Massa alimentícia simples: zero (Anexo I)."] },
+      { rot:"Óleos, farinhas e cereais", valor:"60%", txt:"Óleos vegetais (soja, canola, girassol e outros); farinhas, grumos, sêmolas e grãos fora do Anexo I; amido de milho.",
+        det:["Farinhas de mandioca, milho e trigo e aveia: zero (Anexo I).","Óleo de milho: confirmar enquadramento."] },
+      { rot:"Outros itens", valor:"60%", txt:"Mel natural; sucos e polpas sem açúcar e sem conservante; extrato de tomate; crustáceos e moluscos (exceto lagosta).",
+        det:["Mel: 0409.00.00.","Suco com açúcar adicionado: alíquota padrão (e Imposto Seletivo se açucarado 2202.10.00)."] }
+    ],
+    extra:{ botao:"Ver lista detalhada do Anexo VII", tabela:{ cab:["Grupo","Exemplos e NCM"],
+      linhas:[["Crustáceos e moluscos","Camarão, lula, polvo, ostras; exceto lagosta e lagostim (0306, 0307)"],["Lácteos processados","Iogurte, leite fermentado, bebidas e compostos lácteos (0403.20.00, 0403.90.00, 2202.99.00)"],["Mel natural","0409.00.00"],["Farinhas, grumos, sêmolas e grãos","Os que não estão no Anexo I (1101 a 1106, 1208)"],["Amido de milho","Maisena e similares"],["Óleos vegetais","Soja, canola, girassol, algodão, palma (15.07 a 15.15)"],["Massas recheadas e instantâneas","1902.20 e 1902.30"],["Sucos e polpas naturais","Sem açúcar, adoçante ou conservante"],["Pão de forma","1905.90.10"],["Extrato de tomate","Conferir NCM e descrição"]] },
+      nota:"O Anexo VII tem 17 grupos com descrições e exceções. A tabela traz os de maior giro; a parametrização deve usar o texto integral." } },
+
+  { id:"v4", grupo:"Varejo · Supermercado", titulo:"Higiene e limpeza, produção própria e restaurante",
+    chave:"A redução de 60% em higiene e limpeza vale só para 7 itens. Na produção própria, o NCM do produto vendido decide. O restaurante tem regime próprio, com redução de 40%.",
+    blocos:[
+      { rot:"Anexo VIII (7 itens)", valor:"60%", txt:"Sabonete, creme dental, escova de dentes, papel higiênico, água sanitária, sabão em barra e fraldas.",
+        det:["NCM: 3401.11.90, 3306.10.00, 9603.21.00, 4818.10.00, 3808.94.19, 3401.19.00, 9619.00.00.","Detergente, amaciante, desodorante, xampu e demais: alíquota padrão."],
+        base:"LC 214/2025, art. 136 e Anexo VIII." },
+      { rot:"Padaria, açougue e frios", valor:"Por NCM", txt:"Pão francês e cortes crus: zero. Pão de forma: 60%. Presunto e mortadela: padrão.",
+        det:["Bolos, doces e salgados: em regra, alíquota padrão.","Cozidos, empanados e preparados saem do capítulo 02.","Embutidos (16.01: linguiça, salsicha, mortadela, salame) e preparações de carne (16.02: presunto, peito de peru, hambúrguer): alíquota padrão.","Bacon, charque e carne seca (0210 do Anexo I): zero."] },
+      { rot:"Restaurante (almoço)", valor:"Redução de 40%", tipo:"ok", txt:"Alimentação e bebidas não alcoólicas preparadas no local.",
+        det:["CBS 2027 estimada entre 5,3% e 6,8%.","Fora do regime: bebidas alcoólicas, produtos revendidos sem preparo e refeições a empresa sob contrato.","Gorjeta de até 15% repassada ao empregado sai da base.","Cliente empresa não aproveita crédito."],
+        base:"LC 214/2025, arts. 273 a 276." },
+      { rot:"Comida pronta para levar", valor:"Redução de 40%", tipo:"ok", txt:"Frango assado e marmita vendidos como refeição do restaurante.",
+        det:["Preparada no local e vendida pelo cardápio e pelo caixa do restaurante.","Em gôndola, com código de barras, pode ser tratada pelo NCM (capítulo 16, alíquota padrão).","Manter toda a comida pronta no fluxo do restaurante, separado no CISS."] }
+    ] },
+
+  { id:"v5", grupo:"Varejo · Supermercado", titulo:"Compras, clientes e sistemas",
+    chave:"O crédito depende do fornecedor e o cliente empresa depende da NF-e. No CISS Poder, um erro de cadastro pode rejeitar a NFC-e e parar o caixa.",
+    blocos:[
+      { rot:"Fornecedor do Simples", valor:"Crédito menor", tipo:"alerta", txt:"Limitado ao que o fornecedor recolheu no Simples.",
+        det:["Opção dos fornecedores pelo regime regular no 1º semestre/2027 encerrou em 30/10/2026.","Negociar preço ou opção para o 2º semestre."] },
+      { rot:"Cliente empresa", valor:"NF-e", txt:"Restaurantes e empresas do Grupo precisam de NF-e com IBS/CBS destacados.",
+        det:["NFC-e serve só para consumidor final.","Sem NF-e, o cliente perde o crédito e tende a migrar para o atacado."] },
+      { rot:"Consumidor final", valor:"CPF na nota", txt:"Permite a devolução de tributos às famílias de baixa renda.",
+        det:["Incentivar o CPF no caixa."] },
+      { rot:"CISS Poder", valor:"Cadastro", tipo:"alerta", txt:"NCM, descrição, CST e cClassTrib coerentes em cada item.",
+        det:["Confirmar versão para 2027 e regras de rejeição.","Atualização em massa de cClassTrib, apuração da CBS e crédito do estoque.","Integração com a Domínio."] }
+    ] },
+
+  /* ---------------- MINERAÇÃO · PEDREIRA ---------------- */
+  { id:"m1", grupo:"Mineração · Pedreira", titulo:"Pedreira de basalto · Resumo executivo",
+    chave:"A brita fica fora do Imposto Seletivo, mas troca 3,65% de PIS/Cofins cumulativos por CBS cheia com crédito. Como a folha não gera crédito, a carga líquida tende a subir, e há o risco de o ICMS passar a incidir sobre a CBS.",
+    blocos:[
+      { rot:"Imposto Seletivo", valor:"Não incide", tipo:"ok", txt:"Brita não está na lista de bens minerais (minério de ferro, petróleo, gás e carvão).",
+        det:["Teto de 0,25% na extração só para os minerais listados no Anexo XVII.","Para esses minerais, alíquota zero até 31/12/2027 (MP 1.399/2026)."],
+        base:"LC 214/2025, arts. 409 a 438 e Anexo XVII." },
+      { rot:"CBS e IBS", valor:"Alíquota padrão", tipo:"alerta", txt:"Sem redução; frete embutido entra na base.",
+        det:["Crédito confirmado: manutenção de máquinas e caminhões, diesel, energia do britador e explosivos.","Também geram crédito: peças, serviços de terceiros e compra de máquinas e caminhões.","Salários não geram crédito; a CBS não incide sobre a folha."] },
+      { rot:"Carga líquida 2027", valor:"+0,8 a +3,0 p.p.", tipo:"alerta", txt:"CBS líquida contra os 3,65% atuais, com crédito de manutenção, diesel, energia e explosivos.",
+        det:["Cenários de compras com crédito de 30% a 40% da receita.","A CBS não incide sobre a folha, mas a folha não gera crédito: quanto maior o peso dela no custo, menor o crédito proporcional.","Se só a manutenção desse crédito (≈ 10% da receita), o aumento seria de 3,4 a 5,2 p.p."] },
+      { rot:"LC 224", valor:"+0,31%", txt:"Presunção 8% → 8,8% e 12% → 13,2% na receita acima de R$ 5 milhões.",
+        det:["A partir de 2027, o Presumido perde a vantagem do PIS/Cofins cumulativo: simular o Lucro Real."] }
+    ] },
+
+  { id:"m2", grupo:"Mineração · Pedreira", titulo:"Pedreira: simulação, ICMS e clientes",
+    chave:"Em cada R$ 1 milhão vendido, a CBS líquida fica entre R$ 37,8 mil e R$ 71,2 mil, contra R$ 30,3 mil de PIS/Cofins hoje. O preço precisa ser recalculado por tipo de cliente.",
+    blocos:[
+      { rot:"ICMS sobre a CBS", valor:"+1,2 a +1,6 p.p.", tipo:"alerta", txt:"Estados, inclusive MS, indicam incluir CBS e IBS na base do ICMS a partir de 2027.",
+        det:["Há sentença em Santos (SP) afastando a inclusão.","Avaliar ação preventiva antes de janeiro de 2027."] },
+      { rot:"ICMS da brita", valor:"Integral", txt:"Convênio ICMS 13/1994 autoriza redução para pedra britada (SP usa carga de 12%).",
+        det:["Verificar se o RICMS-MS prevê benefício semelhante.","PL 174/2026 propõe alíquota modal de 19%."] },
+      { rot:"Clientes que não creditam", valor:"PF, Simples, Grupo", tipo:"alerta", txt:"Para eles, a CBS vira custo; construtoras do regime regular creditam.",
+        det:["Prefeituras: regra de compras governamentais (art. 472).","Imobiliária do Grupo em RET ou na opção de 3,65% não recupera a CBS da brita."] },
+      { rot:"CFEM", valor:"1%", txt:"Não é tributo e não muda com a reforma.",
+        det:["Acompanhar a dedução da CBS e do IBS da base da CFEM."] }
+    ],
+    extra:{ botao:"Ver simulação sobre R$ 1 milhão", tabela:{ cab:["Item","Hoje","Compras 20%","Compras 30%","Compras 40%"],
+      linhas:[["Base sem ICMS","R$ 830.000","R$ 830.000","R$ 830.000","R$ 830.000"],["PIS/Cofins 3,65%","R$ 30.295","—","—","—"],["CBS bruta (8,8% a 11,3%)","—","R$ 73.040 a R$ 93.790","R$ 73.040 a R$ 93.790","R$ 73.040 a R$ 93.790"],["(−) Crédito","—","R$ 17.600 a R$ 22.600","R$ 26.400 a R$ 33.900","R$ 35.200 a R$ 45.200"],["CBS líquida","—","R$ 55.440 a R$ 71.190","R$ 46.640 a R$ 59.890","R$ 37.840 a R$ 48.590"],["Aumento sobre hoje","—","+R$ 25.145 a +R$ 40.895","+R$ 16.345 a +R$ 29.595","+R$ 7.545 a +R$ 18.295"]] },
+      nota:"ICMS de 17% incluído no preço, como hoje. Não considera o eventual ICMS sobre a CBS." } },
+
+  /* ---------------- FRIGORÍFICO ---------------- */
+  { id:"f1", grupo:"Frigorífico", titulo:"Frigorífico · Resumo executivo",
+    chave:"A carne sai com alíquota zero e o boi entra com crédito. Como o gado vem principalmente do produtor PF do Grupo, o Grupo paga a CBS numa ponta e espera o ressarcimento na outra: o tema central é caixa.",
+    blocos:[
+      { rot:"Venda de carne e miúdos", valor:"0%", tipo:"ok", txt:"Cesta básica (Anexo I, item 19); créditos mantidos.",
+        det:["Venda ao supermercado do Grupo: zero na venda e na revenda, neutra.","Subprodutos (couro, sebo, ossos) em regra alíquota padrão, mas abaixo de 1% da venda."],
+        base:"LC 214/2025, art. 125 e Anexo I." },
+      { rot:"Boi do PF do Grupo", valor:"Crédito integral", txt:"PF no regime regular destaca CBS; frigorífico credita.",
+        det:["Alíquota do gado em pé: padrão até confirmar o NCM 0102 no Anexo IX.","Funrural retido pelo frigorífico: 1,63% → 1,76% em 03/2027."] },
+      { rot:"Boi de pequenos produtores", valor:"Crédito presumido", tipo:"alerta", txt:"Art. 168: CP = VO × C ÷ (1 + C), com ressarcimento.",
+        det:["Percentual C ainda não publicado para 2027.","O custo do boi desses fornecedores segue em aberto."] },
+      { rot:"ICMS", valor:"Benefício até 31/12/2026", tipo:"alerta", txt:"Redução de base do setor (Decreto 12.056/2006).",
+        det:["Confirmar a renovação para 2027.","PL 174/2026: contribuição de até 7% sobre benefícios acima de R$ 1,5 milhão/mês."] }
+    ] },
+
+  { id:"f2", grupo:"Frigorífico", titulo:"Frigorífico: saldo credor e caixa do Grupo",
+    chave:"Cada R$ 1 milhão de boi comprado do PF do Grupo gera de R$ 35 mil a R$ 113 mil de saldo credor no frigorífico, conforme o gado em pé tenha ou não redução de 60%. Esse valor só volta pelo ressarcimento.",
+    blocos:[
+      { rot:"Gado sem redução", valor:"R$ 88 a 113 mil", tipo:"alerta", txt:"Saldo credor por R$ 1 milhão de gado (CBS de 8,8% a 11,3%).",
+        det:["O PF recolhe a CBS; o frigorífico acumula o crédito.","Débito do frigorífico quase zero."] },
+      { rot:"Gado com redução de 60%", valor:"R$ 35 a 45 mil", txt:"Se o NCM 0102 tiver a redução confirmada.",
+        det:["A mesma pendência do estudo do produtor PF muda o saldo retido em mais da metade."] },
+      { rot:"Ressarcimento", valor:"Mensal desde jan/2027", tipo:"ok", txt:"Escrituração limpa e conciliação entre a nota do PF e o crédito.",
+        det:["Verificar programa de conformidade para reduzir prazo.","Confirmar prazos e requisitos no regulamento."] },
+      { rot:"Gestão interna", valor:"Prazo do boi", txt:"Alinhar o pagamento do boi ao PF com o ciclo de ressarcimento.",
+        det:["As duas pontas são do Grupo: a decisão é financeira, não comercial.","Frigodata precisa apurar o saldo credor e o crédito presumido."] }
+    ] },
+
+  /* ---------------- RÁDIO ---------------- */
+  { id:"r1", grupo:"Comunicação · Rádio", titulo:"Rádio FM · Resumo executivo",
+    chave:"A receita de programação fica imune à CBS e ao IBS: a rádio deixa de pagar 3,65% de PIS/Cofins. A dúvida é se a CBS paga nas compras volta como crédito; nos dois cenários a carga cai.",
+    blocos:[
+      { rot:"Receita de programação", valor:"Imune", tipo:"ok", txt:"Radiodifusão sonora de recepção livre e gratuita.",
+        det:["Publicidade, patrocínio e espaço na grade.","Base constitucional (art. 156-A, § 1º, XI) repetida na LC 214/2025, art. 9º, VI.","O critério é a modalidade do serviço, não a natureza da emissora."] },
+      { rot:"Créditos das compras", valor:"A validar", tipo:"alerta", txt:"Leitura do art. 51, § 2º: mantidos. Orientação da ABERT: sem apuração de créditos.",
+        det:["Confirmar no Decreto 12.955/2026 e com a ABERT ou a Midiacom-MS.","Se mantidos: saldo credor e ressarcimento."] },
+      { rot:"Efeito por R$ 1 milhão", valor:"+R$ 36 a 65 mil/ano", tipo:"ok", txt:"Sem crédito: ≈ R$ 36,5 mil (fim do PIS/Cofins). Com crédito: R$ 49,7 a 64,8 mil.",
+        det:["Sem crédito, a CBS das compras vira custo embutido no preço dos fornecedores.","Com crédito, compras de 15% a 25% da receita."] },
+      { rot:"Cuidados", valor:"Segregar receitas", tipo:"alerta", txt:"Site, redes sociais, eventos e produção para terceiros pagam alíquota padrão.",
+        det:["Emitir com CST e cClassTrib de imunidade.","Empresas do Grupo que anunciam não terão crédito; revisar o preço sem o PIS/Cofins embutido."] }
+    ] },
+
+  { id:"e1", grupo:"Energia · PCH", titulo:"Paraná Energética · Resumo executivo",
+    chave:"A usina está na geração distribuída compartilhada. Os regulamentos tiram essa modalidade da exclusão de CBS e IBS sobre a energia compensada, e o rateio pode passar a pagar CBS. Para quem credita, o efeito é de caixa; o contrato de rateio define o resto.",
+    blocos:[
+      { rot:"Enquadramento", valor:"GD compartilhada", tipo:"alerta", txt:"Energia injetada e compensada em CNPJs diferentes do Grupo.",
+        det:["Lei 14.300/2022: exige consórcio, cooperativa, condomínio ou associação.","Limite de 5 MW para fonte hídrica; PCH pela ANEEL é acima de 5 MW. Conferir a potência no SIGA."] },
+      { rot:"Conta de energia", valor:"Risco de CBS", tipo:"alerta", txt:"O art. 28, § 3º exclui só o autoconsumo local; os regulamentos afastam a geração compartilhada.",
+        det:["Decreto 12.955/2026 e Resolução CGIBS 6/2026, art. 15, § 2º, II.","Quem está no regime regular credita: efeito de caixa.","Tese de não incidência: cada consorciado gera para si (LC 214, art. 4º)."] },
+      { rot:"Rateio por R$ 1 milhão", valor:"+R$ 54 a 59 mil/ano", tipo:"ok", txt:"Se for contraprestação: CBS de R$ 88 a 113 mil, creditada pelas empresas; deixa de pagar 3,65%.",
+        det:["Créditos das compras da usina estimados em 20% da receita.","Se for reembolso de custos do consórcio: tese de não incidência (art. 26, § 1º)."] },
+      { rot:"Terceiros", valor:"CBS padrão", tipo:"alerta", txt:"Energia compensada não pode ser vendida: revisar a natureza dos contratos.",
+        det:["Cessão ou locação de cotas: CBS sobre o valor.","Comprador do regime regular credita; rever cláusula de tributos."] }
+    ] },
+
+  { id:"s1", grupo:"Simples Nacional", titulo:"Simples Nacional · IBS e CBS dentro ou fora do DAS",
+    chave:"Das quatro empresas, só a Oficina / Auto Peças sai do DAS em janeiro. As outras ficam no DAS no 1º semestre; a próxima opção é em março de 2027, com efeito em julho.",
+    blocos:[
+      { rot:"Prazos", valor:"Março/2027", tipo:"alerta", txt:"A opção para jan–jun/2027 encerrou em 30/10/2026. Próxima janela em março, efeito em julho.",
+        det:["Resoluções CGSN 186/2026 e 194/2026.","Confirmar no Portal se quem optou pode voltar ao DAS na janela de março."] },
+      { rot:"Dentro do DAS", valor:"Crédito limitado", tipo:"alerta", txt:"Não credita as compras; o cliente credita só o que foi pago no DAS.",
+        det:["Bom quando o cliente é pessoa física ou não credita.","Supermercado e frigorífico (Lucro Real) perdem o crédito de 9,25% que hoje tomam sobre compras do Simples."] },
+      { rot:"Regime regular", valor:"Crédito integral", tipo:"ok", txt:"CBS cheia na venda, crédito das compras e crédito integral para o cliente.",
+        det:["Bom quando o cliente é empresa do regime regular e as compras têm CBS.","Exige apuração mensal, escrituração de créditos e PGDAS ajustado."] },
+      { rot:"Porte", valor:"Abaixo de R$ 3,6 mi", tipo:"ok", txt:"As quatro ficam dentro do sublimite: ICMS e ISS continuam no DAS.",
+        det:[] }
+    ] },
+  { id:"s2", grupo:"Simples Nacional", titulo:"Simples Nacional · As quatro empresas",
+    chave:"A opção da Auto Peças foi acertada. Pedra e Areia precisa de simulação por tipo de cliente. Serviços Administrativos é praticamente neutro no Grupo. Revenda de Gás fica no DAS.",
+    blocos:[
+      { rot:"Oficina / Auto Peças", valor:"+R$ 49 a 63 mil", tipo:"ok", txt:"Por R$ 1 milhão vendido: crédito das peças que no DAS viraria custo. Clientes só do Grupo.",
+        det:["Compras de 70% da venda, 80% de fornecedores do regime normal.","Parametrizar NF-e com CBS, apuração mensal e PGDAS."] },
+      { rot:"Pedra e Areia", valor:"Simular", tipo:"alerta", txt:"No DAS, a CBS da brita da pedreira vira custo (R$ 40 a 51 mil por R$ 1 milhão).",
+        det:["No regime regular, pessoa física e prefeituras pagam a CBS cheia.","Simular com 12 meses de vendas por tipo de cliente.","Avaliar venda direta pela pedreira."] },
+      { rot:"Serviços Administrativos", valor:"Neutro", tipo:"ok", txt:"A folha não tem CBS; o que a prestadora paga, o Grupo credita.",
+        det:["Regime regular só acrescenta crédito de aluguel, energia e sistemas.","Revisar critério de cobrança e contratos com o Grupo."] },
+      { rot:"Revenda de Gás", valor:"Manter no DAS", tipo:"ok", txt:"GLP com cobrança única na origem (LC 214, arts. 172 a 180). Cerca de R$ 240 mil por ano.",
+        det:["Conferir a segregação do GLP no PGDAS de 2027.","Avaliar se o CNPJ separado se justifica."] }
+    ] },
+
+  { id:"c1", grupo:"Clientes externos", titulo:"Clientes externos · Pilates, associações e igreja",
+    chave:"Para os três, a reforma muda pouco: o estúdio fica no DAS, as associações vivem de doações e convênios, e a igreja só tem dízimos e ofertas. O ponto de atenção são os convênios.",
+    blocos:[
+      { rot:"Estúdio de pilates", valor:"Manter no DAS", tipo:"ok", txt:"95% pilates para particulares. Regime regular cobraria CBS cheia de quem não credita.",
+        det:["Fisioterapia no Anexo III (NBS 1.2301.92.00), redução de 60%.","Pilates como aula tende a alíquota cheia.","NFS-e com NBS distintos; acompanhar o Fator R."] },
+      { rot:"Associações", valor:"Revisar convênios", tipo:"alerta", txt:"Doações fora da incidência. Convênio que remunera serviço ao órgão pode ser tributado.",
+        det:["Educação: imunidade (CF, art. 150, VI, c) se cumprir o art. 14 do CTN.","Cultural: sem imunidade; isenção de IRPJ não alcança IBS e CBS.","Acompanhar o PLP 236/2026."] },
+      { rot:"Igreja", valor:"Nada a recolher", tipo:"ok", txt:"Dízimos e ofertas: doações, com imunidade de templos (CF, art. 150, VI, b).",
+        det:["Controlar entradas por origem.","Analisar antes qualquer receita nova (cantina, eventos, aluguel)."] },
+      { rot:"Compras", valor:"Custo", tipo:"alerta", txt:"Nos três, a CBS das compras é custo, sem crédito, como hoje ocorre com ICMS e PIS/Cofins.",
+        det:[] }
+    ] },
+
+  /* ---------------- PLANO ---------------- */
+  { id:"plano", grupo:"Plano de ação", titulo:"Plano de ação", plano:true,
+    chave:"Prioridade para o que fecha até 31/12/2026: redutor de ajuste dos imóveis, inventário do supermercado, parametrização dos sistemas e rotinas de crédito. Em seguida, Funrural (31/01) e opções do Simples (março).",
+    marcos:[
+      { data:"15/12/2026", txt:"Senado fixa a alíquota da CBS de 2027", urg:true },
+      { data:"31/12/2026", txt:"Redutor de ajuste dos imóveis e inventário do supermercado", urg:true },
+      { data:"01/01/2027", txt:"CBS entra no lugar de PIS/Cofins" },
+      { data:"31/01/2027", txt:"Opção do Funrural" },
+      { data:"02/02/2027", txt:"Imposto Seletivo em vigor" },
+      { data:"Mar/2027", txt:"Opções do Simples para o 2º semestre" }
+    ],
+    acoes:[
+      ["Produtor PF","Confirmar NCM 0102 (gado em pé) no Anexo IX ou regra específica","Fiscal","Antes de 01/01/2027","Pendente"],
+      ["Produtor PF","Confirmar registro MAPA do produto semente de capim","Fiscal","Dez/2026","Pendente"],
+      ["Produtor PF","Simular e decidir a opção do Funrural (folha ou receita) e comunicar compradores","Fiscal / RH","31/01/2027","Pendente"],
+      ["Produtor PF","Revisar cláusula de tributos nos contratos com ADM, Cargill e frigoríficos","Fiscal / Jurídico","Dez/2026","Pendente"],
+      ["Produtor PF","Parametrizar cClassTrib, CST e NCM da NF-e do produtor (Protheus / Domínio)","Fiscal / TI","Dez/2026","Pendente"],
+      ["Produtor PF","Revisar contratos de arrendamento e parceria (partilha real e cláusula de CBS/IBS)","Contábil / Jurídico","1º tri/2027","Pendente"],
+      ["Holdings","Confirmar acórdão do Tema 1.348 e avaliar restituição de ITBI pago","Contábil / Jurídico","1º tri/2027","Pendente"],
+      ["Holdings","Concluir registros de integralização pendentes e montar o comparativo custo x valor de referência por imóvel","Contábil / Jurídico","31/12/2026","Pendente"],
+      ["Holdings","Levantar inscrições imobiliárias, valor venal e PGV dos 3 municípios","Contábil","1º tri/2027","Pendente"],
+      ["Holdings","Simular CBS sobre aluguéis em 2027 e opção de transição (3,65%) dos contratos antigos","Fiscal","Após 15/12/2026","Pendente"],
+      ["Holdings","Acompanhar PL 175/2026 (ITCMD) e decidir o calendário de doações de quotas","Diretoria / Jurídico","Contínuo","Pendente"],
+      ["Imobiliário","Extrair a carteira de contratos de lotes (data, saldo, juros e correção) por loteamento e CNPJ","Contábil / TI","Dez/2026","Pendente"],
+      ["Imobiliário","Simular a opção de 3,65% (art. 486) por loteamento e formular consulta sobre os contratos até 2026","Fiscal / Jurídico","1º tri/2027","Pendente"],
+      ["Imobiliário","Mapear MCMV (afetação, RET, 1068/01 ou /02) e decidir RET x regular para lançamentos até 2028","Fiscal / Diretoria","Dez/2026","Pendente"],
+      ["Imobiliário","Separar taxa e repasse nos contratos de administração de terceiros","Jurídico / Fiscal","Dez/2026","Pendente"],
+      ["Supermercado","Inventário físico valorizado por NCM nas três lojas, separando monofásicos e ST","Fiscal / Operação","31/12/2026","Pendente"],
+      ["Supermercado","Revisar cadastro no CISS (NCM, descrição, CST, cClassTrib) e testar NFC-e de 2027","Fiscal / TI","Dez/2026","Pendente"],
+      ["Supermercado","Conferir saldos de PIS/Cofins (1100 e 1500) e de ICMS","Fiscal","Dez/2026","Pendente"],
+      ["Supermercado","Refazer preço por categoria e segregar o restaurante (redução de 40%)","Comercial / Fiscal","Jan/2027","Pendente"],
+      ["Pedreira","Levantar gasto com manutenção, diesel, energia e explosivos e recalcular preço por tipo de cliente","Contábil / Comercial","Dez/2026","Pendente"],
+      ["Pedreira","Avaliar ação preventiva contra CBS/IBS na base do ICMS e benefício de ICMS da brita em MS","Jurídico / Fiscal","Dez/2026","Pendente"],
+      ["Frigorífico","Projetar o saldo credor mensal de 2027 e montar a rotina de ressarcimento","Controladoria / Fiscal","Dez/2026","Pendente"],
+      ["Frigorífico","Confirmar renovação do benefício de ICMS e validar o Frigodata para 2027","Fiscal / TI","Dez/2026","Pendente"],
+      ["Rádio","Parametrizar imunidade, confirmar a manutenção de créditos e, se confirmada, montar a rotina de ressarcimento","Fiscal / TI","Dez/2026","Pendente"],
+      ["Energia","Confirmar potência e modalidade (SIGA/Energisa) e definir a natureza do rateio e dos contratos com terceiros","Fiscal / Jurídico","Dez/2026","Pendente"],
+      ["Energia","Simular as faturas de 2027 com CBS sobre o consumo total e avaliar medida de não incidência","Fiscal / Jurídico","1º tri/2027","Pendente"],
+      ["Simples","Auto Peças: parametrizar NF-e com CBS, apuração mensal e PGDAS sem IBS e CBS","Fiscal / TI","Dez/2026","Pendente"],
+      ["Simples","Simular DAS x regime regular para Pedra e Areia e Serviços Administrativos e exercer as opções em março","Fiscal / Diretoria","Mar/2027","Pendente"],
+      ["Clientes externos","Classificar NBS do estúdio e revisar o objeto dos convênios das associações","Fiscal","Jan/2027","Pendente"],
+      ["Geral","Acompanhar resolução do Senado sobre a alíquota da CBS 2027 e o PL 174/2026 (ICMS MS)","Fiscal","15/12/2026","Pendente"]
+    ] }
+];
+
+/* ============================================================
+   MOTOR DA APRESENTAÇÃO
+   ============================================================ */
+const CHAVE_LS = "apres_holdings_pf_v1";
+const CHAVE_NOTAS = "apres_holdings_pf_notas_v1";
+let atual = 0, editando = false;
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function ls(k){ try { return JSON.parse(localStorage.getItem(k) || "null"); } catch(e){ return null; } }
+function lsSet(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch(e){ return false; } }
+
+function montar(){
+  const menu = document.getElementById("menu"), palco = document.getElementById("palco");
+  menu.innerHTML = ""; palco.innerHTML = "";
+  let grupoAnterior = "";
+  TELAS.forEach((t, i) => {
+    if (t.grupo !== grupoAnterior) {
+      const g = document.createElement("div"); g.className = "grupo"; g.textContent = t.grupo; menu.appendChild(g);
+      grupoAnterior = t.grupo;
+    }
+    const a = document.createElement("a"); a.textContent = t.titulo; a.onclick = () => mostrar(i); menu.appendChild(a);
+    palco.appendChild(criarTela(t, i));
+  });
+  aplicarEdicoes();
+  const notas = ls(CHAVE_NOTAS) || {};
+  document.querySelectorAll(".notas").forEach(n => {
+    n.innerHTML = notas[n.dataset.n] || "";
+    n.addEventListener("input", () => { const d = ls(CHAVE_NOTAS) || {}; d[n.dataset.n] = n.innerHTML; lsSet(CHAVE_NOTAS, d); });
+  });
+  ligarEdicao();
+  mostrar(Math.min(atual, TELAS.length - 1));
+}
+
+const MONO = { "Visão consolidada":"VC","Holdings patrimoniais":"HP","Produtor rural PF":"PR","Imobiliário":"IM","Varejo · Supermercado":"SM","Mineração · Pedreira":"PD","Frigorífico":"FR","Comunicação · Rádio":"RD","Energia · PCH":"EN","Simples Nacional":"SN","Clientes externos":"CE","Plano de ação":"PA" };
+function mono(g){ return MONO[g] || g.split(/\s+/).map(w => w[0]).join("").slice(0,2).toUpperCase(); }
+function seloTipo(tp){ return tp === "ok" ? "Favorável" : tp === "alerta" ? "Atenção" : "Referência"; }
+function grafico(gf){
+  const W = 900, rowH = 42, top = 26, left = 290, right = 110, n = gf.itens.length, H = top + n*rowH + 34;
+  const vals = gf.itens.flatMap(x => [x.min, x.max]);
+  const lo = Math.min(-20, Math.floor(Math.min(...vals)/20)*20), hi = Math.max(20, Math.ceil(Math.max(...vals)/20)*20);
+  const X = v => left + (v - lo) / (hi - lo) * (W - left - right);
+  let g = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(gf.titulo)}">`;
+  for (let v = lo; v <= hi; v += 20) {
+    g += `<line x1="${X(v)}" x2="${X(v)}" y1="${top-8}" y2="${H-26}" stroke="${v===0?"#0B2545":"#E3EBF4"}" stroke-width="${v===0?1.5:1}"/>`;
+    g += `<text x="${X(v)}" y="${H-8}" font-size="11" text-anchor="middle" fill="#8A97A8">${v>0?"+":""}${v}</text>`;
+  }
+  gf.itens.forEach((it, r) => {
+    const y = top + r*rowH, pos = it.max > 0, cor = pos ? "#1E8E5A" : "#C96A14", fundo = pos ? "#E3F4EB" : "#FCEBDA";
+    const x0 = X(0), x1 = X(pos ? it.max : it.min), xa = X(it.min), xb = X(it.max);
+    g += `<text x="${left-14}" y="${y+17}" font-size="13" text-anchor="end" fill="#1A2433">${esc(it.rot)}</text>`;
+    g += `<rect x="${Math.min(x0,x1)}" y="${y+4}" width="${Math.abs(x1-x0)}" height="20" rx="5" fill="${fundo}"/>`;
+    g += `<rect x="${xa}" y="${y+4}" width="${Math.max(3,xb-xa)}" height="20" rx="5" fill="${cor}"/>`;
+    const lbl = `${it.min>0?"+":""}${it.min} a ${it.max>0?"+":""}${it.max}`;
+    g += `<text x="${pos ? xb+8 : x0+8}" y="${y+18}" font-size="12" font-weight="700" text-anchor="start" fill="${cor}">${lbl}</text>`;
+  });
+  return g + `</svg>`;
+}
+function criarTela(t, i){
+  const s = document.createElement("section");
+  s.className = "slide"; s.id = "t-" + t.id;
+  const k = t.id;
+  if (t.capa) {
+    const grupos = [...new Set(TELAS.filter(x => !x.capa).map(x => x.grupo))];
+    const segs = grupos.filter(g => g !== "Visão consolidada" && g !== "Plano de ação").length;
+    const val = TELAS.find(x => x.id === "val"), pl = TELAS.find(x => x.plano);
+    const nVal = val && val.extra ? val.extra.tabela.linhas.length : 0, nAc = pl ? pl.acoes.length : 0;
+    s.innerHTML = `<div class="capa"><div class="heroi">
+      <div class="sobre">Estudo da Reforma Tributária · por segmento</div>
+      <div class="grande" data-k="${k}-tit">Grupo Paraná: CBS, IBS e Imposto Seletivo em 10 segmentos</div>
+      <div class="sub" data-k="${k}-sub">O que muda, quanto custa e o que precisamos decidir antes de 2027</div>
+      <div class="kpis">
+        <div class="kpi"><b>${segs}</b><span>segmentos analisados</span></div>
+        <div class="kpi"><b>${TELAS.length - 1}</b><span>telas de análise</span></div>
+        <div class="kpi"><b>${nAc}</b><span>ações no plano</span></div>
+        <div class="kpi"><b>${nVal}</b><span>pontos a validar</span></div>
+      </div></div>
+      <div class="roteiro">${grupos.map(g => {
+        const idx = TELAS.findIndex(x => x.grupo === g), tl = TELAS.filter(x => x.grupo === g);
+        const bl = tl.flatMap(x => x.blocos || []), o = bl.filter(b => b.tipo === "ok").length, a = bl.filter(b => b.tipo === "alerta").length, nn = bl.length - o - a;
+        const termo = bl.length ? `<div class="termo" title="Favorável · Atenção · Referência"><span class="o" style="flex:${o}"></span><span class="a" style="flex:${a}"></span><span class="n" style="flex:${nn}"></span></div>` : "";
+        return `<div class="card" onclick="mostrar(${idx})"><div class="mono">${mono(g)}</div><div style="flex:1"><b>${esc(g)}</b><small>${tl.length} ${tl.length > 1 ? "telas" : "tela"}</small>${termo}${bl.length ? `<div class="cont-t"><span style="color:var(--ok)">${o} ${o === 1 ? "favorável" : "favoráveis"}</span> · <span style="color:var(--alerta)">${a} de atenção</span></div>` : ""}</div></div>`;
+      }).join("")}</div>
+      <p class="aviso" data-k="${k}-av">Cada tela traz o resumo. O botão <b>i</b> abre o detalhe e o fundamento. Valores estimados estão sinalizados e precisam de validação antes de qualquer decisão.</p>
+    </div>` + rodape(i);
+    return s;
+  }
+  let html = `<div class="topo"><div class="linha1"><span class="chip"><i></i>${esc(t.grupo)}</span><span class="num">${String(i+1).padStart(2,"0")} / ${TELAS.length}</span></div><h2 data-k="${k}-tit">${esc(t.titulo)}</h2></div><div class="corpo">`;
+  if (t.chave) html += `<div class="chave" data-k="${k}-chave">${esc(t.chave)}</div>`;
+  if (t.marcos) {
+    html += `<div class="linha-tempo"><h3>Linha do tempo</h3><div class="sub">Datas que comandam a prioridade das ações</div><div class="marcos">${t.marcos.map(m => `<div class="marco ${m.urg ? "urg" : ""}"><i></i><b>${esc(m.data)}</b><span>${esc(m.txt)}</span></div>`).join("")}</div></div>`;
+  }
+  if (t.blocos) {
+    html += `<div class="grade">` + t.blocos.map((b, j) => {
+      const bk = `${k}-b${j}`;
+      const det = (b.det || []).map((d, m) => `<li data-k="${bk}-d${m}">${esc(d)}</li>`).join("");
+      return `<div class="bloco ${b.tipo || ""}">
+        <button class="info" title="Ver detalhes" onclick="alternar(this)">i</button>
+        <div class="rot" data-k="${bk}-rot">${esc(b.rot)}</div>
+        <div class="valor" data-k="${bk}-val">${esc(b.valor)}</div>
+        <div class="txt" data-k="${bk}-txt">${esc(b.txt)}</div>
+        <span class="selo-t">${seloTipo(b.tipo)}</span>
+        <div class="det"><ul>${det}</ul>${b.base ? `<div class="base" data-k="${bk}-base">Fundamento: ${esc(b.base)}</div>` : ""}</div>
+      </div>`;
+    }).join("") + `</div>`;
+  }
+  if (t.grafico) html += `<div class="grafico"><h3>${esc(t.grafico.titulo)}</h3><div class="sub">${esc(t.grafico.sub)}</div>${grafico(t.grafico)}<div class="legenda"><span><i style="background:#1E8E5A"></i>Ganho anual</span><span><i style="background:#C96A14"></i>Custo ou caixa retido</span></div></div>`;
+  if (t.extra) {
+    const tb = t.extra.tabela;
+    html += `<div class="extra"><button onclick="alternarExtra(this)">${esc(t.extra.botao)}</button><div class="det">
+      <table><tr>${tb.cab.map(c => `<th>${esc(c)}</th>`).join("")}</tr>
+      ${tb.linhas.map((l, r) => `<tr>${l.map((c, q) => `<td data-k="${k}-x${r}-${q}">${esc(c)}</td>`).join("")}</tr>`).join("")}</table>
+      ${t.extra.nota ? `<p style="font-size:12px;color:var(--cinza);margin:8px 0 0" data-k="${k}-xn">${esc(t.extra.nota)}</p>` : ""}
+    </div></div>`;
+  }
+  if (t.plano) {
+    const pri = p => /2026|Antes de 01\/01/.test(p) ? "urg" : /Jan\/2027|31\/01|Fev\/2027/.test(p) ? "prox" : "";
+    html += `<table class="plano"><tr><th>Frente</th><th>Ação</th><th>Responsável</th><th>Prazo</th><th>Status</th></tr>
+      ${t.acoes.map((l, r) => `<tr class="${pri(l[3])}">${l.map((c, q) => `<td data-k="${k}-a${r}-${q}">${q === 4 ? `<span class="tagv">${esc(c)}</span>` : esc(c)}</td>`).join("")}</tr>`).join("")}
+    </table>
+    <div class="legenda"><span><i style="background:var(--alerta)"></i>Prazo até 31/12/2026</span><span><i style="background:var(--azul-medio)"></i>Jan e fev/2027</span><span><i style="background:#C7D3E0"></i>Demais</span><span>Em modo de edição, clique em qualquer célula para ajustar.</span></div>`;
+  }
+  html += `<div class="nota-t">Notas</div><div class="notas" contenteditable="true" data-n="${k}"></div></div>`;
+  s.innerHTML = html + rodape(i);
+  return s;
+}
+
+function rodape(i){
+  return `<div class="rodape"><button onclick="ir(-1)" ${i === 0 ? "disabled" : ""}>◀ Anterior</button>
+    <span class="cont">${i + 1} de ${TELAS.length}</span>
+    <button onclick="ir(1)" ${i === TELAS.length - 1 ? "disabled" : ""}>Próxima ▶</button></div>`;
+}
+
+function mostrar(i){
+  atual = i;
+  document.querySelectorAll(".slide").forEach((s, j) => s.classList.toggle("ativo", j === i));
+  document.querySelectorAll("#menu a").forEach((a, j) => a.classList.toggle("ativo", j === i));
+  const pb = document.getElementById("barraProg"); if (pb) pb.style.width = ((i + 1) / TELAS.length * 100) + "%";
+  window.scrollTo(0, 0);
+}
+function ir(d){ const n = atual + d; if (n >= 0 && n < TELAS.length) mostrar(n); }
+
+function alternar(btn){
+  const det = btn.parentElement.querySelector(".det");
+  const abrir = !det.classList.contains("aberto");
+  det.classList.toggle("aberto", abrir); btn.classList.toggle("aberto", abrir);
+}
+function alternarExtra(btn){ btn.nextElementSibling.classList.toggle("aberto"); }
+function abrirTodos(abrir){
+  const s = document.querySelectorAll(".slide")[atual];
+  s.querySelectorAll(".det").forEach(d => d.classList.toggle("aberto", abrir));
+  s.querySelectorAll(".info").forEach(b => b.classList.toggle("aberto", abrir));
+}
+
+/* Edição: textos com data-k ficam editáveis no modo de edição. */
+function ligarEdicao(){
+  document.querySelectorAll("[data-k]").forEach(el => el.setAttribute("contenteditable", editando ? "true" : "false"));
+}
+function alternarEdicao(){
+  editando = !editando;
+  document.body.classList.toggle("editando", editando);
+  document.getElementById("btnEditar").textContent = editando ? "Concluir edição" : "Editar texto";
+  ligarEdicao();
+  if (editando) abrirTodos(true);
+  status(editando ? "Modo de edição: clique em qualquer texto para alterar. As edições são salvas ao concluir." : "Edição concluída e salva neste navegador.");
+  if (!editando) salvar(false);
+}
+function aplicarEdicoes(){
+  const d = ls(CHAVE_LS); if (!d) return;
+  document.querySelectorAll("[data-k]").forEach(el => { if (d[el.dataset.k] !== undefined) el.innerHTML = d[el.dataset.k]; });
+}
+function salvar(avisar){
+  const d = {}; document.querySelectorAll("[data-k]").forEach(el => d[el.dataset.k] = el.innerHTML);
+  const ok = lsSet(CHAVE_LS, d);
+  if (avisar) status(ok ? "Edições salvas neste navegador." : "Não foi possível salvar aqui. Use Imprimir / PDF para guardar.");
+}
+let armado = false;
+function restaurar(){
+  if (!armado) { armado = true; status("Clique de novo em Restaurar original para desfazer as edições de texto (as notas são mantidas)."); setTimeout(() => armado = false, 6000); return; }
+  armado = false;
+  try { localStorage.removeItem(CHAVE_LS); } catch(e){}
+  editando = false; document.body.classList.remove("editando"); document.getElementById("btnEditar").textContent = "Editar texto";
+  montar(); status("Texto original restaurado.");
+}
+function imprimir(){
+  try { window.print(); status("Use Salvar como PDF na janela de impressão."); }
+  catch(e){ status("A impressão foi bloqueada aqui. Abra o arquivo no navegador e use Ctrl+P."); }
+}
+function apresentar(ligar){
+  const on = ligar === undefined ? !document.body.classList.contains("apresentando") : ligar;
+  document.body.classList.toggle("apresentando", on);
+  try {
+    if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+    if (!on && document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+  } catch(e){}
+  window.scrollTo(0, 0);
+}
+document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) document.body.classList.remove("apresentando"); });
+function alternarMenu(fechar){
+  const f = fechar === undefined ? !document.body.classList.contains("menu-fechado") : fechar;
+  document.body.classList.toggle("menu-fechado", f);
+  const b = document.getElementById("btnMenu"); if (b) b.textContent = f ? "☰ Mostrar menu" : "☰ Recolher menu";
+  lsSet("apres_menu_fechado", f);
+}
+function status(t){ document.getElementById("status").textContent = t; }
+
+/* Ao clicar dentro de texto editável, não dispara outros cliques. */
+document.addEventListener("click", e => { if (e.target.closest("[contenteditable='true']")) e.stopPropagation(); }, true);
+/* Setas do teclado navegam, exceto quando há texto em edição. */
+document.addEventListener("keydown", e => {
+  if (e.target.closest && e.target.closest("[contenteditable='true']")) return;
+  if (e.key === "ArrowRight" || e.key === "PageDown") ir(1);
+  if (e.key === "ArrowLeft" || e.key === "PageUp") ir(-1);
+  if (e.key === "f" || e.key === "F") apresentar();
+  if (e.key === "m" || e.key === "M") alternarMenu();
+  if (e.key === "Escape") apresentar(false);
+});
+
+montar();
+if (ls("apres_menu_fechado")) alternarMenu(true);
+</script>
+</body>
+</html>

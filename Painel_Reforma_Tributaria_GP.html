@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel Reforma Tributária GP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: cabeçalho compacto, 3 indicadores, filtros em uma linha, lista por data e coluna lateral "Próximas ações". Relógio e Impostômetro ficam no rodapé. */
+:root{
+  --bg:#f4f5f6; --surface:#ffffff; --ink:#1b2127; --muted:#566069; --line:#dcdfe2;
+  --accent:#2f3b45; --accent-soft:#e6e9ec; --on-accent:#ffffff;
+  --alto:#b3261e; --alto-soft:#fbe9e7; --medio:#8a5000; --medio-soft:#fff1d9; --info:#4d5b6b; --info-soft:#e8ecf2; --ok:#2e7d4f;
+  --font:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#13171b; --surface:#1c2227; --ink:#e8ebee; --muted:#a3adb6; --line:#2d353c;
+    --accent:#b8c2cc; --accent-soft:#272f36; --on-accent:#12161a;
+    --alto:#ff8a80; --alto-soft:#3a1d1a; --medio:#f2b45a; --medio-soft:#3a2c12; --info:#a9b8cc; --info-soft:#223046; --ok:#7fd1a0;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#13171b; --surface:#1c2227; --ink:#e8ebee; --muted:#a3adb6; --line:#2d353c;
+  --accent:#b8c2cc; --accent-soft:#272f36; --on-accent:#12161a;
+  --alto:#ff8a80; --alto-soft:#3a1d1a; --medio:#f2b45a; --medio-soft:#3a2c12; --info:#a9b8cc; --info-soft:#223046; --ok:#7fd1a0;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%;font-variant-numeric:tabular-nums}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.25}
+a{color:var(--accent)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top-row{display:flex;gap:12px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 0 6px}
+.brand h1{font-size:22px;font-weight:700;letter-spacing:-.01em}
+.brand p{margin:0;color:var(--muted);font-size:14px}
+.search{flex:0 1 300px;min-width:200px}
+.search input{width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+nav.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;cursor:pointer;color:var(--muted);font-weight:600;font-size:16px;white-space:nowrap}
+nav.tabs button:hover{color:var(--ink)}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+main{padding:24px 0 40px}
+.btn{border:1px solid var(--line);background:var(--surface);padding:7px 14px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:600}
+.btn:hover{border-color:var(--accent)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:24px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;text-align:left;cursor:pointer;display:block;width:100%}
+.kpi:hover{border-color:var(--accent)}
+.kpi b{display:block;font-size:34px;font-weight:700;line-height:1.1}
+.kpi span{font-size:14px;color:var(--muted)}
+.kpi.alto b{color:var(--alto)} .kpi.medio b{color:var(--medio)}
+.filters{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;margin-bottom:24px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;cursor:pointer}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.sel{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;cursor:pointer}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:28px;align-items:start}
+.daygroup{margin-bottom:26px}
+.daygroup h2{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:10px;display:flex;gap:8px;align-items:center}
+.daygroup h2 .d1{background:var(--accent);color:var(--on-accent);border-radius:4px;padding:1px 8px}
+details.card{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--info);border-radius:10px;margin-bottom:10px}
+details.card.alto{border-left-color:var(--alto)} details.card.medio{border-left-color:var(--medio)}
+details.card>summary{list-style:none;cursor:pointer;padding:14px 18px}
+details.card>summary::-webkit-details-marker{display:none}
+.line1{display:flex;gap:8px 10px;align-items:center;flex-wrap:wrap;margin-bottom:6px;font-size:14px;color:var(--muted)}
+.pill{font-size:14px;font-weight:700;padding:1px 10px;border-radius:999px}
+.pill.alto{background:var(--alto-soft);color:var(--alto)} .pill.medio{background:var(--medio-soft);color:var(--medio)} .pill.info{background:var(--info-soft);color:var(--info)}
+.status{border:1px solid var(--line);border-radius:4px;padding:0 8px;font-size:14px;font-weight:600;color:var(--ink)}
+.status.confirmar{border-style:dashed;color:var(--medio)}
+.card h3{font-size:18px;font-weight:600}
+.segs{margin-top:6px;font-size:14px;color:var(--muted)}
+.cbody{padding:0 18px 16px;border-top:1px solid var(--line);margin:0 0 0 0}
+.cbody p{margin:12px 0 0;max-width:68ch}
+.act{margin-top:12px;padding:10px 12px;background:var(--bg);border-radius:8px;max-width:68ch}
+.act b{font-weight:700}
+.src{margin-top:12px;font-size:14px;color:var(--muted)}
+.src a{font-weight:600}
+aside.side{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:sticky;top:130px}
+aside.side h2{font-size:18px;font-weight:700;margin-bottom:12px}
+.act-i{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.act-i:first-of-type{border-top:0;padding-top:0}
+.act-i b{display:block;font-size:15px;font-weight:700}
+.act-i b.soon{color:var(--alto)}
+.act-i small{display:block;color:var(--muted);font-size:14px}
+.empty{padding:28px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:10px}
+footer.foot{border-top:1px solid var(--line);margin-top:8px;padding:18px 0 40px;color:var(--muted);font-size:14px}
+footer.foot .row{display:flex;flex-wrap:wrap;gap:6px 28px;margin-bottom:8px}
+footer.foot b{color:var(--ink);font-weight:700}
+footer.foot code{background:var(--accent-soft);padding:1px 6px;border-radius:4px;font-size:14px}
+.sectitle{font-size:22px;font-weight:700;margin-bottom:4px}
+.secsub{color:var(--muted);margin:0 0 20px}
+.seggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.seg{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.seg h3{font-size:18px;font-weight:700}
+.seg .sub{color:var(--muted);font-size:14px;margin:2px 0 10px}
+.seg ul{margin:0;padding-left:18px}
+.seg li{margin:5px 0}
+.seg .warn{margin-top:12px;padding:10px 12px;border-radius:8px;background:var(--medio-soft)}
+.seg .links{margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.seg .nupd{font-size:14px;color:var(--muted)}
+.tl{margin-left:8px;padding-left:22px;border-left:2px solid var(--line)}
+.tl h2{font-size:17px;margin:26px 0 8px;font-weight:700;position:relative}
+.tl h2:first-child{margin-top:0}
+.tli{position:relative;padding:6px 0 12px}
+.tli::before{content:"";position:absolute;left:-30px;top:12px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.tli.pend::before{border-color:var(--medio);background:var(--medio-soft)}
+.tli time{font-size:14px;color:var(--muted);font-weight:600}
+.tli b{display:block;font-weight:600}
+.tli span.d{display:block;max-width:68ch}
+.tli .st{font-size:14px;font-weight:700;color:var(--medio);margin-left:8px}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:760px}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{font-size:14px;color:var(--muted);font-weight:700;background:var(--bg)}
+td.code{white-space:nowrap;font-weight:600}
+tr:last-child td{border-bottom:0}
+details.mm{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+details.mm>summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:8px}
+details.mm>summary::-webkit-details-marker{display:none}
+details.mm>summary::after{content:"+";color:var(--accent)}
+details.mm[open]>summary::after{content:"–"}
+details.mm .in{padding:0 16px 14px}
+details.mm .in h4{margin:12px 0 4px;font-size:14px;color:var(--muted);font-weight:700}
+details.mm ul{margin:0;padding-left:18px}
+details.mm li{margin:3px 0}
+.hl{background:var(--medio-soft);color:inherit;border-radius:2px}
+.new{background:var(--accent);color:var(--on-accent);font-size:14px;font-weight:700;padding:0 8px;border-radius:4px}
+.count{font-size:14px;color:var(--muted);margin:-12px 0 16px}
+.linkbtn{background:none;border:0;padding:4px 2px;color:var(--accent);text-decoration:underline;cursor:pointer;font-size:14px;font-weight:600}
+.cactions{margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.warnbar{color:var(--medio)}
+@media (max-width:900px){.layout{grid-template-columns:1fr}aside.side{position:static}}
+@media (max-width:560px){header.top{position:static}.kpis{grid-template-columns:1fr}.kpi{display:flex;align-items:baseline;gap:12px}.kpi b{font-size:28px}.wrap{padding:0 16px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <div class="brand"><h1>Painel Reforma Tributária GP</h1><p id="upd">Grupo Paraná · Contábil e Fiscal</p></div>
+      <div class="search"><label for="q" style="position:absolute;left:-9999px">Buscar</label><input id="q" type="search" placeholder="Buscar nesta aba" autocomplete="off"></div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Seções" id="tabs"></nav>
+  </div>
+</header>
+<main><div class="wrap" id="view"></div></main>
+<footer class="foot"><div class="wrap" id="foot"></div></footer>
+
+<script>
+/* ============ DADOS ============ */
+const SEGS=[
+ {id:'agro',nome:'Produtor rural PF'},
+ {id:'frigorifico',nome:'Frigorífico'},
+ {id:'varejo',nome:'Varejo'},
+ {id:'energia',nome:'Energia (PCH)'},
+ {id:'radio',nome:'Rádio FM'},
+ {id:'mineracao',nome:'Mineração'},
+ {id:'imobiliario',nome:'Imobiliário'},
+ {id:'simples',nome:'Simples Nacional'},
+ {id:'holdings',nome:'Holdings'},
+ {id:'externos',nome:'Clientes externos'}
+];
+const SEGNAME=Object.fromEntries(SEGS.map(s=>[s.id,s.nome])); SEGNAME.todos='Todos os segmentos';
+const IMPACT={alto:'Alto impacto',medio:'Médio',info:'Informativo'};
+
+/* Mudanças vindas do material de estudo (corte 03/12/2026). Novas entradas diárias chegam pelo banco e se somam a estas. */
+const FONTE0='Material de estudo, corte em 03/12/2026';
+const BASE_FEED=[
+ {id:'b-20261203-pl174',date:'2026-12-03',tipo:'Estadual (MS)',esfera:'Estadual MS',status:'Em tramitação',impact:'alto',segs:['agro','frigorifico','mineracao','varejo'],
+  title:'PL 174/2026 na Alems: aumento do ICMS modal de 17% para 19%',
+  summary:'Faz parte do pacote de 26 projetos do governo de MS entregue à Alems em 17/11/2026. Não localizei o resultado da votação: até lá, a alíquota geral segue em 17%. O material de estudo cita ainda contribuição de até 7% sobre benefícios fiscais e 77 benefícios vencendo em 31/12, o que também está a confirmar.',
+  acao:'Acompanhar a tramitação e levantar quais benefícios de ICMS do Grupo vencem em 31/12.',fonte:'Alems; imprensa local (Correio do Estado, Midiamax)',url:'https://www.al.ms.gov.br/',urlLabel:'Conferir no site da Alems'},
+ {id:'b-20261202-dec13194',date:'2026-12-02',tipo:'Decreto / Resolução',esfera:'Federal',status:'A confirmar',impact:'alto',segs:['agro','frigorifico','imobiliario','varejo'],
+  title:'Decreto 13.194/2026 e Resolução CGIBS 23/2026 revisam os regulamentos da CBS e do IBS',
+  summary:'Segundo o material de estudo: revisão ampla dos regulamentos (produtor rural, permuta, crédito de estoque, cooperativas). Não localizei o decreto nem a resolução em fonte oficial; confirme o número e o texto antes de usar.',
+  acao:'Conferir o texto no Planalto e no CGIBS e, se existir, ler o que muda para produtor rural e crédito de estoque.',fonte:'Material de estudo (sem fonte oficial localizada)',url:'https://www.planalto.gov.br/',urlLabel:'Conferir no Planalto'},
+ {id:'b-20261202-ato9',date:'2026-12-02',tipo:'Ato Conjunto',esfera:'Federal',status:'A confirmar',impact:'medio',segs:['todos'],
+  title:'Ato Conjunto RFB/CGIBS 9/2026: penalidade branda em 2027 (PNCT)',
+  summary:'Segundo o material de estudo: sem multa por divergência de interpretação de boa-fé até 31/12/2027. Não localizei esse ato; o Ato Conjunto 5/2026 trata do PNCT de 2026, e o ATC 9/2026 (20/10) trata de grupos de trabalho.',
+  acao:'Conferir no CGIBS qual ato fixa o PNCT de 2027 antes de citar a regra.',fonte:'Material de estudo (sem fonte oficial localizada)',url:'https://www.cgibs.gov.br/',urlLabel:'Conferir no CGIBS'},
+ {id:'b-20261202-atc13',date:'2026-12-02',tipo:'Ato Técnico',esfera:'Federal',status:'A confirmar',impact:'medio',segs:['todos'],
+  title:'Ato Técnico Conjunto 13/2026: novas notas técnicas, produção em 14/12',
+  summary:'Segundo o material de estudo: novas versões de NTs e do DeRE v1.4.0, com a NT 2026.006 (vínculo da nota ao pagamento). Não localizei o ATC 13; o mais recente que achei é o ATC 10/2026, de 29/10.',
+  acao:'Conferir no CGIBS e no Portal da NF-e a data de produção antes de ajustar o ERP.',fonte:'Material de estudo (sem fonte oficial localizada)',url:'https://www.cgibs.gov.br/atos-tecnicos-conjuntos',urlLabel:'Conferir os atos técnicos no CGIBS'},
+ {id:'b-20261201-danfe',date:'2026-12-01',tipo:'Nota técnica',esfera:'Federal',status:'Publicado',impact:'medio',segs:['varejo','frigorifico'],
+  title:'Novo DANFE (NT 2026.010) em produção desde 01/12',
+  summary:'Novo leiaute do DANFE (modelo 55) com totais e colunas de IBS, CBS e Imposto Seletivo. Muda só a impressão, não o XML.',
+  acao:'Conferir a impressão do DANFE no emissor e nos sistemas de faturamento.',fonte:'Portal Nacional da NF-e',url:'https://www.nfe.fazenda.gov.br/portal/',urlLabel:'Portal da NF-e (página geral)'},
+ {id:'b-20261118-ato8',date:'2026-11-18',tipo:'Ato Conjunto',esfera:'Federal',status:'Publicado',impact:'medio',segs:['agro'],
+  title:'Ato Conjunto 8/2026: produtor rural PF e transportador autônomo dispensados de CNPJ em 2027 e 2028',
+  summary:'Vale de 01/01/2027 a 31/12/2028 para quem não for contribuinte de IBS e CBS e não tiver optado pelo regime regular. Publicado em edição extra do DOU em 18/11.',
+  acao:'Rever o checklist de inscrição dos produtores PF para 01/01/2027.',fonte:'CGIBS e Receita Federal',url:'https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf',urlLabel:'Abrir o Ato 8/2026 (CGIBS)'},
+ {id:'b-20261113-ato7',date:'2026-11-13',tipo:'Ato Conjunto',esfera:'Federal',status:'Publicado',impact:'medio',segs:['todos','imobiliario'],
+  title:'Ato Conjunto 7/2026 altera as datas de obrigatoriedade dos documentos fiscais',
+  summary:'Substitui datas do Ato 4/2026. Algumas NFS-e e documentos passam a 01/01/2027; plataformas digitais, serviços de ISS, transporte de passageiros e NF-e ABI, a 01/03/2027. Optantes do Simples têm regra própria.',
+  acao:'Parametrizar o emissor pelas datas do Ato 7, não pelas do Ato 4.',fonte:'CGIBS e Receita Federal (DOU de 13/11)',url:'https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf',urlLabel:'Abrir o Ato 7/2026 (CGIBS)'},
+ {id:'b-20261111-plp',date:'2026-11-11',tipo:'Projeto de lei',esfera:'Federal',status:'A confirmar',impact:'alto',segs:['todos'],
+  title:'Receita anuncia projeto de lei complementar para a transição do recolhimento da CBS',
+  summary:'Recolhimento inicial por estimativa, com acerto depois. As fontes divergem: um mês ou dois meses depois das operações. Não confirmei o envio ao Congresso. Depende de lei complementar.',
+  acao:'Não planejar o fluxo de caixa de 2027 contando com essa regra até a aprovação.',fonte:'Congresso em Foco; Folha de Pernambuco; Migalhas',url:'https://www.camara.leg.br/',urlLabel:'Conferir a tramitação na Câmara'},
+ {id:'b-20261104-mp1399',date:'2026-11-04',tipo:'Medida Provisória',esfera:'Federal',status:'Publicado',impact:'medio',segs:['varejo','mineracao'],
+  title:'MP 1.399/2026 fixa as alíquotas do Imposto Seletivo para 2027',
+  summary:'Alíquotas acompanham as do IPI, com fatores de conversão, de 02/02/2027 a 31/12/2027. O projeto com as alíquotas de 2028 deve ir ao Congresso até 31/05/2027. A MP ainda depende de conversão em lei.',
+  acao:'Acompanhar a conversão da MP e refazer preço de bebidas açucaradas e alcoólicas.',fonte:'Senado Federal (legislação)',url:'https://legis.senado.leg.br/norma/44331919',urlLabel:'Abrir a MP no Senado'},
+ {id:'b-20261028-tcu',date:'2026-10-28',tipo:'TCU',esfera:'Federal',status:'Publicado',impact:'alto',segs:['todos'],
+  title:'TCU calcula a alíquota de referência da CBS para 2027: 11,3%',
+  summary:'Cálculo de 11,3468%, arredondado para 11,3%. A decisão final é do Senado. A maioria das fontes diz que o prazo é 15/12; a Agência Senado cita 22/12 (a confirmar). Sem resolução, vale o cálculo do TCU.',
+  acao:'Refazer as simulações de todos os segmentos com a alíquota oficial depois da decisão do Senado.',fonte:'TCU e Agência Senado',url:'https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo',urlLabel:'Abrir a notícia do TCU'},
+ {id:'b-20261019-stf',date:'2026-10-19',tipo:'STF',esfera:'Judiciário',status:'A confirmar',impact:'info',segs:['holdings'],
+  title:'STF (Tema 1.348): imunidade de ITBI na integralização de capital com imóveis',
+  summary:'Segundo escritórios e imprensa jurídica, o plenário reconheceu a imunidade, inclusive em holding imobiliária, até o valor do capital subscrito. O placar (9 a 2 nas fontes; 8 a 2 no material de estudo) e a tese precisam ser conferidos no acórdão.',
+  acao:'Confirmar a publicação do acórdão e eventual modulação antes de pedir restituição.',fonte:'Machado Meyer; Migalhas (acórdão não localizado)',url:'https://portal.stf.jus.br/',urlLabel:'Conferir no STF'}
+];
+
+const DEADLINES=[
+ {d:'2026-12-14',t:'Produção das NTs do ATC 13 (a confirmar)',s:'Data citada no material de estudo; o ATC 13 não foi localizado'},
+ {d:'2026-12-15',t:'Senado fixa a alíquota de referência da CBS',s:'TCU calculou 11,3%. Prazo de 15/12 segundo a maioria das fontes; a Agência Senado cita 22/12 (a confirmar)'},
+ {d:'2026-12-31',t:'Fim do ano-teste e do ICMS de benefícios',s:'Inventário de estoque; vencimento de benefícios de ICMS em MS (quantidade a confirmar)'},
+ {d:'2027-01-01',t:'CBS plena e fim do PIS/Cofins',s:'Documentos fiscais de locações e outros serviços (Ato 7)'},
+ {d:'2027-02-02',t:'Início dos efeitos da MP 1.399 (Imposto Seletivo)',s:'Alíquotas até 31/12/2027; cigarros 66,7% mais R$ 3,50 por maço (conferir no texto)'},
+ {d:'2027-03-01',t:'Datas do Ato 7 e janela do Simples',s:'Plataformas, ISS, transporte e NF-e ABI. Simples: opção de 1 a 31/03, com efeito em julho. Funrural de 1,76% citado, a confirmar'},
+ {d:'2027-05-31',t:'Projeto definitivo do Imposto Seletivo',s:'Substitui a MP 1.399/2026'},
+ {d:'2027-12-31',t:'Fim da penalidade branda (PNCT) (a confirmar)',s:'Citado no material de estudo; o ato não foi localizado'},
+ {d:'2028-12-31',t:'Prazo de registro de loteamentos e RET',s:'Opção do art. 486 e transição do RET de 4%'}
+];
+
+const SEGINFO={
+ agro:{sub:'Venda de gado, soja, milho e semente de capim',pts:[
+  'Abaixo de R$ 3,6 milhões por ano, o produtor não é contribuinte de IBS e CBS. O limite soma todos os estabelecimentos e as empresas rurais ligadas.',
+  'Pode optar pelo regime regular a qualquer tempo: o comprador passa a ter crédito integral.',
+  'Funrural da pessoa física: 1,63% hoje. Fontes indicam 1,76% a partir de março de 2027, ainda sem a norma localizada (a confirmar).',
+  'ICMS em MS: o PL 174/2026 mexe na alíquota e nos benefícios.'],warn:'Gado em pé, semente e Anexo IX ainda pedem confirmação do enquadramento (alíquota reduzida de 60%).'},
+ frigorifico:{sub:'Abate bovino',pts:[
+  'Carne e miúdos têm alíquota zero (Anexo I, item 19), mas os créditos são mantidos.',
+  'Crédito maior que débito gera saldo credor mensal, que depende de ressarcimento.',
+  'Compra de produtor não contribuinte dá crédito presumido, com percentual ainda a definir.',
+  'Benefícios de ICMS do setor valem até 31/12/2026.'],warn:'Atenção ao caixa: o dinheiro fica retido até o ressarcimento do saldo credor.'},
+ varejo:{sub:'Supermercado e produção própria',pts:[
+  'Quatro tratamentos no mesmo cupom: alíquota zero, redução de 60%, alíquota padrão e Imposto Seletivo embutido no custo.',
+  'Estoque de 31/12/2026: o crédito presumido de CBS (art. 381) tem hipóteses específicas, como bens monofásicos ou com ST. Faça o inventário em 31/12 e confira o enquadramento de cada item.',
+  'Saldo credor de PIS/Cofins pode compensar a CBS (art. 378). Confira prazo e regras no texto da lei.',
+  'Fornecedor do Simples dá crédito só do que recolheu no DAS.'],warn:'Revisar NCM, CST e cClassTrib de todos os itens no sistema do PDV antes de janeiro.'},
+ energia:{sub:'Geração distribuída compartilhada',pts:[
+  'Geração compartilhada entre CNPJs diferentes não tem a exclusão do art. 28, § 3º, da LC 214 pelos regulamentos.',
+  'O rateio pago pode ser reembolso de custo ou contraprestação, e isso muda a incidência de CBS.',
+  'Contratos com terceiros passam a CBS na alíquota padrão.'],warn:'Conferir a potência da usina no SIGA/ANEEL: acima de 5 MW não caberia no sistema de compensação.'},
+ radio:{sub:'Radiodifusão sonora livre e gratuita',pts:[
+  'Imunidade de CBS e IBS sobre a receita (LC 214, art. 9º, VI).',
+  'Deixa de pagar 3,65% de PIS/Cofins sobre a receita.',
+  'Crédito das compras: a lei sugere manutenção, mas a orientação da ABERT diz o contrário.'],warn:'Validar o crédito no Regulamento da CBS antes de contar com ressarcimento.'},
+ mineracao:{sub:'Extração e britagem de basalto',pts:[
+  'Imposto Seletivo não alcança a brita, que fica fora da lista de minerais.',
+  'CBS e IBS na alíquota padrão, sem redução. A carga líquida tende a subir.',
+  'Estados indicam incluir CBS e IBS na base do ICMS a partir de 2027, tema em disputa judicial.',
+  'CFEM de 1% não muda.'],warn:'O repasse de preço depende do cliente: só o regime regular aproveita o crédito.'},
+ imobiliario:{sub:'Loteamentos, MCMV e administração de terceiros',pts:[
+  'Loteamentos passam a CBS e IBS a cada pagamento, com redução de 50% e redutor social por lote.',
+  'Opção pelos 3,65% do art. 486 vale para registro pedido até 31/12/2028.',
+  'Contratos de lotes assinados até 2026 têm duas leituras possíveis na transição.',
+  'MCMV: RET de 4% tem regra de transição se afetação e opção ocorrerem até 31/12/2028.'],warn:'Levantar a carteira de contratos e avaliar consulta formal.'},
+ simples:{sub:'Empresas optantes pelo Simples',pts:[
+  'IBS e CBS podem ficar no DAS ou ser recolhidos no regime regular, mantendo o Simples para o resto.',
+  'A próxima janela de opção é em março de 2027, com efeito em julho.',
+  'No DAS, o cliente do regime regular só credita o valor efetivamente pago.'],warn:'Simular por tipo de cliente antes da janela: o ganho depende de quem compra.'},
+ holdings:{sub:'Holdings patrimoniais no Lucro Presumido',pts:[
+  'ITBI: imunidade na integralização até o valor do capital subscrito (STF, Tema 1.348).',
+  'LC 224/2025: presunção multiplicada por 1,1 só sobre a receita acima de R$ 5 milhões. Há ações judiciais contra o acréscimo.',
+  'Lei 15.270/2025: retenção de 10% sobre distribuição acima de R$ 50 mil por mês por beneficiário.',
+  'ITCMD em MS: 3% na doação; há projeto de progressividade.'],warn:'Substância econômica e propósito negocial exigem parecer jurídico e societário.'},
+ externos:{sub:'Estúdio, associações e igreja',pts:[
+  'Estúdio no Simples: IBS e CBS dentro do DAS, carga próxima da atual.',
+  'Fisioterapia tem redução de 60%; aula de pilates como atividade física tende à alíquota cheia. O que decide é o código NBS.',
+  'Educação sem fins lucrativos: imunidade se cumprir o art. 14 do CTN. Área cultural não tem imunidade.',
+  'Dízimos e ofertas ficam fora da incidência.'],warn:'Separar as receitas de cada atividade e emitir NFS-e com o NBS correto.'}
+};
+
+const TL=[
+ {f:'Fase 1 · Desenho constitucional (2019 a 2023)'},
+ {d:'03/04/2019',t:'PEC 45/2019 apresentada na Câmara',x:'Modelo de IBS único. Base do texto que virou a EC 132.'},
+ {d:'09/07/2019',t:'PEC 110/2019 lida no Senado',x:'Trazia o IVA dual. Declarada prejudicada em 08/11/2023.'},
+ {d:'21/07/2020',t:'PL 3.887/2020 (CBS federal)',x:'Primeira proposta de unificar PIS e Cofins. Não avançou.'},
+ {d:'06 e 07/07/2023',t:'Câmara aprova a PEC 45 em dois turnos',x:'O texto segue ao Senado.'},
+ {d:'08/11/2023',t:'Senado aprova em dois turnos (53 a 24)',x:'Com alterações; volta à Câmara.'},
+ {d:'15/12/2023',t:'Câmara conclui a votação',x:'Vai à promulgação.'},
+ {d:'20/12/2023',t:'EC 132/2023 promulgada',x:'Cria IBS, CBS e Imposto Seletivo. Transição nos arts. 124 a 135 do ADCT.'},
+ {f:'Fase 2 · Leis complementares (2024 a jan/2026)'},
+ {d:'24/04/2024',t:'PLP 68/2024 enviado ao Congresso',x:'Lei geral do IBS, da CBS e do IS.'},
+ {d:'05/06/2024',t:'PLP 108/2024 apresentado na Câmara',x:'Comitê Gestor, processo administrativo e ITCMD.'},
+ {d:'16/01/2025',t:'LC 214/2025 sancionada com vetos',x:'Regimes, créditos, split payment e transição (VET 7/2025).'},
+ {d:'17/06/2025',t:'Congresso derruba veto ao art. 26 da LC 214',x:'Fundos de investimento e patrimoniais voltam a ser não contribuintes.'},
+ {d:'30/09/2025',t:'Senado aprova o PLP 108 com substitutivo',x:'Volta à Câmara.'},
+ {d:'26/11/2025',t:'Lei 15.270/2025 (correlata)',x:'Isenção de IR até R$ 5 mil; retenção de 10% sobre dividendos acima de R$ 50 mil por mês.'},
+ {d:'22/12/2025',t:'Ato Conjunto RFB/CGIBS 1/2025',x:'Apuração de 2026 apenas informativa, com dispensa de recolhimento se cumpridas as obrigações acessórias.'},
+ {d:'26/12/2025',t:'LC 224/2025 (correlata)',x:'Reduz incentivos federais e eleva a presunção do Lucro Presumido acima de R$ 5 milhões.'},
+ {f:'Fase 3 · Ano-teste e regulamentação (2026)'},
+ {d:'01/01/2026',t:'Início do ano-teste',x:'CBS de 0,9% e IBS de 0,1% destacados, compensáveis com PIS e Cofins.'},
+ {d:'13/01/2026',t:'LC 227/2026 sancionada',x:'Cria o CGIBS e o PAT do IBS; regras gerais do ITCMD. Há vetos em análise (número de dispositivos a confirmar).'},
+ {d:'29 e 30/04/2026',t:'Decreto 12.955/2026 e Resolução CGIBS 6/2026',x:'Regulamentos da CBS e do IBS.'},
+ {d:'mai/2026',t:'NF-e: NT 2025.002 v1.40 e NT 2026.002',x:'Campos de IBS e CBS obrigatórios; DANFE Simplificado Tipo 2 no varejo.'},
+ {d:'04/06/2026',t:'NT SE/CGNFS-e 009',x:'Consolida DPS e NFS-e com IBS e CBS.'},
+ {d:'01/07/2026',t:'Pessoas físicas contribuintes passam a se inscrever no CNPJ',x:'Relevante para o produtor rural que optar pelo regime regular.'},
+ {d:'28/08/2026',t:'Ato Conjunto 6/2026',x:'Nanoempreendedor dispensado de CNPJ e de DF-e até 31/12/2028.'},
+ {d:'14/09/2026',t:'RFB envia ao TCU a metodologia da alíquota da CBS',x:'Início do rito da alíquota de referência.'},
+ {d:'28/10/2026',t:'TCU calcula a alíquota de referência da CBS 2027',x:'11,3% (11,3468%). Base para a resolução do Senado.'},
+ {d:'29/10/2026',t:'Ato Técnico Conjunto 10/2026',x:'NF-e NT 2025.002 v1.53, NTs 2026.005 a 2026.008, cClassTrib v1.71 e NF-e ABI.'},
+ {d:'04/11/2026',t:'MP 1.399/2026 fixa as alíquotas do IS para 2027',x:'Alíquotas acompanham as do IPI, com efeitos de 02/02/2027 a 31/12/2027. Projeto definitivo até 31/05/2027.'},
+ {d:'11/11/2026',t:'RFB anuncia PLP de transição da CBS',x:'Recolhimento por estimativa, com acerto depois (um ou dois meses; as fontes divergem). Envio ao Congresso não confirmado.',c:1},
+ {d:'13/11/2026',t:'Ato Conjunto 7/2026 (substitui o Ato 4)',x:'Locações e serviços em 01/01/2027; plataformas, ISS, transporte e NF-e ABI em 01/03/2027.'},
+ {d:'18/11/2026',t:'Ato Conjunto 8/2026',x:'Produtor rural PF e transportador autônomo dispensados de CNPJ de 2027 a 2028.'},
+ {d:'02/12/2026',t:'Atos citados no material de estudo: ATC 13, Ato Conjunto 9, Decreto 13.194 e Resolução CGIBS 23',x:'Não localizei esses atos em fonte oficial. Confirmar antes de citar.',c:1},
+ {d:'01/12/2026',t:'Novo DANFE (NT 2026.010) em produção',x:'O DANFE passa a mostrar IBS e CBS.'},
+ {d:'14/12/2026',t:'Produção das NTs do ATC 13',x:'Data citada no material de estudo; o ATC 13 não foi localizado.',c:1},
+ {d:'até 15/12/2026',t:'Senado fixa a alíquota de referência da CBS',x:'Sem resolução, vale o número do TCU (11,3%). A Agência Senado cita 22/12 (a confirmar).',p:1},
+ {f:'Fase 4 · Transição (2027 a 2033)'},
+ {d:'2027',t:'CBS plena e Imposto Seletivo',x:'CBS na referência menos 0,1 p.p. PIS e Cofins extintos. IPI zerado, exceto ZFM. IBS de 0,1%. Imposto Seletivo com efeitos da MP 1.399 a partir de 02/02/2027.'},
+ {d:'2028',t:'Mesmo modelo de 2027',x:'ADCT art. 127.'},
+ {d:'2029',t:'ICMS e ISS reduzidos em 10%',x:'O IBS sobe na mesma proporção.'},
+ {d:'2030 a 2032',t:'Reduções de 20%, 30% e 40%',x:'ADCT art. 128.'},
+ {d:'2033',t:'ICMS e ISS extintos',x:'IBS e CBS integrais.'}
+];
+
+const NORMAS=[
+ ['EC 132/2023','Emenda Constitucional','20/12/2023','Cria IBS, CBS e IS; transição nos arts. 124 a 135 do ADCT.','Vigente',''],
+ ['LC 214/2025','Lei complementar','16/01/2025','Lei geral do IBS, da CBS e do IS. Cronograma nos arts. 343 a 353; PNCT nos arts. 471-A a 471-C.','Vigente; vetos em parte pendentes (conferir no Planalto)',''],
+ ['LC 227/2026','Lei complementar','13/01/2026 (DOU 14/01)','Cria o CGIBS e o PAT do IBS; regras gerais do ITCMD.','Vigente; vetos em análise (número de dispositivos a confirmar)','https://planalto.gov.br/ccivil_03/leis/LCP/Lcp227.htm'],
+ ['MP 1.399/2026','Medida provisória','04/11/2026','Alíquotas do Imposto Seletivo, com efeitos de 02/02/2027 a 31/12/2027.','Em vigor; depende de conversão em lei','https://legis.senado.leg.br/norma/44331919'],
+ ['Decreto 12.955/2026','Decreto','29/04/2026 (DOU 30/04)','Regulamento da CBS.','Vigente','https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-norma-pe.html'],
+ ['Decreto 13.194/2026','Decreto','02/12/2026','Segundo o material de estudo, revisa os regulamentos da CBS e do IBS.','A confirmar: não localizei em fonte oficial',''],
+ ['Resolução CGIBS 4/2026','Resolução','08/04/2026','Regimento Interno Procedimental do CGIBS.','Vigente; já alterada por resoluções posteriores','https://www.cgibs.gov.br/upload/arquivos/202604/13174441-resolucao-cgibs-n-4-de-8-de-abril-de-2026-regimento-interno-procedimental.pdf'],
+ ['Resolução CGIBS 6/2026','Resolução','30/04/2026','Regulamento do IBS.','Vigente; as alterações das Res. 13 e 23 estão a confirmar','https://www.cgibs.gov.br/regulamentos'],
+ ['Resolução CGIBS 23/2026','Resolução','02/12/2026','Segundo o material de estudo, altera o Regulamento do IBS.','A confirmar: não localizei em fonte oficial',''],
+ ['Portaria Conjunta MF/CGIBS 7/2026','Portaria','a confirmar','Segundo o material de estudo, reconhece as normas comuns dos regulamentos.','A confirmar: não localizei em fonte oficial',''],
+ ['Ato Conjunto RFB/CGIBS 1/2025','Ato conjunto','22/12/2025','Apuração de 2026 em caráter informativo, sem efeitos tributários, desde que cumpridas as obrigações acessórias.','Vigente','https://www.cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf'],
+ ['Ato Conjunto RFB/CGIBS 6/2026','Ato conjunto','28/08/2026','Dispensa o nanoempreendedor de CNPJ e de documento fiscal de IBS e CBS até 31/12/2028 (houve retificação em 31/08).','Vigente','https://www.reformatributaria.com/wp-content/uploads/2026/08/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado-1.pdf'],
+ ['Ato Conjunto RFB/CGIBS 7/2026','Ato conjunto','13/11/2026','Altera as datas de obrigatoriedade dos documentos fiscais (Ato 4/2026).','Vigente','https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf'],
+ ['Ato Conjunto RFB/CGIBS 8/2026','Ato conjunto','18/11/2026','Produtor rural PF e transportador autônomo dispensados de CNPJ de 2027 a 2028.','Vigente','https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf'],
+ ['Ato Conjunto RFB/CGIBS 9/2026','Ato conjunto','02/12/2026','Segundo o material de estudo, PNCT de 2027. O Ato 5/2026 trata do PNCT de 2026.','A confirmar: não localizei em fonte oficial',''],
+ ['Ato Técnico Conjunto 10/2026','Ato técnico','29/10/2026','Aprova a NF-e NT 2025.002 v1.53, entre outros documentos técnicos.','Vigente','https://www.cgibs.gov.br/upload/arquivos/202610/30102301-atc-10-vf-assinado-assinado-261030-102245.pdf'],
+ ['Ato Técnico Conjunto 13/2026','Ato técnico','02/12/2026','Segundo o material de estudo, novas NTs com produção em 14/12/2026.','A confirmar: não localizei em fonte oficial',''],
+ ['NT 2025.002 v1.53','Nota técnica (NF-e)','29/10/2026','Nota técnica central da NF-e e da NFC-e.','Vigente (aprovada pelo ATC 10/2026)',''],
+ ['NT 2026.010','Nota técnica (NF-e)','01/12/2026','Novo leiaute do DANFE com IBS, CBS e Imposto Seletivo.','Em produção desde 01/12/2026','https://www.nfe.fazenda.gov.br/portal/'],
+ ['NT SE/CGNFS-e 004 v2.0','Nota técnica (NFS-e)','10/12/2025','Leiaute RTC da NFS-e Nacional.','Em produção desde 05/01/2026','https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc-producao-restrita-piloto/nt-004-se-cgnfse-novo-layout-rtc-v2-00-20251210.pdf'],
+ ['LC 224/2025','Correlata','26/12/2025','Acréscimo de 10% na presunção do Lucro Presumido sobre a receita acima de R$ 5 milhões.','Vigente; contestada na Justiça (há IRDR no TRF4)',''],
+ ['Lei 15.270/2025','Correlata','26/11/2025','Retenção de 10% sobre dividendos acima de R$ 50 mil por mês; imposto mínimo.','Vigente desde 01/01/2026',''],
+ ['LC 225/2026','Correlata','08/01/2026','Código de Defesa do Contribuinte.','Vigente','https://legis.senado.leg.br/norma/41964432'],
+ ['LC 236/2026','Correlata','04/09/2026','Normas gerais do processo administrativo tributário e aduaneiro (altera o CTN).','Vigente','https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp236.htm']
+];
+
+const MAPA=[
+ {t:'1. Constituição',g:[['EC 132/2023, promulgada em 20/12/2023',['IBS: art. 156-A','CBS: art. 195, V','IS: art. 153, VIII','Transição: ADCT arts. 124 a 135']]]},
+ {t:'2. Leis complementares e MP',g:[['LC 214/2025 (lei geral)',['Núcleo: arts. 1 a 60','Regimes do agro e imobiliário','Split payment e Simples','Cronograma 2026 e 2027: arts. 343 a 353','PNCT: arts. 471-A a 471-C']],['LC 227/2026',['CGIBS e PAT do IBS','ITCMD (holdings)']],['MP 1.399/2026',['Alíquotas do IS em 2027','Projeto definitivo até 31/05/2027']],['Correlatas',['Lei 15.270/2025','LC 224/2025','LC 225/2026','LC 236/2026']]]},
+ {t:'3. Regulamentos',g:[['CBS e IBS',['Decreto 12.955/2026 (CBS)','Decreto 13.194/2026 (a confirmar)','Resolução CGIBS 6/2026 (IBS)','Resoluções 13 e 23/2026 (a confirmar)','Portaria Conjunta MF/CGIBS 7/2026 (a confirmar)']]]},
+ {t:'4. Atos e notas técnicas',g:[['Atos Conjuntos RFB/CGIBS',['Ato 1/2025: apuração informativa','Ato 7/2026: datas dos DF-e','Ato 8/2026: produtor rural PF','Ato 9/2026: PNCT 2027 (a confirmar)']],['NF-e e NFC-e',['NT 2025.002 v1.53 (central)','NT 2026.002 e 2026.003: DANFE simplificado','NT 2026.006: vínculo com o pagamento','NT 2026.008: valor líquido','NT 2026.010: novo DANFE']],['NFS-e e demais DF-e',['NFS-e Nacional NT 004 v2.0','NT 005 e NT 009','NF-e ABI (modelo 77) em 01/03/2027','DeRE v1.3.0 e v1.4.0']]]},
+ {t:'5. Cronograma',g:[['Datas-chave',['01/01/2026: ano-teste','01/12/2026: novo DANFE','14/12/2026: NTs do ATC 13 (a confirmar)','01/01/2027: CBS plena e locações','01/03/2027: plataformas, ISS e NF-e ABI','2029 a 2033: ICMS e ISS reduzem até a extinção']]]},
+ {t:'6. Pendências',g:[['Em aberto',['Alíquota da CBS 2027: Senado até 15/12 ou 22/12, conforme a fonte (TCU: 11,3%)','PLP da regra de transição da CBS','Conversão da MP do IS; PLP 42/2026','Vetos da LC 214 e da LC 227 ainda não apreciados (conferir)','A validar: LC 224, NT 010, SINIEF 13/2026']]]}
+];
+
+
+
+/* ============ UTIL ============ */
+const $=(s,r=document)=>r.querySelector(s);
+function h(tag,attrs,...kids){const e=document.createElement(tag);for(const k in (attrs||{})){const v=attrs[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v)}
+ for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
+const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const DSEM=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+function pd(s){const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}
+function today(){const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())}
+function diffDays(a,b){return Math.round((a-b)/864e5)}
+function fmt(d){return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear()}
+function norm(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+function hlText(txt,q){if(!q)return txt;const n=norm(txt),nq=norm(q),i=n.indexOf(nq);if(i<0)return txt;return h('span',null,txt.slice(0,i),h('mark',{class:'hl'},txt.slice(i,i+q.length)),txt.slice(i+q.length))}
+
+/* ============ ESTADO ============ */
+const state={tab:'mudancas',period:'7',seg:'all',impact:'all',q:'',dbItems:[],meta:null,imp:null,dbState:'loading',toggled:new Map()};
+const IMPS=['alto','medio','info'];
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+/* Última visita deste navegador: marca como "Novo" o que tem data posterior. */
+const LAST_VISIT=(()=>{try{const v=localStorage.getItem('rtgp-last-visit');localStorage.setItem('rtgp-last-visit',iso(today()));return /^\d{4}-\d{2}-\d{2}$/.test(v||'')?v:null}catch(e){return null}})();
+/* "Último dia útil": na segunda inclui sexta, sábado e domingo. */
+function lastBizAge(){const w=today().getDay();return w===1?3:w===0?2:1}
+function cleanItem(id,d){
+  if(!d||typeof d!=='object')return null;
+  const s=v=>typeof v==='string'?v:(v==null?'':String(v));
+  const date=s(d.date);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!s(d.title).trim())return null;
+  return {id:String(id),date,title:s(d.title),summary:s(d.summary),acao:s(d.acao),tipo:s(d.tipo),esfera:s(d.esfera),status:s(d.status),fonte:s(d.fonte),url:s(d.url),urlLabel:s(d.urlLabel),
+    impact:IMPS.includes(d.impact)?d.impact:'info',segs:Array.isArray(d.segs)?d.segs.filter(x=>typeof x==='string'):[]};
+}
+function openState(key,def){return state.toggled.has(key)?state.toggled.get(key):def}
+function remember(key){return e=>{if(e.target.open!==openState(key,null))state.toggled.set(key,e.target.open)}}
+function resetFilters(){state.period='7';state.seg='all';state.impact='all';state.q='';$('#q').value=''}
+function copyItem(i,btn){
+  const lines=[i.title,'Impacto: '+(IMPACT[i.impact]||'Informativo')+' · '+statusOf(i)+' · '+fmt(pd(i.date)),i.summary,i.acao?'O que fazer: '+i.acao:'',(i.fonte?'Fonte: '+i.fonte:'')+(httpsUrl(i.url)?' · '+i.url:'')].filter(Boolean);
+  const done=msg=>{btn.textContent=msg;setTimeout(()=>{btn.textContent='Copiar resumo'},2000)};
+  try{navigator.clipboard.writeText(lines.join('\n')).then(()=>done('Copiado'),()=>done('Não foi possível copiar'))}catch(e){done('Não foi possível copiar')}
+}
+const TABS=[['mudancas','Mudanças'],['prazos','Prazos'],['segmentos','Segmentos'],['linha-do-tempo','Linha do tempo'],['normas','Normas em vigor'],['mapa','Mapa mental']];
+const STATUS_OK=['Publicado','Em tramitação','A confirmar'];
+function allFeed(){
+  const m=new Map();BASE_FEED.forEach(i=>m.set(i.id,i));state.dbItems.forEach(i=>m.set(i.id,i));
+  return [...m.values()].sort((a,b)=>b.date.localeCompare(a.date));
+}
+function statusOf(i){return STATUS_OK.includes(i.status)?i.status:'A confirmar'}
+function httpsUrl(u){return typeof u==='string'&&/^https:\/\//.test(u)?u:null}
+
+/* ============ TELAS ============ */
+function renderTabs(){
+  const nav=$('#tabs');nav.replaceChildren();
+  TABS.forEach(([id,l])=>nav.append(h('button',{role:'tab','aria-selected':String(state.tab===id),onclick:()=>{location.hash=id}},l)));
+}
+function dayLabel(ds){
+  const d=pd(ds),n=diffDays(today(),d);
+  const base=DSEM[d.getDay()]+', '+d.getDate()+' de '+MES[d.getMonth()]+'.';
+  return [n===0?h('span',{class:'d1'},'Hoje'):n===1?h('span',{class:'d1'},'Ontem'):null,base.charAt(0).toUpperCase()+base.slice(1)];
+}
+function feedCard(i,q,def){
+  const d=pd(i.date),when=fmt(d),key='c:'+i.id;
+  const st=statusOf(i),url=httpsUrl(i.url),imp=IMPS.includes(i.impact)?i.impact:'info';
+  const segs=(i.segs||[]).map(s=>SEGNAME[s]||s).join(' · ');
+  const isNew=LAST_VISIT&&i.date>LAST_VISIT;
+  return h('details',{class:'card '+imp,open:(q||openState(key,def))?true:null,ontoggle:q?null:remember(key)},
+    h('summary',null,
+      h('div',{class:'line1'},isNew?h('span',{class:'new'},'Novo'):null,h('span',{class:'pill '+imp},IMPACT[imp]),h('span',null,i.esfera||i.tipo||'Federal'),h('span',{class:'status'+(st==='A confirmar'?' confirmar':'')},st),h('span',null,when)),
+      h('h3',null,hlText(i.title,q)),
+      segs?h('div',{class:'segs'},segs):null),
+    h('div',{class:'cbody'},
+      i.summary?h('p',null,hlText(i.summary,q)):null,
+      i.acao?h('div',{class:'act'},h('b',null,'O que fazer: '),i.acao):null,
+      h('div',{class:'src'},'Fonte: ',i.fonte||'—',url?[' · ',h('a',{href:url,target:'_blank',rel:'noopener noreferrer'},i.urlLabel||'Abrir fonte oficial')]:' · sem link oficial confirmado'),
+      h('div',{class:'cactions'},h('button',{class:'btn',type:'button',onclick:e=>copyItem(i,e.currentTarget)},'Copiar resumo'))));
+}
+function upcoming(n,maxDays){
+  const t=today();
+  return DEADLINES.slice().sort((a,b)=>a.d.localeCompare(b.d)).map(x=>({...x,dd:diffDays(pd(x.d),t)})).filter(x=>x.dd>=0&&(maxDays==null||x.dd<=maxDays)).slice(0,n);
+}
+function viewMudancas(v){
+  const items=allFeed(),t=today(),q=state.q;
+  const recent=items.filter(i=>diffDays(t,pd(i.date))<=7);
+  const nAlto=recent.filter(i=>i.impact==='alto').length,nMed=recent.filter(i=>i.impact==='medio').length,nPraz=upcoming(99,30).length;
+  const kpi=(cls,n,l,fn)=>h('button',{class:'kpi '+cls,onclick:fn},h('b',null,String(n)),h('span',null,l));
+  v.append(h('div',{class:'kpis'},
+    kpi('alto',nAlto,'mudanças de alto impacto em 7 dias',()=>{resetFilters();state.impact='alto';render()}),
+    kpi('medio',nMed,'mudanças de médio impacto em 7 dias',()=>{resetFilters();state.impact='medio';render()}),
+    kpi('',nPraz,'prazos nos próximos 30 dias',()=>{location.hash='prazos'})));
+  v.append(h('div',{class:'filters'},
+    h('div',{class:'chips',role:'group','aria-label':'Período'},[['1','Último dia útil'],['7','7 dias'],['30','30 dias'],['all','Tudo']].map(([k,l])=>h('button',{class:'chip','aria-pressed':String(state.period===k),onclick:()=>{state.period=k;render()}},l))),
+    selectOf('Segmento',[['all','Todos os segmentos'],...SEGS.map(s=>[s.id,s.nome])],'seg'),
+    selectOf('Impacto',[['all','Todo impacto'],['alto','Alto'],['medio','Médio'],['info','Informativo']],'impact'),
+    (state.period!=='7'||state.seg!=='all'||state.impact!=='all'||q)?h('button',{class:'linkbtn',type:'button',onclick:()=>{resetFilters();render()}},'Limpar filtros'):null));
+  let list=items.filter(i=>{
+    const age=diffDays(t,pd(i.date));
+    if(state.period==='1'&&age>lastBizAge())return false;
+    if(state.period==='7'&&age>7)return false;
+    if(state.period==='30'&&age>30)return false;
+    if(state.seg!=='all'&&!(i.segs||[]).some(s=>s===state.seg||s==='todos'))return false;
+    if(state.impact!=='all'&&i.impact!==state.impact)return false;
+    if(q&&!norm([i.title,i.summary,i.acao,i.tipo,i.esfera,(i.segs||[]).map(s=>SEGNAME[s]).join(' ')].join(' ')).includes(norm(q)))return false;
+    return true});
+  const main=h('div',null);
+  if(list.length)main.append(h('p',{class:'count'},list.length+(list.length===1?' mudança':' mudanças')));
+  if(!list.length){
+    main.append(h('div',{class:'empty'},'Nada neste filtro. ',state.period!=='all'?h('button',{class:'btn',onclick:()=>{state.period='all';render()}},'Ver todo o histórico'):null));
+  }else{
+    const groups=new Map();list.forEach(i=>{if(!groups.has(i.date))groups.set(i.date,[]);groups.get(i.date).push(i)});
+    groups.forEach((arr,k)=>main.append(h('section',{class:'daygroup'},h('h2',null,dayLabel(k)),arr.map(i=>feedCard(i,q,diffDays(t,pd(i.date))<=lastBizAge())))));
+  }
+  const side=h('aside',{class:'side','aria-label':'Próximas ações'},h('h2',null,'Próximas ações'),
+    upcoming(5).map(x=>h('div',{class:'act-i'},h('b',{class:x.dd<=14?'soon':''},fmt(pd(x.d))+' · em '+x.dd+(x.dd===1?' dia':' dias')),x.t,h('small',null,x.s))));
+  v.append(h('div',{class:'layout'},main,side));
+}
+function selectOf(label,opts,key){
+  return h('select',{class:'sel','aria-label':label,onchange:e=>{state[key]=e.target.value;render()}},opts.map(([v,l])=>h('option',{value:v,selected:state[key]===v?true:null},l)));
+}
+function viewPrazos(v){
+  v.append(h('h2',{class:'sectitle'},'Prazos'),h('p',{class:'secsub'},'Contagem em dias a partir de hoje.'));
+  const t=today(),q=state.q;
+  const rows=DEADLINES.filter(x=>!q||norm(x.t+' '+x.s).includes(norm(q)));
+  v.append(h('div',{class:'tablewrap'},h('table',null,h('thead',null,h('tr',null,['Data','Em','O quê','Detalhe'].map(c=>h('th',null,c)))),
+   h('tbody',null,rows.map(x=>{const dd=diffDays(pd(x.d),t);return h('tr',null,h('td',{class:'code'},fmt(pd(x.d))),h('td',{class:'code'},dd<0?'passou':dd===0?'hoje':dd+' dias'),h('td',null,h('b',null,hlText(x.t,q))),h('td',null,hlText(x.s,q)))})))));
+}
+function viewSegmentos(v){
+  v.append(h('h2',{class:'sectitle'},'Segmentos'),h('p',{class:'secsub'},'Resumo do que muda em cada segmento. O detalhe está nos estudos em Word da pasta do projeto.'));
+  const q=state.q,all=allFeed();
+  const grid=h('div',{class:'seggrid'});
+  SEGS.forEach(s=>{
+    const inf=SEGINFO[s.id];
+    if(q&&!norm(s.nome+' '+inf.sub+' '+inf.pts.join(' ')+' '+inf.warn).includes(norm(q)))return;
+    const n=all.filter(i=>(i.segs||[]).includes(s.id)&&diffDays(today(),pd(i.date))<=30).length;
+    grid.append(h('article',{class:'seg'},h('h3',null,s.nome),h('div',{class:'sub'},inf.sub),h('ul',null,inf.pts.map(p=>h('li',null,hlText(p,q)))),
+      h('div',{class:'warn'},inf.warn),
+      h('div',{class:'links'},h('span',{class:'nupd'},n+(n===1?' mudança':' mudanças')+' em 30 dias'),h('button',{class:'btn',onclick:()=>{state.seg=s.id;state.period='all';state.q='';$('#q').value='';location.hash='mudancas';render()}},'Ver mudanças'))));
+  });
+  if(!grid.children.length)grid.append(h('div',{class:'empty'},'Nenhum segmento encontrado.'));
+  v.append(grid);
+}
+function viewTimeline(v){
+  v.append(h('h2',{class:'sectitle'},'Linha do tempo'),h('p',{class:'secsub'},'Da PEC 45/2019 à extinção do ICMS e do ISS em 2033. Itens em âmbar ainda dependem de decisão.'));
+  const q=state.q,tl=h('div',{class:'tl'});let cnt=0,pendingFase=null;
+  TL.forEach(x=>{
+    if(x.f){pendingFase=h('h2',null,x.f);return}
+    if(q&&!norm(x.d+' '+x.t+' '+x.x).includes(norm(q)))return;
+    if(pendingFase){tl.append(pendingFase);pendingFase=null}
+    cnt++;
+    tl.append(h('div',{class:'tli'+(x.p||x.c?' pend':'')},h('time',null,x.d),x.c?h('span',{class:'st'},'a confirmar'):x.p?h('span',{class:'st'},'pendente'):null,h('b',null,hlText(x.t,q)),h('span',{class:'d'},hlText(x.x,q))));
+  });
+  v.append(cnt?tl:h('div',{class:'empty'},'Nada encontrado na linha do tempo.'));
+}
+function viewNormas(v){
+  v.append(h('h2',{class:'sectitle'},'Normas em vigor'),h('p',{class:'secsub'},'Normas que produzem efeitos em 03/12/2026. Itens sem link ou "A confirmar" ainda não tiveram fonte oficial localizada; confira antes de citar.'));
+  const q=state.q;const rows=NORMAS.filter(r=>!q||norm(r.join(' ')).includes(norm(q)));
+  v.append(rows.length?h('div',{class:'tablewrap'},h('table',null,h('thead',null,h('tr',null,['Norma','Tipo','Data','O que estabelece','Situação','Fonte oficial'].map(c=>h('th',null,c)))),
+   h('tbody',null,rows.map(r=>h('tr',null,h('td',{class:'code'},hlText(r[0],q)),h('td',null,r[1]),h('td',{class:'code'},r[2]),h('td',null,hlText(r[3],q)),h('td',null,r[4]),h('td',null,httpsUrl(r[5])?h('a',{href:r[5],target:'_blank',rel:'noopener noreferrer'},'Abrir'):'a localizar')))))):h('div',{class:'empty'},'Nenhuma norma encontrada.'));
+}
+function viewMapa(v){
+  v.append(h('h2',{class:'sectitle'},'Mapa mental'),h('p',{class:'secsub'},'Clique em cada ramo para abrir.'));
+  const q=state.q;let c=0;
+  MAPA.forEach(b=>{
+    const hit=!q||norm(b.t+' '+b.g.map(g=>g[0]+' '+g[1].join(' ')).join(' ')).includes(norm(q));
+    if(!hit)return;c++;
+    v.append(h('details',{class:'mm',open:(q||openState('m:'+b.t,false))?true:null,ontoggle:q?null:remember('m:'+b.t)},h('summary',null,hlText(b.t,q)),h('div',{class:'in'},b.g.map(g=>[h('h4',null,g[0]),h('ul',null,g[1].map(i=>h('li',null,hlText(i,q))))]))));
+  });
+  if(!c)v.append(h('div',{class:'empty'},'Nada encontrado no mapa.'));
+}
+const VIEWS={mudancas:viewMudancas,prazos:viewPrazos,segmentos:viewSegmentos,'linha-do-tempo':viewTimeline,normas:viewNormas,mapa:viewMapa};
+
+/* ============ RODAPÉ: relógio e Impostômetro ============ */
+const CBS_DATE=new Date(2027,0,1,0,0,0);
+const p2=n=>String(n).padStart(2,'0');
+function clockText(){
+  const ms=CBS_DATE-new Date();
+  if(ms<=0)return 'CBS plena em vigor';
+  const s=Math.floor(ms/1000);
+  return Math.floor(s/86400)+' dias '+p2(Math.floor(s%86400/3600))+':'+p2(Math.floor(s%3600/60))+':'+p2(s%60);
+}
+setInterval(()=>{const e=document.getElementById('ck');if(e)e.textContent=clockText()},1000);
+function renderFoot(){
+  const im=state.imp||{valor:'R$ 3,605 trilhões',data:'19/11/2026',nota:'fonte: Consumidor Moderno, a partir da ACSP'};
+  const f=$('#foot');f.replaceChildren(
+    h('div',{class:'row'},
+      h('span',null,'Relógio da reforma: ',h('b',{id:'ck'},clockText()),' para a CBS plena (01/01/2027)'),
+      h('span',null,'Impostômetro (ACSP): ',h('b',null,im.valor),' em '+im.data+(im.nota?' · '+im.nota:'')+' · ',h('a',{href:'https://impostometro.com.br',target:'_blank',rel:'noopener noreferrer'},'ver ao vivo'))),
+    h('div',null,'A busca diária roda de segunda a sexta, por volta das 7h30, com o Claude aberto no computador. Para atualizar na hora, peça no Claude: ',h('code',null,'Atualize o Painel Reforma Tributária GP com as novidades de ontem'),'. Itens "A confirmar" ainda não têm fonte oficial verificada.'));
+}
+
+function render(){
+  renderTabs();
+  const v=$('#view');v.replaceChildren();
+  (VIEWS[state.tab]||viewMudancas)(v);
+  const last=state.meta&&state.meta.lastRun;
+  const u=$('#upd');
+  u.replaceChildren(last?'Atualizado em '+last:'Base inicial de 03/12/2026 · Grupo Paraná · Contábil e Fiscal',
+    state.dbState==='off'?h('span',{class:'warnbar'},typeof claude==='undefined'?' · versão estática: as atualizações diárias ficam no link do Claude':' · as atualizações diárias não carregaram; mostrando a base de 03/12/2026'):null);
+  renderFoot();
+}
+function route(){
+  const id=location.hash.replace('#','');
+  const next=VIEWS[id]?id:'mudancas';
+  if(next!==state.tab){state.q='';$('#q').value=''}
+  state.tab=next;
+  render();
+}
+document.addEventListener('keydown',e=>{
+  const typing=/^(INPUT|SELECT|TEXTAREA)$/.test((e.target&&e.target.tagName)||'');
+  if(e.key==='/'&&!typing){e.preventDefault();$('#q').focus()}
+  else if(e.key==='Escape'&&e.target===$('#q')&&$('#q').value){$('#q').value='';state.q='';render()}
+});
+window.addEventListener('hashchange',route);
+let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{state.q=e.target.value.trim();render()},150)});
+route();
+
+/* ============ ATUALIZAÇÕES DIÁRIAS (banco compartilhado, escrito pela rotina diária) ============ */
+(async()=>{
+  try{
+    const db=await claude.use('db');
+    if(!db){state.dbState='off';render();return}
+    const timer=setTimeout(()=>{if(state.dbState==='loading'){state.dbState='off';render()}},10000);
+    db.collection('feed').orderBy('date','desc').limit(300).onSnapshot(snap=>{
+      clearTimeout(timer);
+      state.dbState='ok';
+      state.dbItems=snap.docs.map(d=>cleanItem(d.id,d.data())).filter(Boolean);
+      render();
+    },()=>{clearTimeout(timer);state.dbState='off';render()});
+    db.doc('meta/impostometro').onSnapshot(s=>{const x=s.exists?s.data():null;state.imp=x&&x.valor&&x.data?{valor:String(x.valor),data:String(x.data),nota:x.nota?String(x.nota):''}:null;render()},()=>{});
+    db.doc('meta/status').onSnapshot(s=>{state.meta=s.exists?s.data():null;render()},()=>{});
+  }catch(e){state.dbState='off';render()}
+})();
+</script>
+</body>
+</html>

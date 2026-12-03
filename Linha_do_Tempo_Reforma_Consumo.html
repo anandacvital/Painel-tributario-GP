@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linha do Tempo — Reforma Tributária do Consumo</title>
+<style>
+  :root {
+    --azul: #1F4E79;
+    --azul-medio: #2E75B6;
+    --azul-claro: #DEEAF6;
+    --azul-suave: #F3F8FC;
+    --cinza: #595959;
+    --texto: #1b1b1b;
+    --alerta: #C55A11;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--texto);
+    background: #fff;
+    line-height: 1.45;
+  }
+  header {
+    background: var(--azul);
+    color: #fff;
+    padding: 36px 24px 28px;
+  }
+  header h1 { margin: 0 0 6px; font-size: 26px; }
+  header p { margin: 0; opacity: 0.9; font-size: 14px; }
+  .resumo {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px 24px 0;
+    font-size: 15px;
+    color: var(--cinza);
+  }
+  .legenda {
+    max-width: 960px;
+    margin: 12px auto 0;
+    padding: 0 24px;
+    font-size: 13px;
+    color: var(--cinza);
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .legenda span::before {
+    content: "";
+    display: inline-block;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .l-marco::before { background: var(--azul); }
+  .l-norma::before { background: var(--azul-medio); }
+  .l-alerta::before { background: var(--alerta); }
+  .l-pend::before { background: #fff; border: 2px solid var(--azul-medio); }
+
+  main {
+    max-width: 960px;
+    margin: 24px auto 60px;
+    padding: 0 24px;
+    position: relative;
+  }
+  .fase {
+    margin: 36px 0 18px;
+    padding: 10px 16px;
+    background: var(--azul-claro);
+    border-left: 6px solid var(--azul);
+    border-radius: 4px;
+  }
+  .fase h2 { margin: 0; font-size: 18px; color: var(--azul); }
+  .fase small { color: var(--cinza); font-size: 13px; }
+
+  .eixo {
+    position: relative;
+    padding-left: 34px;
+  }
+  .eixo::before {
+    content: "";
+    position: absolute;
+    left: 10px; top: 0; bottom: 0;
+    width: 3px;
+    background: var(--azul-medio);
+    border-radius: 2px;
+  }
+  .evento {
+    position: relative;
+    margin: 0 0 16px;
+    padding: 12px 16px;
+    background: #fff;
+    border: 1px solid #d5e3f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(31,78,121,0.06);
+  }
+  .evento::before {
+    content: "";
+    position: absolute;
+    left: -30px; top: 16px;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: var(--azul);
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 2px var(--azul-medio);
+  }
+  .evento.norma::before { background: var(--azul-medio); }
+  .evento.alerta::before { background: var(--alerta); box-shadow: 0 0 0 2px var(--alerta); }
+  .evento.pend::before { background: #fff; box-shadow: 0 0 0 2px var(--azul-medio); }
+  .evento.alerta { border-color: #f1c9a8; background: #fffaf6; }
+  .data {
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--azul-medio);
+    letter-spacing: 0.3px;
+  }
+  .titulo { font-size: 16px; font-weight: bold; margin: 2px 0 4px; color: var(--texto); }
+  .detalhe { font-size: 14px; color: var(--cinza); margin: 0; }
+  .tag {
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 10px;
+    background: var(--azul-claro);
+    color: var(--azul);
+    vertical-align: middle;
+  }
+  .tag.alerta { background: #fbe3d2; color: var(--alerta); }
+  .tag.pend { background: #fff; border: 1px solid var(--azul-medio); color: var(--azul-medio); }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 12px 0 0;
+  }
+  .card {
+    border: 1px solid #d5e3f0;
+    border-radius: 8px;
+    padding: 12px 14px;
+    background: var(--azul-suave);
+  }
+  .card .ano { font-weight: bold; color: var(--azul); font-size: 16px; }
+  .card p { margin: 6px 0 0; font-size: 13px; color: var(--texto); }
+  .card .base { margin-top: 6px; font-size: 11px; color: var(--cinza); }
+
+  .painel-critico {
+    margin: 36px 0 0;
+    padding: 18px;
+    border: 2px solid var(--alerta);
+    border-radius: 8px;
+    background: #fffaf6;
+  }
+  .painel-critico h2 { margin: 0 0 10px; font-size: 18px; color: var(--alerta); }
+  .painel-critico ul { margin: 0; padding-left: 20px; font-size: 14px; }
+  .painel-critico li { margin-bottom: 8px; }
+
+  footer {
+    max-width: 960px;
+    margin: 0 auto 40px;
+    padding: 0 24px;
+    font-size: 12px;
+    color: var(--cinza);
+    border-top: 1px solid #d5e3f0;
+    padding-top: 14px;
+  }
+  @media (max-width: 600px) {
+    header h1 { font-size: 21px; }
+    .eixo { padding-left: 26px; }
+    .evento::before { left: -22px; }
+  }
+  @media print {
+    header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .evento, .card, .painel-critico { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Reforma Tributária do Consumo — Linha do Tempo</h1>
+  <p>Da PEC 45/2019 ao ano-teste de 2026 · Atualizado em 03/12/2026 · Grupo Paraná, Contábil e Fiscal</p>
+</header>
+
+<p class="resumo">Em sete anos, a reforma saiu de duas PECs concorrentes para um sistema regulamentado e em ano-teste. O que falta é a alíquota de referência da CBS (Senado, até 15/12/2026) e a regra de transição do recolhimento.</p>
+
+<div class="legenda">
+  <span class="l-marco">Marco legislativo</span>
+  <span class="l-norma">Norma técnica ou regulamento</span>
+  <span class="l-alerta">Prazo ou risco para o Grupo</span>
+  <span class="l-pend">Pendente de votação</span>
+</div>
+
+<main>
+
+  <div class="fase"><h2>Fase 1 — Desenho constitucional (2019–2023)</h2><small>Duas PECs, um texto e a EC 132</small></div>
+  <div class="eixo">
+    <div class="evento"><div class="data">03/04/2019</div><div class="titulo">PEC 45/2019 apresentada na Câmara</div><p class="detalhe">Modelo de IBS único (dep. Baleia Rossi). Base do texto que virou a EC 132.</p></div>
+    <div class="evento"><div class="data">09/07/2019</div><div class="titulo">PEC 110/2019 lida no Senado</div><p class="detalhe">Trazia o IVA dual. Declarada prejudicada em 08/11/2023.</p></div>
+    <div class="evento"><div class="data">21/07/2020</div><div class="titulo">PL 3.887/2020 (CBS federal)</div><p class="detalhe">Primeira proposta de unificar PIS/Cofins. Não avançou.</p></div>
+    <div class="evento"><div class="data">06–07/07/2023</div><div class="titulo">Câmara aprova a PEC 45 em dois turnos</div><p class="detalhe">Texto segue ao Senado.</p></div>
+    <div class="evento"><div class="data">08/11/2023</div><div class="titulo">Senado aprova em dois turnos (53 a 24)</div><p class="detalhe">Com alterações; volta à Câmara.</p></div>
+    <div class="evento"><div class="data">15/12/2023</div><div class="titulo">Câmara conclui a votação</div><p class="detalhe">Em dois turnos; vai à promulgação.</p></div>
+    <div class="evento"><div class="data">20/12/2023</div><div class="titulo">EC 132/2023 promulgada<span class="tag">Constituição</span></div><p class="detalhe">Cria IBS, CBS e IS (arts. 156-A, 195, V e 153, VIII da CF). Transição nos arts. 124 a 135 do ADCT.</p></div>
+  </div>
+
+  <div class="fase"><h2>Fase 2 — Leis complementares (2024 a jan/2026)</h2><small>PLP 68 e PLP 108 até a LC 214 e a LC 227</small></div>
+  <div class="eixo">
+    <div class="evento"><div class="data">24/04/2024</div><div class="titulo">PLP 68/2024 enviado ao Congresso</div><p class="detalhe">Lei geral do IBS, da CBS e do IS.</p></div>
+    <div class="evento"><div class="data">05/06/2024</div><div class="titulo">PLP 108/2024 apresentado na Câmara</div><p class="detalhe">Comitê Gestor, processo administrativo e ITCMD.</p></div>
+    <div class="evento"><div class="data">12/12/2024</div><div class="titulo">Senado aprova o PLP 68</div><p class="detalhe">Volta à Câmara, que conclui em 17/12/2024.</p></div>
+    <div class="evento"><div class="data">16/01/2025</div><div class="titulo">LC 214/2025 sancionada com vetos<span class="tag">Lei geral</span></div><p class="detalhe">Regimes, créditos, split payment e transição. VET 7/2025.</p></div>
+    <div class="evento norma"><div class="data">16/04/2025</div><div class="titulo">NT 2025.002 v1.01 (NF-e/NFC-e)<span class="tag">NT</span></div><p class="detalhe">Substitui a NT 2024.002. Primeiras rejeições e grupo UB por item.</p></div>
+    <div class="evento"><div class="data">17/06/2025</div><div class="titulo">Congresso derruba veto ao art. 26 da LC 214</div><p class="detalhe">Fundos de investimento e patrimoniais voltam a ser não contribuintes. Demais vetos seguem pendentes.</p></div>
+    <div class="evento"><div class="data">30/09/2025</div><div class="titulo">Senado aprova o PLP 108 com substitutivo</div><p class="detalhe">Volta à Câmara.</p></div>
+    <div class="evento norma"><div class="data">19/11/2025</div><div class="titulo">NT SE/CGNFS-e 005 (NFS-e)<span class="tag">NT</span></div><p class="detalhe">Novos fatos geradores: bens imateriais, imóveis e locação de móveis.</p></div>
+    <div class="evento"><div class="data">26/11/2025</div><div class="titulo">Lei 15.270/2025 (reforma da renda, correlata)</div><p class="detalhe">Isenção do IR até R$ 5 mil; retenção de 10% sobre dividendos acima de R$ 50 mil/mês.</p></div>
+    <div class="evento norma"><div class="data">10/12/2025</div><div class="titulo">NT SE/CGNFS-e 004 v2.0 (NFS-e Nacional)<span class="tag">NT</span></div><p class="detalhe">Novo leiaute RTC. Produção desde 05/01/2026.</p></div>
+    <div class="evento alerta"><div class="data">22/12/2025</div><div class="titulo">Ato Conjunto RFB/CGIBS 1/2025<span class="tag alerta">Ano-teste</span></div><p class="detalhe">Apuração de 2026 meramente informativa; dispensa de recolhimento se cumpridas as obrigações acessórias.</p></div>
+    <div class="evento"><div class="data">26/12/2025</div><div class="titulo">LC 224/2025 (correlata)<span class="tag">Validar alcance</span></div><p class="detalhe">Redução de incentivos federais e aumento dos percentuais de presunção do Lucro Presumido.</p></div>
+  </div>
+
+  <div class="fase"><h2>Fase 3 — Ano-teste e regulamentação (2026)</h2><small>1º semestre: regulamentos e estrutura do CGIBS · 2º semestre: cronograma e ajustes</small></div>
+  <div class="eixo">
+    <div class="evento alerta"><div class="data">01/01/2026</div><div class="titulo">Início do ano-teste<span class="tag alerta">Ano-teste</span></div><p class="detalhe">CBS 0,9% e IBS 0,1% destacados, compensáveis com PIS/Cofins.</p></div>
+    <div class="evento"><div class="data">13/01/2026</div><div class="titulo">LC 227/2026 sancionada (DOU 14/01)<span class="tag">Lei</span></div><p class="detalhe">Cria o CGIBS e o PAT do IBS; regras gerais do ITCMD. VET 8/2026 com 14 dispositivos ainda não apreciados.</p></div>
+    <div class="evento"><div class="data">23/02/2026</div><div class="titulo">Resolução CGIBS 1/2026</div><p class="detalhe">Primeiro ato do Comitê: comissões de trabalho transitórias.</p></div>
+    <div class="evento"><div class="data">08/04/2026</div><div class="titulo">Resolução CGIBS 4/2026</div><p class="detalhe">Regimento Interno Procedimental.</p></div>
+    <div class="evento"><div class="data">29–30/04/2026</div><div class="titulo">Decreto 12.955/2026 e Resolução CGIBS 6/2026<span class="tag">Regulamentos</span></div><p class="detalhe">Regulamentos da CBS e do IBS. Portaria Conjunta MF/CGIBS 7/2026 reconhece as normas comuns.</p></div>
+    <div class="evento norma"><div class="data">mai/2026</div><div class="titulo">NF-e: NT 2025.002 v1.40 e NT 2026.002 v1.00<span class="tag">NT</span></div><p class="detalhe">Campos IBS/CBS obrigatórios; DANFE Simplificado Tipo 2 no varejo.</p></div>
+    <div class="evento norma"><div class="data">04/06/2026</div><div class="titulo">NT SE/CGNFS-e 009 (NFS-e)<span class="tag">NT</span></div><p class="detalhe">Consolida DPS e NFS-e com IBS/CBS; notas de débito e crédito.</p></div>
+    <div class="evento"><div class="data">01/07/2026</div><div class="titulo">Pessoas físicas contribuintes passam a se inscrever no CNPJ</div><p class="detalhe">Relevante para o produtor rural PF que optar pelo regime regular.</p></div>
+    <div class="evento norma"><div class="data">31/07/2026</div><div class="titulo">Ato Técnico Conjunto 1/2026</div><p class="detalhe">Ratifica as NTs dos DF-e e flexibiliza validações.</p></div>
+    <div class="evento"><div class="data">28/08/2026</div><div class="titulo">Ato Conjunto RFB/CGIBS 6/2026</div><p class="detalhe">Nanoempreendedor dispensado de CNPJ e de DF-e até 31/12/2028.</p></div>
+    <div class="evento"><div class="data">14/09/2026</div><div class="titulo">RFB envia ao TCU a metodologia da alíquota da CBS</div><p class="detalhe">Início do rito da alíquota de referência.</p></div>
+    <div class="evento norma"><div class="data">29/10/2026</div><div class="titulo">Ato Técnico Conjunto 10/2026<span class="tag">NT</span></div><p class="detalhe">NF-e NT 2025.002 v1.53 (vigente), NTs 2026.005 a 2026.008, cClassTrib v1.71 e NF-e ABI.</p></div>
+    <div class="evento"><div class="data">28/10/2026</div><div class="titulo">TCU calcula a alíquota de referência da CBS 2027</div><p class="detalhe">11,3% (11,3468%). Base para a resolução do Senado.</p></div>
+    <div class="evento"><div class="data">04/11/2026</div><div class="titulo">MP 1.399/2026 fixa alíquotas do IS para 2027</div><p class="detalhe">Atreladas ao IPI vigente, com fatores de conversão. Projeto definitivo até 31/05/2027.</p></div>
+    <div class="evento alerta"><div class="data">11/11/2026</div><div class="titulo">RFB anuncia PLP de transição da CBS<span class="tag pend">Pendente</span></div><p class="detalhe">Recolhimento por estimativa, com pagamento definitivo no 2º mês seguinte. Depende de aprovação.</p></div>
+    <div class="evento alerta"><div class="data">11/11/2026 (DOU 13/11)</div><div class="titulo">Ato Conjunto RFB/CGIBS 7/2026<span class="tag alerta">Substitui o Ato 4</span></div><p class="detalhe">Locações e demais serviços em 01/01/2027. Plataformas digitais, serviços ISS, transporte de passageiros e NF-e ABI em 01/03/2027.</p></div>
+    <div class="evento alerta"><div class="data">13/11/2026 (DOU 18/11)</div><div class="titulo">Ato Conjunto RFB/CGIBS 8/2026<span class="tag alerta">Produtor rural</span></div><p class="detalhe">Produtor rural PF e transportador autônomo não contribuintes dispensados de CNPJ de 01/01/2027 a 31/12/2028.</p></div>
+    <div class="evento norma"><div class="data">30/11/2026 (DOU 02/12)</div><div class="titulo">Ato Técnico Conjunto 13/2026<span class="tag">NT</span></div><p class="detalhe">Novas versões de NTs e DeRE v1.4.0. Produção adiada para 14/12/2026.</p></div>
+    <div class="evento norma"><div class="data">01/12/2026</div><div class="titulo">Novo DANFE (NT 2026.010) em produção</div><p class="detalhe">DANFE passa a mostrar IBS e CBS.</p></div>
+    <div class="evento alerta"><div class="data">01/12/2026 (DOU 02/12)</div><div class="titulo">Ato Conjunto RFB/CGIBS 9/2026<span class="tag alerta">Penalidades</span></div><p class="detalhe">PNCT para 2027: sem multa por divergência de interpretação, com boa-fé, até 31/12/2027.</p></div>
+    <div class="evento alerta"><div class="data">02/12/2026</div><div class="titulo">Decreto 13.194/2026 e Resolução CGIBS 23/2026<span class="tag alerta">Revisão</span></div><p class="detalhe">Revisão ampla dos regulamentos da CBS e do IBS: produtor rural, permuta, crédito de estoque e cooperativas.</p></div>
+    <div class="evento alerta pend"><div class="data">14/12/2026</div><div class="titulo">Produção das NTs do ATC 13, NT 2026.006 e NF-e ABI<span class="tag pend">Pendente</span></div><p class="detalhe">NT 2026.006 vincula a nota ao pagamento (base do split payment).</p></div>
+    <div class="evento alerta pend"><div class="data">até 15/12/2026</div><div class="titulo">Senado fixa a alíquota de referência da CBS<span class="tag pend">Pendente</span></div><p class="detalhe">Sem resolução, vale o número do TCU (11,3%). Prazo de opção das cooperativas no mesmo dia.</p></div>
+  </div>
+
+  <div class="fase"><h2>Fase 4 — Transição (2027 a 2033)</h2><small>Substituição gradual de ICMS, ISS, PIS e Cofins</small></div>
+  <div class="cards">
+    <div class="card"><div class="ano">2027</div><p>CBS plena (referência menos 0,1 p.p.). PIS/Cofins extintos. IPI zerado, exceto ZFM. IS começa. IBS de 0,1%.</p><div class="base">ADCT arts. 125–127; LC 214, art. 347</div></div>
+    <div class="card"><div class="ano">2028</div><p>Mesmo modelo de 2027.</p><div class="base">ADCT art. 127</div></div>
+    <div class="card"><div class="ano">2029</div><p>ICMS e ISS reduzidos em 10%. IBS sobe na mesma proporção.</p><div class="base">ADCT art. 128</div></div>
+    <div class="card"><div class="ano">2030</div><p>Redução de 20%.</p><div class="base">ADCT art. 128</div></div>
+    <div class="card"><div class="ano">2031</div><p>Redução de 30%.</p><div class="base">ADCT art. 128</div></div>
+    <div class="card"><div class="ano">2032</div><p>Redução de 40%.</p><div class="base">ADCT art. 128</div></div>
+    <div class="card"><div class="ano">2033</div><p>ICMS e ISS extintos. IBS e CBS integrais.</p><div class="base">ADCT art. 129</div></div>
+  </div>
+
+  <section class="painel-critico">
+    <h2>Pontos críticos para dezembro/2026</h2>
+    <ul>
+      <li><strong>Alíquota da CBS 2027:</strong> TCU calculou 11,3%. Com a referência menos 0,1 p.p. (LC 214, art. 347), o número aplicado seria 11,2% se o Senado mantiver o valor.</li>
+      <li><strong>Regra de transição:</strong> depende de aprovação do PLP. Não planeje fluxo de caixa contando com ela.</li>
+      <li><strong>Imposto Seletivo via MP:</strong> a CF remete à lei ordinária. Risco de judicialização; acompanhar a conversão.</li>
+      <li><strong>Documentos fiscais:</strong> seguir as datas do Ato 7/2026, não as do Ato 4.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  Fonte: documento "Reforma Tributária do Consumo — Linha do Tempo e Inventário Normativo". Itens marcados "validar" devem ser conferidos no DOU, no Planalto ou no Portal da NF-e antes de citação em parecer. Corte em 03/12/2026.
+</footer>
+
+</body>
+</html>
