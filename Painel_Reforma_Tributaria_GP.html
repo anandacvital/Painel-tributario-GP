@@ -43,7 +43,8 @@ header.top{background:var(--surface);border-bottom:1px solid var(--line);positio
 .top-row{display:flex;gap:12px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 0 6px}
 .brand h1{font-size:22px;font-weight:700;letter-spacing:-.01em}
 .brand p{margin:0;color:var(--muted);font-size:14px}
-.search{flex:0 1 360px;min-width:200px;display:flex;gap:8px;align-items:center}
+.search{flex:0 1 560px;min-width:200px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end}
+.search input{flex:1 1 200px;width:auto!important}
 .themebtn{flex:none;white-space:nowrap;color:var(--ink)}
 .search input{width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
 nav.tabs{display:flex;gap:28px;overflow-x:auto;scrollbar-width:thin;align-items:flex-end}
@@ -90,6 +91,11 @@ details.card>summary::-webkit-details-marker{display:none}
 .act b{font-weight:700}
 .src{margin-top:12px;font-size:14px;color:var(--muted)}
 .src a{font-weight:600}
+.weekdlg{border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);padding:20px;width:min(720px,94vw);max-height:90vh}
+.weekdlg::backdrop{background:rgba(0,0,0,.55)}
+.weekdlg h2{font-size:20px;font-weight:700;margin:0 0 4px}.weekdlg p{margin:0 0 12px;color:var(--muted);font-size:14px}
+.weekdlg textarea{width:100%;height:52vh;font:15px/1.5 var(--font);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:12px;resize:vertical}
+.weekdlg .row{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
 .rules{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:22px}
 .rules h3{font-size:16px;font-weight:700;margin:0 0 8px}.rules ul{margin:0;padding-left:20px}.rules li{margin:4px 0}
 .kpi.ind{text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px;text-align:left}.kpi.ind b{font-size:26px}.kpi.ind small{font-size:14px;color:var(--muted)}
@@ -158,7 +164,7 @@ details.mm li{margin:3px 0}
   <div class="wrap">
     <div class="top-row">
       <div class="brand"><h1>Painel Tributário GP</h1><p id="upd">Grupo Paraná · Contábil e Fiscal</p></div>
-      <div class="search"><label for="q" style="position:absolute;left:-9999px">Buscar</label><input id="q" type="search" placeholder="Buscar nesta aba" autocomplete="off"><button id="themebtn" class="btn themebtn" type="button"></button></div>
+      <div class="search"><label for="q" style="position:absolute;left:-9999px">Buscar</label><input id="q" type="search" placeholder="Buscar nesta aba" autocomplete="off"><button id="weekbtn" class="btn themebtn" type="button">Resumo da semana</button><button id="themebtn" class="btn themebtn" type="button"></button></div>
     </div>
     <nav class="tabs" role="tablist" aria-label="Seções" id="tabs"></nav>
   </div>
@@ -560,6 +566,41 @@ function viewMudancas(v){
     upcoming(5).map(x=>h('div',{class:'act-i'},h('b',{class:x.dd<=14?'soon':''},fmt(pd(x.d))+' · em '+x.dd+(x.dd===1?' dia':' dias')),x.t,h('small',null,x.s))));
   v.append(h('div',{class:'layout'},main,side));
 }
+/* Resumo da semana: texto pronto para e-mail ou WhatsApp, com o que entrou nos últimos 7 dias e os prazos dos próximos 14. */
+const PAGES_URL='https://anandacvital.github.io/Painel-tributario-GP/';
+function weekText(){
+  const t=today(),ini=new Date(t);ini.setDate(ini.getDate()-6);
+  const dm=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
+  const L=['*Painel Tributário GP · Resumo da semana*','De '+dm(ini)+' a '+dm(t)+'/'+t.getFullYear(),''];
+  const tag={alto:'[Alto impacto] ',medio:'[Médio] ',info:''};
+  let n=0;
+  [['reforma','REFORMA TRIBUTÁRIA'],['outras','IR, CSLL E DIVIDENDOS'],['economia','ECONOMIA']].forEach(([aba,nome])=>{
+    const it=allFeed(aba).filter(i=>{const a=diffDays(t,pd(i.date));return a>=0&&a<=6})
+      .sort((a,b)=>IMPS.indexOf(a.impact)-IMPS.indexOf(b.impact)||b.date.localeCompare(a.date));
+    if(!it.length)return;
+    L.push('*'+nome+'*');
+    it.forEach(i=>{n++;const st=statusOf(i);
+      L.push('• '+(tag[i.impact]||'')+i.title+(st!=='Publicado'?' ('+st.toLowerCase()+')':''));
+      if(i.acao)L.push('  O que fazer: '+i.acao);});
+    L.push('');
+  });
+  if(!n)L.push('Sem mudanças novas nesta semana.','');
+  const pz=DEADLINES.map(x=>({...x,dd:diffDays(pd(x.d),t)})).filter(x=>x.dd>=0&&x.dd<=14).sort((a,b)=>a.d.localeCompare(b.d));
+  if(pz.length){L.push('*PRÓXIMOS PRAZOS (14 DIAS)*');pz.forEach(x=>L.push('• '+dm(pd(x.d))+': '+x.t));L.push('')}
+  L.push('Itens "a confirmar" ainda não têm fonte oficial localizada.','Painel completo: '+PAGES_URL);
+  return L.join('\n');
+}
+function openWeek(){
+  const txt=weekText();
+  const ta=h('textarea',{readonly:true,'aria-label':'Texto do resumo'});ta.value=txt;
+  const copy=h('button',{class:'btn',type:'button',onclick:e=>{const b=e.currentTarget;const ok=()=>{b.textContent='Copiado';setTimeout(()=>{b.textContent='Copiar texto'},2000)};
+    try{navigator.clipboard.writeText(ta.value).then(ok,()=>{ta.select();document.execCommand('copy');ok()})}catch(err){ta.select();document.execCommand('copy');ok()}}},'Copiar texto');
+  const d=h('dialog',{class:'weekdlg'},h('h2',null,'Resumo da semana'),h('p',null,'Pronto para colar no e-mail ou no WhatsApp. Pode editar antes de copiar.'),ta,
+    h('div',{class:'row'},h('button',{class:'btn',type:'button',onclick:()=>d.close()},'Fechar'),copy));
+  d.addEventListener('close',()=>d.remove());
+  document.body.append(d);d.showModal();
+}
+document.getElementById('weekbtn').addEventListener('click',openWeek);
 /* Abas "Outras mudanças" e "Economia": mesma lista por data, sem filtro de período. */
 function topicList(v,aba,emptyMsg){
   const t=today(),q=state.q;
