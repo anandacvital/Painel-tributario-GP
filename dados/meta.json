@@ -24,13 +24,13 @@
       "url": "https://www.bcb.gov.br/"
     },
     {
-      "nome": "Dólar (PTAX)",
+      "nome": "Dólar PTAX (oficial do BC)",
       "valor": "R$ 5,6065",
       "ref": "venda em 03/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
-      "nome": "Euro (PTAX)",
+      "nome": "Euro PTAX (oficial do BC)",
       "valor": "R$ 6,0696",
       "ref": "venda em 03/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
