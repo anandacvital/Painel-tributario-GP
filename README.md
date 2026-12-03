@@ -5,7 +5,7 @@ Painel e material de estudo sobre a reforma tributária do consumo (IBS, CBS e I
 ## Como abrir
 
 - **Painel:** abra `index.html` ou `Painel_Reforma_Tributaria_GP.html` no navegador. Com o GitHub Pages ativo, o painel abre pelo endereço do Pages.
-- **Atualizações diárias:** a rotina de segunda a sexta grava as novidades em `dados/feed.json` e `dados/meta.json` e envia ao repositório. O painel do Pages lê esses arquivos ao abrir.
+- **Atualizações diárias:** a rotina na nuvem, de segunda a sexta às 7h30, grava as novidades em `dados/feed.json` e `dados/meta.json` e envia ao repositório. O painel do Pages lê esses arquivos ao abrir.
 
 ## O que tem no painel
 

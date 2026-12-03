@@ -698,7 +698,7 @@ function renderFoot(){
     h('div',{class:'row'},
       h('span',null,'Relógio da reforma: ',h('b',{id:'ck'},clockText()),' para a CBS plena (01/01/2027)'),
       h('span',null,'Impostômetro (ACSP): ',h('b',null,im.valor),' em '+im.data+(im.nota?' · '+im.nota:'')+' · ',h('a',{href:'https://impostometro.com.br',target:'_blank',rel:'noopener noreferrer'},'ver ao vivo'))),
-    h('div',null,'A busca diária roda de segunda a sexta, por volta das 7h30, com o Claude aberto no computador. Para atualizar na hora, peça no Claude: ',h('code',null,'Atualize o Painel Tributário GP com as novidades de ontem'),'. Itens "A confirmar" ainda não têm fonte oficial verificada.'));
+    h('div',null,'A busca diária roda na nuvem de segunda a sexta, por volta das 7h30 (horário de MS); na segunda, cobre sexta, sábado e domingo. Itens "A confirmar" ainda não têm fonte oficial verificada. Endereço para compartilhar: ',h('a',{href:PAGES_URL,target:'_blank',rel:'noopener noreferrer'},PAGES_URL)));
 }
 
 function render(){
