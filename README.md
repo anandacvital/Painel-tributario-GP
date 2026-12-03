@@ -1,4 +1,4 @@
-# Painel Reforma Tributária GP
+# Painel Tributário GP
 
 Painel e material de estudo sobre a reforma tributária do consumo (IBS, CBS e Imposto Seletivo) e o impacto nos segmentos do Grupo Paraná. Departamento Contábil e Fiscal.
 
@@ -10,6 +10,8 @@ Painel e material de estudo sobre a reforma tributária do consumo (IBS, CBS e I
 ## O que tem no painel
 
 - **Mudanças:** novidades por data, com impacto, esfera, status (Publicado, Em tramitação ou A confirmar) e link para a fonte oficial.
+- **IR, CSLL e dividendos (Outros temas):** imposto de renda, CSLL, Lucro Presumido, dividendos, JCP e pró-labore.
+- **Economia (Outros temas):** Selic, IPCA e notícias públicas com impacto para o Grupo.
 - **Prazos, Segmentos, Linha do tempo, Normas em vigor e Mapa mental.**
 - Itens marcados como "A confirmar" ainda não tiveram fonte oficial localizada. Confira no DOU, no Planalto, no CGIBS ou na Receita Federal antes de citar.
 

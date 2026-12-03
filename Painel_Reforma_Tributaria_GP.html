@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Painel Reforma Tributária GP</title>
+<title>Painel Tributário GP</title>
 <script>try{if(localStorage.getItem('rtgp-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +46,11 @@ header.top{background:var(--surface);border-bottom:1px solid var(--line);positio
 .search{flex:0 1 360px;min-width:200px;display:flex;gap:8px;align-items:center}
 .themebtn{flex:none;white-space:nowrap;color:var(--ink)}
 .search input{width:100%;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
-nav.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin}
+nav.tabs{display:flex;gap:28px;overflow-x:auto;scrollbar-width:thin;align-items:flex-end}
+.tabgroup{display:flex;flex-direction:column;flex:none}
+.tabgroup.other{border-left:1px solid var(--line);padding-left:20px}
+.tglabel{font-size:14px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding:6px 14px 0}
+.tgbtns{display:flex;gap:4px}
 nav.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;cursor:pointer;color:var(--muted);font-weight:600;font-size:16px;white-space:nowrap}
 nav.tabs button:hover{color:var(--ink)}
 nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
@@ -86,13 +90,16 @@ details.card>summary::-webkit-details-marker{display:none}
 .act b{font-weight:700}
 .src{margin-top:12px;font-size:14px;color:var(--muted)}
 .src a{font-weight:600}
+.rules{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:22px}
+.rules h3{font-size:16px;font-weight:700;margin:0 0 8px}.rules ul{margin:0;padding-left:20px}.rules li{margin:4px 0}
+.kpi.ind{text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px;text-align:left}.kpi.ind b{font-size:26px}.kpi.ind small{font-size:14px;color:var(--muted)}
 .lawlink{display:inline-block;margin-top:8px;font-size:14px;font-weight:600}
 aside.side{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:sticky;top:130px}
 aside.side h2{font-size:18px;font-weight:700;margin-bottom:12px}
 .act-i{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
 .act-i:first-of-type{border-top:0;padding-top:0}
 .act-i b{display:block;font-size:15px;font-weight:700}
-.act-i b.soon{color:var(--alto)}
+.act-i b.soon,.rules b.soon{color:var(--alto)}
 .act-i small{display:block;color:var(--muted);font-size:14px}
 .empty{padding:28px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:10px}
 footer.foot{border-top:1px solid var(--line);margin-top:8px;padding:18px 0 40px;color:var(--muted);font-size:14px}
@@ -150,7 +157,7 @@ details.mm li{margin:3px 0}
 <header class="top">
   <div class="wrap">
     <div class="top-row">
-      <div class="brand"><h1>Painel Reforma Tributária GP</h1><p id="upd">Grupo Paraná · Contábil e Fiscal</p></div>
+      <div class="brand"><h1>Painel Tributário GP</h1><p id="upd">Grupo Paraná · Contábil e Fiscal</p></div>
       <div class="search"><label for="q" style="position:absolute;left:-9999px">Buscar</label><input id="q" type="search" placeholder="Buscar nesta aba" autocomplete="off"><button id="themebtn" class="btn themebtn" type="button"></button></div>
     </div>
     <nav class="tabs" role="tablist" aria-label="Seções" id="tabs"></nav>
@@ -225,13 +232,66 @@ const BASE_FEED=[
   acao:'Confirmar a publicação do acórdão e eventual modulação antes de pedir restituição.',fonte:'Machado Meyer; Migalhas (acórdão não localizado)',url:'https://portal.stf.jus.br/',urlLabel:'Conferir no STF'}
 ];
 
+/* Outras mudanças tributárias (renda, lucros, retiradas de sócios) e Economia. Conferido nos textos oficiais em 03/12/2026. */
+const L15270='https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm';
+const LC224='https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm';
+const LC239='https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm';
+const BASE_OUTRAS=[
+ {id:'o-20261127-consulta',aba:'outras',date:'2026-11-27',tipo:'Consulta pública',esfera:'Federal',status:'Publicado',impact:'medio',segs:['holdings','todos'],
+  title:'Receita abre consulta pública da IN sobre dividendos e imposto mínimo das altas rendas',
+  summary:'A minuta de Instrução Normativa regulamenta a tributação mínima do IRPF (rendimentos acima de R$ 600 mil no ano) e a tributação de lucros e dividendos no País e no exterior, incluindo o redutor para quem recebe dividendos. Contribuições de 27/11 a 09/12/2026.',
+  acao:'Ler a minuta e, se houver ponto que afete os sócios do Grupo, enviar contribuição até 09/12.',fonte:'Receita Federal (notícia de 27/11/2026)',url:'https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-publica-sobre-regulamentacao-da-tributacao-minima-das-altas-rendas-e-da-tributacao-dos-lucros-e-dividendos-distribuidos',urlLabel:'Abrir a notícia da Receita'},
+ {id:'o-20261124-lc239',aba:'outras',date:'2026-11-24',tipo:'Lei Complementar',esfera:'Federal',status:'Publicado',impact:'alto',segs:['holdings','imobiliario','energia','radio','mineracao'],
+  title:'LC 239/2026: acréscimo na presunção do Lucro Presumido sobe de 10% para 20% em 2027',
+  summary:'Altera a LC 224. Pela regra de vigência (art. 15), vale a partir de 01/01/2027 para o IRPJ e do quarto mês após a publicação (01/03/2027) para a CSLL, que tem noventena. Segundo escritórios, continua valendo só sobre a receita acima de R$ 5 milhões no ano (a lei não alterou essa parte). Também autoriza o Executivo a limitar compensações de tributos federais.',
+  acao:'Refazer a projeção de IRPJ e CSLL de 2027 das empresas do Presumido com receita acima de R$ 5 milhões e rever a escolha de regime.',fonte:'Planalto (DOU de 24/11/2026, edição extra)',url:LC239,urlLabel:'Abrir a LC 239/2026 (Planalto)'},
+ {id:'o-20251226-lc224',aba:'outras',date:'2025-12-26',tipo:'Lei Complementar',esfera:'Federal',status:'Publicado',impact:'alto',segs:['holdings','imobiliario','energia','radio','mineracao'],
+  title:'LC 224/2025: presunção do Lucro Presumido 10% maior sobre a receita acima de R$ 5 milhões',
+  summary:'O acréscimo vale só sobre a parcela da receita bruta que passa de R$ 5 milhões no ano (art. 4º, §5º). Em 2026: IRPJ desde janeiro e CSLL desde abril (noventena). Também reduz benefícios fiscais federais em geral.',
+  acao:'Conferir se o cálculo trimestral do IRPJ e da CSLL aplica o acréscimo só sobre o excedente.',fonte:'Planalto',url:LC224,urlLabel:'Abrir a LC 224/2025 (Planalto)'},
+ {id:'o-20251226-jcp',aba:'outras',date:'2025-12-26',tipo:'Lei Complementar',esfera:'Federal',status:'Publicado',impact:'medio',segs:['holdings','todos'],
+  title:'Juros sobre capital próprio (JCP): IR na fonte passa de 15% para 17,5%',
+  summary:'A LC 224/2025 (art. 8º) elevou a alíquota do IR retido sobre os JCP pagos ou creditados aos sócios, a partir de 01/01/2026.',
+  acao:'Rever se ainda compensa pagar JCP em vez de dividendos, considerando a dedução no Lucro Real.',fonte:'Planalto',url:LC224,urlLabel:'Abrir a LC 224/2025 (Planalto)'},
+ {id:'o-20251126-dividendos',aba:'outras',date:'2025-11-26',tipo:'Lei',esfera:'Federal',status:'Publicado',impact:'alto',segs:['holdings','todos'],
+  title:'Dividendos: retenção de 10% quando a mesma empresa paga mais de R$ 50 mil no mês ao mesmo sócio',
+  summary:'Desde janeiro de 2026 (Lei 15.270, art. 6º-A da Lei 9.250). O imposto é de 10% sobre o total pago no mês, não só sobre o que passa de R$ 50 mil. Lucros apurados até 2025 com distribuição aprovada até 31/12/2025 ficam fora, se pagos nos termos da aprovação (pagamento em 2026, 2027 ou 2028). Remessa ao exterior: 10%.',
+  acao:'Programar as distribuições de cada empresa por sócio e por mês e guardar as atas de aprovação de 2025.',fonte:'Planalto',url:L15270,urlLabel:'Abrir a Lei 15.270/2025 (Planalto)'},
+ {id:'o-20251126-irpfm',aba:'outras',date:'2025-11-26',tipo:'Lei',esfera:'Federal',status:'Publicado',impact:'medio',segs:['holdings','agro'],
+  title:'Imposto mínimo para rendas acima de R$ 600 mil no ano (apuração na declaração de 2027)',
+  summary:'Conta todos os rendimentos do ano-calendário de 2026, inclusive dividendos. Alíquota cresce de 0% a 10% entre R$ 600 mil e R$ 1,2 milhão, e é de 10% acima disso. A retenção dos dividendos é abatida. A regulamentação está em consulta pública.',
+  acao:'Levantar a renda total de 2026 de cada sócio e produtor PF para estimar o imposto mínimo.',fonte:'Planalto (Lei 15.270, art. 16-A)',url:L15270,urlLabel:'Abrir a Lei 15.270/2025 (Planalto)'},
+ {id:'o-20251126-prolabore',aba:'outras',date:'2025-11-26',tipo:'Lei',esfera:'Federal',status:'Publicado',impact:'info',segs:['todos'],
+  title:'Pró-labore e salários: IR zerado até R$ 5 mil por mês e redução parcial até R$ 7.350',
+  summary:'Desde janeiro de 2026, quem recebe até R$ 5.000 por mês não paga IR na fonte; de R$ 5.000,01 a R$ 7.350 a redução diminui aos poucos. Vale também para o pró-labore dos sócios e para o 13º.',
+  acao:'Conferir se a folha e o pró-labore aplicam a redução mensal.',fonte:'Planalto (Lei 15.270, art. 3º-A da Lei 9.250)',url:L15270,urlLabel:'Abrir a Lei 15.270/2025 (Planalto)'}
+];
+const BASE_ECON=[
+ {id:'e-20261112-ipca',aba:'economia',date:'2026-11-12',tipo:'Indicador',esfera:'Nacional',status:'Publicado',impact:'info',segs:['todos'],
+  title:'IPCA de outubro: 0,14%; 4,63% em 12 meses',
+  summary:'Divulgado pelo IBGE em 12/11/2026. O acumulado em 12 meses corrige contratos de aluguel com aniversário em dezembro que usam o IPCA.',
+  acao:'Usar 4,63% no reajuste dos contratos atrelados ao IPCA com aniversário em dezembro.',fonte:'IBGE',url:'https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro',urlLabel:'Abrir o release do IBGE'},
+ {id:'e-20261104-selic',aba:'economia',date:'2026-11-04',tipo:'Juros',esfera:'Nacional',status:'A confirmar',impact:'medio',segs:['todos'],
+  title:'Copom mantém a Selic em 13,75% e interrompe os cortes',
+  summary:'Segundo a imprensa, a reunião de 3 e 4/11 manteve a taxa depois de cinco cortes seguidos. Próxima decisão em 09/12/2026. Confira o comunicado no site do Banco Central.',
+  acao:'Rever o custo dos financiamentos e das aplicações do caixa depois da decisão de 09/12.',fonte:'Imprensa (Seu Dinheiro, Rankia); comunicado do BCB não conferido',url:'https://www.bcb.gov.br/controleinflacao/historicotaxasjuros',urlLabel:'Conferir no Banco Central'}
+];
+const ECON_IND=[
+ {nome:'Selic',valor:'13,75% a.a.',ref:'Copom de 04/11/2026 · a confirmar no BCB',url:'https://www.bcb.gov.br/controleinflacao/historicotaxasjuros'},
+ {nome:'IPCA em 12 meses',valor:'4,63%',ref:'até outubro/2026 · IBGE',url:'https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro'},
+ {nome:'Próximo Copom',valor:'09/12/2026',ref:'decisão no fim do dia',url:'https://www.bcb.gov.br/'}
+];
+
 const DEADLINES=[
+ {d:'2026-12-09',aba:'outras',t:'Fim da consulta pública da IN de dividendos e altas rendas',s:'Receita Federal; contribuições pelo Brasil Participativo'},
  {d:'2026-12-14',t:'Produção das NTs do ATC 13 (a confirmar)',s:'Data citada no material de estudo; o ATC 13 não foi localizado'},
  {d:'2026-12-15',t:'Senado fixa a alíquota de referência da CBS',s:'TCU calculou 11,3%. Prazo de 15/12 segundo a maioria das fontes; a Agência Senado cita 22/12 (a confirmar)'},
  {d:'2026-12-31',t:'Fim do ano-teste e do ICMS de benefícios',s:'Inventário de estoque; vencimento de benefícios de ICMS em MS (quantidade a confirmar)'},
  {d:'2027-01-01',t:'CBS plena e fim do PIS/Cofins',s:'Documentos fiscais de locações e outros serviços (Ato 7)'},
+ {d:'2027-01-01',aba:'outras',t:'Lucro Presumido: acréscimo de 20% na presunção do IRPJ',s:'LC 239/2026; só sobre a receita acima de R$ 5 milhões no ano'},
  {d:'2027-02-02',t:'Início dos efeitos da MP 1.399 (Imposto Seletivo)',s:'Alíquotas até 31/12/2027; cigarros 66,7% mais R$ 3,50 por maço (conferir no texto)'},
  {d:'2027-03-01',t:'Datas do Ato 7 e janela do Simples',s:'Plataformas, ISS, transporte e NF-e ABI. Simples: opção de 1 a 31/03, com efeito em julho. Funrural de 1,76% citado, a confirmar'},
+ {d:'2027-03-01',aba:'outras',t:'Lucro Presumido: acréscimo de 20% na presunção da CSLL',s:'LC 239/2026, depois da noventena'},
  {d:'2027-05-31',t:'Projeto definitivo do Imposto Seletivo',s:'Substitui a MP 1.399/2026'},
  {d:'2027-12-31',t:'Fim da penalidade branda (PNCT) (a confirmar)',s:'Citado no material de estudo; o ato não foi localizado'},
  {d:'2028-12-31',t:'Prazo de registro de loteamentos e RET',s:'Opção do art. 486 e transição do RET de 4%'}
@@ -384,8 +444,9 @@ function norm(s){return String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').to
 function hlText(txt,q){if(!q)return txt;const n=norm(txt),nq=norm(q),i=n.indexOf(nq);if(i<0)return txt;return h('span',null,txt.slice(0,i),h('mark',{class:'hl'},txt.slice(i,i+q.length)),txt.slice(i+q.length))}
 
 /* ============ ESTADO ============ */
-const state={tab:'mudancas',period:'7',seg:'all',impact:'all',q:'',dbItems:[],meta:null,imp:null,dbState:'loading',toggled:new Map()};
+const state={tab:'mudancas',period:'7',seg:'all',impact:'all',q:'',dbItems:[],meta:null,imp:null,dbState:'loading',ind:null,toggled:new Map()};
 const IMPS=['alto','medio','info'];
+const ABAS=['reforma','outras','economia'];
 function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 /* Última visita deste navegador: marca como "Novo" o que tem data posterior. */
 /* Tema: escuro por padrão; a escolha fica salva neste navegador. */
@@ -403,8 +464,14 @@ function cleanItem(id,d){
   const s=v=>typeof v==='string'?v:(v==null?'':String(v));
   const date=s(d.date);
   if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!s(d.title).trim())return null;
-  return {id:String(id),date,title:s(d.title),summary:s(d.summary),acao:s(d.acao),tipo:s(d.tipo),esfera:s(d.esfera),status:s(d.status),fonte:s(d.fonte),url:s(d.url),urlLabel:s(d.urlLabel),
+  return {id:String(id),date,title:s(d.title),summary:s(d.summary),acao:s(d.acao),tipo:s(d.tipo),esfera:s(d.esfera),status:s(d.status),fonte:s(d.fonte),url:s(d.url),urlLabel:s(d.urlLabel),aba:ABAS.includes(d.aba)?d.aba:'reforma',
     impact:IMPS.includes(d.impact)?d.impact:'info',segs:Array.isArray(d.segs)?d.segs.filter(x=>typeof x==='string'):[]};
+}
+function cleanInd(a){
+  if(!Array.isArray(a))return null;
+  const s=v=>typeof v==='string'?v:'';
+  const r=a.filter(x=>x&&s(x.nome)&&s(x.valor)).map(x=>({nome:s(x.nome),valor:s(x.valor),ref:s(x.ref),url:s(x.url)}));
+  return r.length?r:null;
 }
 function openState(key,def){return state.toggled.has(key)?state.toggled.get(key):def}
 function remember(key){return e=>{if(e.target.open!==openState(key,null))state.toggled.set(key,e.target.open)}}
@@ -414,11 +481,14 @@ function copyItem(i,btn){
   const done=msg=>{btn.textContent=msg;setTimeout(()=>{btn.textContent='Copiar resumo'},2000)};
   try{navigator.clipboard.writeText(lines.join('\n')).then(()=>done('Copiado'),()=>done('Não foi possível copiar'))}catch(e){done('Não foi possível copiar')}
 }
-const TABS=[['mudancas','Mudanças'],['prazos','Prazos'],['segmentos','Segmentos'],['linha-do-tempo','Linha do tempo'],['normas','Normas em vigor'],['mapa','Mapa mental']];
+const TAB_GROUPS=[['Reforma Tributária',[['mudancas','Mudanças'],['prazos','Prazos'],['segmentos','Segmentos'],['linha-do-tempo','Linha do tempo'],['normas','Normas em vigor'],['mapa','Mapa mental']]],
+  ['Outros temas',[['outras','IR, CSLL e dividendos'],['economia','Economia']]]];
+const TABS=TAB_GROUPS.flatMap(g=>g[1]);
 const STATUS_OK=['Publicado','Em tramitação','A confirmar'];
-function allFeed(){
-  const m=new Map();BASE_FEED.forEach(i=>m.set(i.id,i));state.dbItems.forEach(i=>m.set(i.id,i));
-  return [...m.values()].sort((a,b)=>b.date.localeCompare(a.date));
+function allFeed(aba){
+  const m=new Map();[...BASE_FEED,...BASE_OUTRAS,...BASE_ECON].forEach(i=>m.set(i.id,i));state.dbItems.forEach(i=>m.set(i.id,i));
+  aba=aba||'reforma';
+  return [...m.values()].filter(i=>(i.aba||'reforma')===aba).sort((a,b)=>b.date.localeCompare(a.date));
 }
 function statusOf(i){return STATUS_OK.includes(i.status)?i.status:'A confirmar'}
 function httpsUrl(u){return typeof u==='string'&&/^https:\/\//.test(u)?u:null}
@@ -426,7 +496,8 @@ function httpsUrl(u){return typeof u==='string'&&/^https:\/\//.test(u)?u:null}
 /* ============ TELAS ============ */
 function renderTabs(){
   const nav=$('#tabs');nav.replaceChildren();
-  TABS.forEach(([id,l])=>nav.append(h('button',{role:'tab','aria-selected':String(state.tab===id),onclick:()=>{location.hash=id}},l)));
+  TAB_GROUPS.forEach(([g,tabs],k)=>nav.append(h('div',{class:'tabgroup'+(k?' other':'')},h('span',{class:'tglabel'},g),h('div',{class:'tgbtns'},
+    tabs.map(([id,l])=>h('button',{role:'tab','aria-selected':String(state.tab===id),onclick:()=>{location.hash=id}},l))))));
 }
 function dayLabel(ds){
   const d=pd(ds),n=diffDays(today(),d);
@@ -450,12 +521,12 @@ function feedCard(i,q,def){
       h('div',{class:'src'},'Fonte: ',i.fonte||'—',url?[' · ',h('a',{href:url,target:'_blank',rel:'noopener noreferrer'},i.urlLabel||'Abrir fonte oficial')]:' · sem link oficial confirmado'),
       h('div',{class:'cactions'},h('button',{class:'btn',type:'button',onclick:e=>copyItem(i,e.currentTarget)},'Copiar resumo'))));
 }
-function upcoming(n,maxDays){
-  const t=today();
-  return DEADLINES.slice().sort((a,b)=>a.d.localeCompare(b.d)).map(x=>({...x,dd:diffDays(pd(x.d),t)})).filter(x=>x.dd>=0&&(maxDays==null||x.dd<=maxDays)).slice(0,n);
+function upcoming(n,maxDays,aba){
+  const t=today();aba=aba||'reforma';
+  return DEADLINES.filter(x=>(x.aba||'reforma')===aba).sort((a,b)=>a.d.localeCompare(b.d)).map(x=>({...x,dd:diffDays(pd(x.d),t)})).filter(x=>x.dd>=0&&(maxDays==null||x.dd<=maxDays)).slice(0,n);
 }
 function viewMudancas(v){
-  const items=allFeed(),t=today(),q=state.q;
+  const items=allFeed('reforma'),t=today(),q=state.q;
   const recent=items.filter(i=>diffDays(t,pd(i.date))<=7);
   const nAlto=recent.filter(i=>i.impact==='alto').length,nMed=recent.filter(i=>i.impact==='medio').length,nPraz=upcoming(99,30).length;
   const kpi=(cls,n,l,fn)=>h('button',{class:'kpi '+cls,onclick:fn},h('b',null,String(n)),h('span',null,l));
@@ -489,13 +560,39 @@ function viewMudancas(v){
     upcoming(5).map(x=>h('div',{class:'act-i'},h('b',{class:x.dd<=14?'soon':''},fmt(pd(x.d))+' · em '+x.dd+(x.dd===1?' dia':' dias')),x.t,h('small',null,x.s))));
   v.append(h('div',{class:'layout'},main,side));
 }
+/* Abas "Outras mudanças" e "Economia": mesma lista por data, sem filtro de período. */
+function topicList(v,aba,emptyMsg){
+  const t=today(),q=state.q;
+  const list=allFeed(aba).filter(i=>!q||norm([i.title,i.summary,i.acao,i.tipo,i.esfera,i.fonte].join(' ')).includes(norm(q)));
+  if(!list.length){v.append(h('div',{class:'empty'},emptyMsg));return}
+  const groups=new Map();list.forEach(i=>{if(!groups.has(i.date))groups.set(i.date,[]);groups.get(i.date).push(i)});
+  groups.forEach((arr,k)=>v.append(h('section',{class:'daygroup'},h('h2',null,dayLabel(k)),arr.map(i=>feedCard(i,q,diffDays(t,pd(i.date))<=lastBizAge())))));
+}
+function viewOutras(v){
+  v.append(h('h2',{class:'sectitle'},'IR, CSLL e dividendos'),h('p',{class:'secsub'},'Mudanças tributárias fora da reforma do consumo: imposto de renda, CSLL, Lucro Presumido, lucros e dividendos, JCP e retiradas de sócios.'));
+  const pz=upcoming(6,null,'outras');
+  if(pz.length)v.append(h('div',{class:'rules'},h('h3',null,'Próximos prazos'),h('ul',null,pz.map(x=>h('li',null,h('b',{class:x.dd<=14?'soon':''},fmt(pd(x.d))+' · em '+x.dd+(x.dd===1?' dia':' dias')+': '),x.t)))));
+  v.append(h('div',{class:'rules'},h('h3',null,'Regras em vigor, em resumo'),h('ul',null,
+    h('li',null,h('b',null,'Dividendos: '),'10% retidos sobre o total quando a mesma empresa paga mais de R$ 50 mil no mês ao mesmo sócio.'),
+    h('li',null,h('b',null,'Imposto mínimo: '),'rendas acima de R$ 600 mil no ano, até 10%, apurado na declaração.'),
+    h('li',null,h('b',null,'Pró-labore: '),'IR zero até R$ 5 mil por mês; redução parcial até R$ 7.350.'),
+    h('li',null,h('b',null,'JCP: '),'IR na fonte de 17,5%.'),
+    h('li',null,h('b',null,'Lucro Presumido: '),'presunção 10% maior sobre a receita acima de R$ 5 milhões em 2026; 20% em 2027 (IRPJ em janeiro, CSLL em março).'))));
+  topicList(v,'outras','Nada encontrado nesta aba.');
+}
+function viewEconomia(v){
+  v.append(h('h2',{class:'sectitle'},'Economia'),h('p',{class:'secsub'},'Indicadores e notícias públicas com impacto econômico para o Grupo.'));
+  const ind=state.ind||ECON_IND;
+  v.append(h('div',{class:'kpis'},ind.slice(0,3).map(x=>{const u=httpsUrl(x.url);return h(u?'a':'div',{class:'kpi ind',href:u,target:u?'_blank':null,rel:u?'noopener noreferrer':null},h('span',null,x.nome),h('b',null,x.valor),h('small',null,x.ref))})));
+  topicList(v,'economia','Nenhuma notícia econômica registrada ainda. A rotina diária acrescenta aqui o que sair.');
+}
 function selectOf(label,opts,key){
   return h('select',{class:'sel','aria-label':label,onchange:e=>{state[key]=e.target.value;render()}},opts.map(([v,l])=>h('option',{value:v,selected:state[key]===v?true:null},l)));
 }
 function viewPrazos(v){
-  v.append(h('h2',{class:'sectitle'},'Prazos'),h('p',{class:'secsub'},'Contagem em dias a partir de hoje.'));
+  v.append(h('h2',{class:'sectitle'},'Prazos da reforma'),h('p',{class:'secsub'},'Contagem em dias a partir de hoje.'));
   const t=today(),q=state.q;
-  const rows=DEADLINES.filter(x=>!q||norm(x.t+' '+x.s).includes(norm(q)));
+  const rows=DEADLINES.filter(x=>!x.aba).filter(x=>!q||norm(x.t+' '+x.s).includes(norm(q)));
   v.append(h('div',{class:'tablewrap'},h('table',null,h('thead',null,h('tr',null,['Data','Em','O quê','Detalhe'].map(c=>h('th',null,c)))),
    h('tbody',null,rows.map(x=>{const dd=diffDays(pd(x.d),t);return h('tr',null,h('td',{class:'code'},fmt(pd(x.d))),h('td',{class:'code'},dd<0?'passou':dd===0?'hoje':dd+' dias'),h('td',null,h('b',null,hlText(x.t,q))),h('td',null,hlText(x.s,q)))})))));
 }
@@ -542,7 +639,7 @@ function viewMapa(v){
   });
   if(!c)v.append(h('div',{class:'empty'},'Nada encontrado no mapa.'));
 }
-const VIEWS={mudancas:viewMudancas,prazos:viewPrazos,segmentos:viewSegmentos,'linha-do-tempo':viewTimeline,normas:viewNormas,mapa:viewMapa};
+const VIEWS={mudancas:viewMudancas,outras:viewOutras,economia:viewEconomia,prazos:viewPrazos,segmentos:viewSegmentos,'linha-do-tempo':viewTimeline,normas:viewNormas,mapa:viewMapa};
 
 /* ============ RODAPÉ: relógio e Impostômetro ============ */
 const CBS_DATE=new Date(2027,0,1,0,0,0);
@@ -560,7 +657,7 @@ function renderFoot(){
     h('div',{class:'row'},
       h('span',null,'Relógio da reforma: ',h('b',{id:'ck'},clockText()),' para a CBS plena (01/01/2027)'),
       h('span',null,'Impostômetro (ACSP): ',h('b',null,im.valor),' em '+im.data+(im.nota?' · '+im.nota:'')+' · ',h('a',{href:'https://impostometro.com.br',target:'_blank',rel:'noopener noreferrer'},'ver ao vivo'))),
-    h('div',null,'A busca diária roda de segunda a sexta, por volta das 7h30, com o Claude aberto no computador. Para atualizar na hora, peça no Claude: ',h('code',null,'Atualize o Painel Reforma Tributária GP com as novidades de ontem'),'. Itens "A confirmar" ainda não têm fonte oficial verificada.'));
+    h('div',null,'A busca diária roda de segunda a sexta, por volta das 7h30, com o Claude aberto no computador. Para atualizar na hora, peça no Claude: ',h('code',null,'Atualize o Painel Tributário GP com as novidades de ontem'),'. Itens "A confirmar" ainda não têm fonte oficial verificada.'));
 }
 
 function render(){
@@ -599,6 +696,7 @@ async function loadStaticData(){
     const im=meta&&meta.impostometro;
     if(im&&im.valor&&im.data)state.imp={valor:String(im.valor),data:String(im.data),nota:im.nota?String(im.nota):''};
     state.meta=meta&&meta.status&&meta.status.lastRun?{lastRun:String(meta.status.lastRun)}:null;
+    state.ind=cleanInd(meta&&meta.indicadores);
     state.dbState='ok';
   }catch(e){state.dbState='off'}
   render();
@@ -616,6 +714,7 @@ async function loadStaticData(){
       render();
     },()=>{clearTimeout(timer);state.dbState='off';render()});
     db.doc('meta/impostometro').onSnapshot(s=>{const x=s.exists?s.data():null;state.imp=x&&x.valor&&x.data?{valor:String(x.valor),data:String(x.data),nota:x.nota?String(x.nota):''}:null;render()},()=>{});
+    db.doc('meta/indicadores').onSnapshot(s=>{state.ind=cleanInd(s.exists?s.data().itens:null);render()},()=>{});
     db.doc('meta/status').onSnapshot(s=>{state.meta=s.exists?s.data():null;render()},()=>{});
   }catch(e){state.dbState='off';render()}
 })();
