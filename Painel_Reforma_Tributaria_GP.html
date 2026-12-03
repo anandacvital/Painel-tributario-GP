@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -84,6 +84,7 @@ details.card>summary::-webkit-details-marker{display:none}
 .act b{font-weight:700}
 .src{margin-top:12px;font-size:14px;color:var(--muted)}
 .src a{font-weight:600}
+.lawlink{display:inline-block;margin-top:8px;font-size:14px;font-weight:600}
 aside.side{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:sticky;top:130px}
 aside.side h2{font-size:18px;font-weight:700;margin-bottom:12px}
 .act-i{padding:10px 0;border-top:1px solid var(--line);font-size:15px}
@@ -370,7 +371,7 @@ const MAPA=[
 /* ============ UTIL ============ */
 const $=(s,r=document)=>r.querySelector(s);
 function h(tag,attrs,...kids){const e=document.createElement(tag);for(const k in (attrs||{})){const v=attrs[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else e.setAttribute(k,v===true?'':v)}
- for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
+ for(const c of kids.flat(Infinity)){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
 const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
 const DSEM=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
 function pd(s){const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}
@@ -432,7 +433,8 @@ function feedCard(i,q,def){
     h('summary',null,
       h('div',{class:'line1'},isNew?h('span',{class:'new'},'Novo'):null,h('span',{class:'pill '+imp},IMPACT[imp]),h('span',null,i.esfera||i.tipo||'Federal'),h('span',{class:'status'+(st==='A confirmar'?' confirmar':'')},st),h('span',null,when)),
       h('h3',null,hlText(i.title,q)),
-      segs?h('div',{class:'segs'},segs):null),
+      segs?h('div',{class:'segs'},segs):null,
+      url?h('a',{class:'lawlink',href:url,target:'_blank',rel:'noopener noreferrer',onclick:e=>e.stopPropagation()},'↗ ',i.urlLabel||'Abrir a norma'):null),
     h('div',{class:'cbody'},
       i.summary?h('p',null,hlText(i.summary,q)):null,
       i.acao?h('div',{class:'act'},h('b',null,'O que fazer: '),i.acao):null,
@@ -559,7 +561,7 @@ function render(){
   const last=state.meta&&state.meta.lastRun;
   const u=$('#upd');
   u.replaceChildren(last?'Atualizado em '+last:'Base inicial de 03/12/2026 · Grupo Paraná · Contábil e Fiscal',
-    state.dbState==='off'?h('span',{class:'warnbar'},typeof claude==='undefined'?' · versão estática: as atualizações diárias ficam no link do Claude':' · as atualizações diárias não carregaram; mostrando a base de 03/12/2026'):null);
+    state.dbState==='off'?h('span',{class:'warnbar'},typeof claude==='undefined'?' · não foi possível carregar as atualizações diárias':' · as atualizações diárias não carregaram; mostrando a base de 03/12/2026'):'');
   renderFoot();
 }
 function route(){
@@ -579,7 +581,21 @@ let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{
 route();
 
 /* ============ ATUALIZAÇÕES DIÁRIAS (banco compartilhado, escrito pela rotina diária) ============ */
+/* Fora do Claude (GitHub Pages): lê os arquivos de dados que a rotina diária grava no repositório. */
+async function loadStaticData(){
+  try{
+    const get=u=>fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(x=>{if(!x.ok)throw new Error(x.status);return x.json()});
+    const [feed,meta]=await Promise.all([get('dados/feed.json'),get('dados/meta.json')]);
+    state.dbItems=(Array.isArray(feed)?feed:[]).map(d=>cleanItem(d&&d.id,d)).filter(x=>x&&x.id&&x.id!=='undefined');
+    const im=meta&&meta.impostometro;
+    if(im&&im.valor&&im.data)state.imp={valor:String(im.valor),data:String(im.data),nota:im.nota?String(im.nota):''};
+    state.meta=meta&&meta.status&&meta.status.lastRun?{lastRun:String(meta.status.lastRun)}:null;
+    state.dbState='ok';
+  }catch(e){state.dbState='off'}
+  render();
+}
 (async()=>{
+  if(typeof claude==='undefined'){loadStaticData();return}
   try{
     const db=await claude.use('db');
     if(!db){state.dbState='off';render();return}
