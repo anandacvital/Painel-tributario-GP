@@ -5,5 +5,8 @@
     "nota": "fonte: Consumidor Moderno, a partir da ACSP"
   },
   "indicadores": null,
-  "status": null
+  "status": {
+    "lastRun": "03/12/2026 18:02",
+    "note": "Rotina rodou: nenhum item novo com fonte verificada entrou hoje."
+  }
 }
