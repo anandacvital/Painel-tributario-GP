@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,6934",
-      "ref": "venda em 04/12/2026 · BCB",
+      "valor": "R$ 5,6706",
+      "ref": "venda em 07/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,1728",
-      "ref": "venda em 04/12/2026 · BCB",
+      "valor": "R$ 6,1617",
+      "ref": "venda em 07/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "07/12/2026 07:55",
-    "note": "1 item novo (consulta pública IPI/ZFM) e PL 174/2026 atualizado (1ª votação em 03/12); PTAX, Selic mantidas; Ibovespa de 04/12 atualizado; pendentes sem confirmação oficial."
+    "lastRun": "07/12/2026 17:15",
+    "note": "Varredura da tarde: PTAX do dólar e do euro atualizadas para 07/12; sem novidades oficiais do dia nas buscas; Ibovespa mantido (fechamento de hoje não confirmado)."
   }
 }
