@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "170.703 pontos",
-      "ref": "fechamento de 03/12/2026 (−1,11%) · imprensa; conferir na B3",
+      "valor": "170.284 pontos",
+      "ref": "fechamento de 04/12/2026 (−0,25%) · imprensa; conferir na B3",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "04/12/2026 17:07",
-    "note": "Varredura da tarde: PTAX de dólar e euro atualizadas para 04/12/2026; sem itens novos; fechamento do Ibovespa de hoje não confirmado, valor anterior mantido."
+    "lastRun": "07/12/2026 07:55",
+    "note": "1 item novo (consulta pública IPI/ZFM) e PL 174/2026 atualizado (1ª votação em 03/12); PTAX, Selic mantidas; Ibovespa de 04/12 atualizado; pendentes sem confirmação oficial."
   }
 }

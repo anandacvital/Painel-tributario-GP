@@ -1,10 +1,28 @@
 [
   {
+    "id": "2026-12-07-zfm-ipi-consulta",
+    "aba": "reforma",
+    "date": "2026-12-04",
+    "title": "Receita abre consulta pública sobre produtos da ZFM e alíquotas do IPI a partir de 2027",
+    "summary": "Consulta pública sobre produtos da Zona Franca de Manaus e as alíquotas do IPI a partir de 2027, com contribuições de 01/12 a 09/12/2026, segundo a página inicial da Receita Federal.",
+    "impact": "info",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "A confirmar",
+    "tipo": "Consulta pública",
+    "acao": "Avaliar se algum insumo ou produto do Grupo é afetado e, se for, enviar contribuição até 09/12.",
+    "fonte": "Receita Federal (página inicial; ato não aberto individualmente)",
+    "url": "https://www.gov.br/receitafederal/pt-br",
+    "urlLabel": "Conferir em Receita Federal"
+  },
+  {
     "id": "b-20261203-pl174",
     "aba": "reforma",
     "date": "2026-12-03",
     "title": "PL 174/2026 na Alems: aumento do ICMS modal de 17% para 19%",
-    "summary": "Faz parte do pacote de 26 projetos do governo de MS entregue à Alems. Em 01/12/2026 a Assembleia aprovou outro projeto do pacote, o PL 157/2026 (Refis do ICMS), mas não localizei votação do PL 174/2026: até lá, a alíquota geral segue em 17%. Contribuição sobre benefícios fiscais e benefícios vencendo em 31/12 seguem a confirmar.",
+    "summary": "Em 03/12/2026 a Alems aprovou em primeira votação (19 a 4, segundo a imprensa local) o PL 174/2026, que eleva a alíquota modal do ICMS de 17% para 19%. A votação de mérito está prevista para terça, 08/12; só depois segue para sanção. Até lá a alíquota geral segue em 17%. Benefícios vencendo em 31/12 seguem a confirmar.",
     "impact": "alto",
     "segs": [
       "agro",
@@ -16,7 +34,7 @@
     "status": "Em tramitação",
     "tipo": "Estadual (MS)",
     "acao": "Acompanhar a tramitação e levantar quais benefícios de ICMS do Grupo vencem em 31/12.",
-    "fonte": "Alems; imprensa local (Correio do Estado, Midiamax)",
+    "fonte": "Imprensa local (Midiamax, Correio do Estado, A Crítica); resultado da votação de mérito ainda não conferido na Alems",
     "url": "https://www.al.ms.gov.br/",
     "urlLabel": "Conferir no site da Alems"
   },
