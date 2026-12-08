@@ -22,7 +22,7 @@
     "aba": "reforma",
     "date": "2026-12-03",
     "title": "PL 174/2026 na Alems: aumento do ICMS modal de 17% para 19%",
-    "summary": "Em 03/12/2026 a Alems aprovou em primeira votação (19 a 4, segundo a imprensa local) o PL 174/2026, que eleva a alíquota modal do ICMS de 17% para 19%. A votação de mérito está prevista para terça, 08/12; só depois segue para sanção. Até lá a alíquota geral segue em 17%. Benefícios vencendo em 31/12 seguem a confirmar.",
+    "summary": "A Alems aprovou em primeira discussão, em 03/12/2026, o PL 174/2026 (19 votos a 4), que eleva o ICMS modal de 17% para 19%, reduz de 100% para 75% a multa na maioria das infrações e permite crédito do ICMS antecipado na entrada de outros estados. Falta a segunda discussão (imprensa indica votação em 08/12); depois, sanção do governador.",
     "impact": "alto",
     "segs": [
       "agro",
@@ -34,9 +34,9 @@
     "status": "Em tramitação",
     "tipo": "Estadual (MS)",
     "acao": "Acompanhar a tramitação e levantar quais benefícios de ICMS do Grupo vencem em 31/12.",
-    "fonte": "Imprensa local (Midiamax, Correio do Estado, A Crítica); resultado da votação de mérito ainda não conferido na Alems",
-    "url": "https://www.al.ms.gov.br/",
-    "urlLabel": "Conferir no site da Alems"
+    "fonte": "Correio do Estado, 03/12/2026 (placar); conferir no site da Alems",
+    "url": "https://correiodoestado.com.br/politica/2026/12/03/aliquota-icms-17-19-assembleia-ms.html",
+    "urlLabel": "Ver notícia"
   },
   {
     "id": "b-20261202-dec13194",
