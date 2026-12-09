@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,7726",
-      "ref": "venda em 08/12/2026 · BCB",
+      "valor": "R$ 5,6853",
+      "ref": "venda em 09/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,2783",
-      "ref": "venda em 08/12/2026 · BCB",
+      "valor": "R$ 6,1867",
+      "ref": "venda em 09/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "09/12/2026 07:43",
-    "note": "6 itens novos (3 em Outras, 2 em Mudanças, 1 em Mudanças atualizado: consulta ZFM, agora Publicado). PL 174/2026, PLP da CBS e Tema 1.348 sem confirmação oficial nova; indicadores mantidos (IPCA e Ibovespa sem dado novo confirmado)."
+    "lastRun": "09/12/2026 17:15",
+    "note": "Varredura da tarde: dólar e euro PTAX atualizados para 09/12; sem novidades oficiais novas nas buscas; Ibovespa de hoje e decisão do Copom ainda não confirmados (valores mantidos)."
   }
 }
