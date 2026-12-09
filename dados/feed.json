@@ -2,20 +2,79 @@
   {
     "id": "2026-12-07-zfm-ipi-consulta",
     "aba": "reforma",
-    "date": "2026-12-04",
-    "title": "Receita abre consulta pública sobre produtos da ZFM e alíquotas do IPI a partir de 2027",
-    "summary": "Consulta pública sobre produtos da Zona Franca de Manaus e as alíquotas do IPI a partir de 2027, com contribuições de 01/12 a 09/12/2026, segundo a página inicial da Receita Federal.",
+    "date": "2026-12-08",
+    "title": "Receita prorroga até 14/12 a consulta pública sobre produtos da ZFM e alíquotas do IPI de 2027",
+    "summary": "A Receita Federal prorrogou, em 08/12/2026, o prazo da consulta pública sobre produtos da Zona Franca de Manaus para definir as alíquotas do IPI a partir de 2027. As contribuições agora vão até 14/12/2026 (antes, 09/12).",
     "impact": "info",
     "segs": [
       "todos"
     ],
     "esfera": "Federal",
-    "status": "A confirmar",
+    "status": "Publicado",
     "tipo": "Consulta pública",
     "acao": "Avaliar se algum insumo ou produto do Grupo é afetado e, se for, enviar contribuição até 09/12.",
-    "fonte": "Receita Federal (página inicial; ato não aberto individualmente)",
-    "url": "https://www.gov.br/receitafederal/pt-br",
-    "urlLabel": "Conferir em Receita Federal"
+    "fonte": "Receita Federal, notícia de 08/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-para-definicao-das-aliquotas-do-ipi-a-partir-de-2027",
+    "urlLabel": "Ver notícia da Receita Federal"
+  },
+  {
+    "id": "2026-12-08-consulta-irpfm-prorrogada",
+    "aba": "outras",
+    "date": "2026-12-08",
+    "title": "Receita prorroga até 13/12 a consulta sobre IRPFM e tributação de lucros e dividendos",
+    "summary": "O prazo da consulta pública sobre a minuta de IN que regulamenta a tributação mínima das altas rendas e a de lucros e dividendos (Lei 15.270/2025) foi prorrogado de 09/12 para 13/12/2026, um domingo. A minuta está no Brasil Participativo.",
+    "impact": "medio",
+    "tipo": "Consulta pública",
+    "acao": "Se o Grupo quiser enviar sugestões sobre dividendos e retenção, enviar antes de 13/12 (domingo).",
+    "fonte": "Receita Federal, notícia de 08/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+    "urlLabel": "Ver notícia da Receita Federal",
+    "segs": [
+      "holdings",
+      "agro"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado"
+  },
+  {
+    "id": "2026-12-07-nfse-novo-modelo",
+    "aba": "reforma",
+    "date": "2026-12-07",
+    "title": "NFS-e nacional ganha novo modelo com campos de IBS e CBS desde 07/12/2026",
+    "summary": "O padrão nacional da NFS-e passou a seguir novo modelo em 07/12/2026, com campos de IBS/CBS e para locações e condomínio. Nota sem dados de IBS/CBS não é rejeitada até o fim de 2026, mas conta como desconformidade. A parte do Simples entra em jan/2027.",
+    "impact": "medio",
+    "tipo": "Documento fiscal",
+    "acao": "Confirmar com o fornecedor do sistema de emissão de NFS-e se já está adaptado ao novo modelo.",
+    "fonte": "Receita Federal, notícia de 07/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+    "urlLabel": "Ver notícia da Receita Federal",
+    "segs": [
+      "radio",
+      "energia",
+      "imobiliario",
+      "simples",
+      "externos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado"
+  },
+  {
+    "id": "2026-12-07-adcsll-perguntas",
+    "aba": "outras",
+    "date": "2026-12-07",
+    "title": "Receita atualiza o Perguntas e Respostas do adicional da CSLL (AdCSLL)",
+    "summary": "A Cosit ampliou o material sobre o adicional da CSLL (Lei 15.079/2024, IN RFB 2.228/2024), com temas como localização de entidades, ganhos cambiais assimétricos e jurisdições de baixa relevância. Tende a afetar só grupos multinacionais.",
+    "impact": "info",
+    "tipo": "Orientação da Receita",
+    "acao": "Conferir se o Grupo se enquadra no adicional; em geral, só para grupos multinacionais.",
+    "fonte": "Receita Federal, notícia de 07/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-csll",
+    "urlLabel": "Ver notícia da Receita Federal",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado"
   },
   {
     "id": "b-20261203-pl174",
@@ -37,6 +96,42 @@
     "fonte": "Correio do Estado, 03/12/2026 (placar); conferir no site da Alems",
     "url": "https://correiodoestado.com.br/politica/2026/12/03/aliquota-icms-17-19-assembleia-ms.html",
     "urlLabel": "Ver notícia"
+  },
+  {
+    "id": "2026-12-03-cooperativas-prazo",
+    "aba": "reforma",
+    "date": "2026-12-03",
+    "title": "Prazo de opção das cooperativas pelo regime específico de IBS e CBS vai a 15/12/2026",
+    "summary": "Receita e Comitê Gestor do IBS estenderam, por decisão judicial, até 15/12/2026 o prazo para cooperativas optarem pelo regime específico do IBS e da CBS. Mais de 5 mil opções já foram registradas.",
+    "impact": "info",
+    "tipo": "Prazo",
+    "acao": "Verificar se alguma cooperativa relacionada ao Grupo precisa registrar opção até 15/12.",
+    "fonte": "Receita Federal, notícia de 03/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
+    "urlLabel": "Ver notícia da Receita Federal",
+    "segs": [
+      "agro"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado"
+  },
+  {
+    "id": "2026-12-03-portaria767-transacao",
+    "aba": "outras",
+    "date": "2026-12-03",
+    "title": "Portaria RFB 767/2026 amplia a transação tributária no contencioso administrativo",
+    "summary": "A Portaria RFB 767, de 03/12/2026, altera a Portaria 555/2025: permite usar créditos judiciais definitivos em transações e cria rito simplificado para débitos em discussão de R$ 1 a 10 milhões.",
+    "impact": "info",
+    "tipo": "Portaria",
+    "acao": "Avaliar se há débitos em contencioso administrativo elegíveis à transação.",
+    "fonte": "Receita Federal, notícia de 08/12/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos",
+    "urlLabel": "Ver notícia da Receita Federal",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado"
   },
   {
     "id": "b-20261202-dec13194",
