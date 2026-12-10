@@ -19,7 +19,7 @@
     },
     {
       "nome": "Próximo Copom",
-      "valor": "09/12/2026",
+      "valor": "27/01/2027",
       "ref": "decisão no fim do dia",
       "url": "https://www.bcb.gov.br/"
     },
@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "170.284 pontos",
-      "ref": "fechamento de 04/12/2026 (−0,25%) · imprensa; conferir na B3",
+      "valor": "168.112 pontos",
+      "ref": "fechamento de 09/12/2026 (+0,23%) · imprensa; conferir na B3",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "09/12/2026 17:15",
-    "note": "Varredura da tarde: dólar e euro PTAX atualizados para 09/12; sem novidades oficiais novas nas buscas; Ibovespa de hoje e decisão do Copom ainda não confirmados (valores mantidos)."
+    "lastRun": "10/12/2026 07:42",
+    "note": "1 item novo (Copom mantém Selic, a confirmar); PL 174, PLP da CBS e Tema 1348 sem confirmação oficial nova; Ibovespa e próximo Copom atualizados."
   }
 }

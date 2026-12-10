@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-09-copom-selic-mantida",
+    "aba": "economia",
+    "date": "2026-12-09",
+    "title": "Copom mantém a Selic em 13,75% a.a. na última reunião de 2026",
+    "summary": "Segundo a imprensa econômica, o Copom decidiu por unanimidade manter a meta da Selic em 13,75% ao ano, sem indicar quando voltará a cortar. Comunicado oficial do BC ainda não conferido por este painel.",
+    "impact": "info",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Nacional",
+    "status": "A confirmar",
+    "tipo": "Decisão de política monetária",
+    "acao": "Manter premissas de custo de crédito e correção de dívidas com Selic em 13,75% até a próxima reunião.",
+    "fonte": "Imprensa econômica (Suno, Money Times); conferir no comunicado do Copom",
+    "url": "https://www.bcb.gov.br/",
+    "urlLabel": "Conferir em bcb.gov.br"
+  },
+  {
     "id": "2026-12-07-zfm-ipi-consulta",
     "aba": "reforma",
     "date": "2026-12-08",
