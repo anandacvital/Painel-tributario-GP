@@ -18,6 +18,24 @@
     "urlLabel": "Conferir em bcb.gov.br"
   },
   {
+    "id": "2026-12-09-senado-aliquota-cbs-10-5",
+    "aba": "reforma",
+    "date": "2026-12-09",
+    "title": "Senado fixa em 10,5% a alíquota de referência da CBS para 2027 (PRS 76/2026)",
+    "summary": "O Senado aprovou o PRS 76/2026, que fixa a alíquota de referência da CBS em 10,5% para 2027 (TCU calculou 11,3%). Como a alíquota é reduzida em 0,1 p.p. em 2027 e 2028 para compensar o IBS, a alíquota-padrão será de 10,4%. Compras governamentais terão redutor de 39,7% (TCU: 44,2%). O texto segue para promulgação.",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Em tramitação",
+    "tipo": "Resolução do Senado",
+    "acao": "Atualizar parametrização de CBS para 2027 (10,4% padrão) e acompanhar a promulgação da resolução e a lei da alíquota.",
+    "fonte": "Agência Senado, 09/12/2026",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+    "urlLabel": "Agência Senado"
+  },
+  {
     "id": "2026-12-07-zfm-ipi-consulta",
     "aba": "reforma",
     "date": "2026-12-08",
