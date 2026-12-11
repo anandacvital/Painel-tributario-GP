@@ -13,9 +13,9 @@
     },
     {
       "nome": "IPCA em 12 meses",
-      "valor": "4,63%",
-      "ref": "até outubro/2026 · IBGE",
-      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48568-ipca-fica-em-0-14-em-outubro"
+      "valor": "4,82%",
+      "ref": "até novembro/2026 · IBGE (série 13522, BCB)",
+      "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"
     },
     {
       "nome": "Próximo Copom",
@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,7344",
-      "ref": "venda em 10/12/2026 · BCB",
+      "valor": "R$ 5,7407",
+      "ref": "venda em 11/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,1834",
-      "ref": "venda em 10/12/2026 · BCB",
+      "valor": "R$ 6,1919",
+      "ref": "venda em 11/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "11/12/2026 08:29",
-    "note": "Varredura da tarde: PTAX (dólar e euro) segue a de 10/12; fechamento do Ibovespa de hoje ainda não disponível (valor de 10/12 mantido); buscas sem novidades verificáveis de hoje, sem itens novos."
+    "lastRun": "11/12/2026 17:15",
+    "note": "Varredura da tarde: PTAX (dólar e euro) de 11/12 e IPCA em 12 meses (novembro) atualizados pela série oficial do BCB; fechamento do Ibovespa de hoje não confirmado (valor de 10/12 mantido); sem itens novos verificáveis de hoje."
   }
 }
