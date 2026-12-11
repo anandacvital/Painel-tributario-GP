@@ -90,6 +90,27 @@
     "urlLabel": "Agência Câmara"
   },
   {
+    "id": "b-20261203-pl174",
+    "aba": "reforma",
+    "date": "2026-12-09",
+    "title": "Alems aprova em 2ª discussão o PL 174/2026: ICMS modal de 17% para 19%",
+    "summary": "A Alems aprovou em 09/12/2026, em segunda discussão, o PL 174/2026 (em 1ª discussão, 03/12, foram 19 votos a 4), que eleva o ICMS modal de 17% para 19%, reduz de 100% para 75% a multa na maioria das infrações e permite crédito do ICMS antecipado na entrada de outros estados. Segue para redação final e sanção do governador; não encontrei sanção, veto nem publicação no Diário Oficial.",
+    "impact": "alto",
+    "segs": [
+      "agro",
+      "frigorifico",
+      "mineracao",
+      "varejo"
+    ],
+    "esfera": "Estadual MS",
+    "status": "Em tramitação",
+    "tipo": "Estadual (MS)",
+    "acao": "Aguardar a sanção e a publicação; levantar quais benefícios de ICMS do Grupo vencem em 31/12 e simular o efeito dos 19%.",
+    "fonte": "Alems, Ordem do Dia de 09/12/2026 (pacote de 13 projetos); Correio do Estado e Midiamax (PL 174 nominalmente). Sanção não confirmada",
+    "url": "https://al.ms.gov.br/Noticias/146284/bordem-do-dia-b-alems-aprova-13-projetos-com-mudancas-em-incentivos-fiscais",
+    "urlLabel": "Ver na Alems"
+  },
+  {
     "id": "2026-12-07-zfm-ipi-consulta",
     "aba": "reforma",
     "date": "2026-12-08",
@@ -165,27 +186,6 @@
     ],
     "esfera": "Federal",
     "status": "Publicado"
-  },
-  {
-    "id": "b-20261203-pl174",
-    "aba": "reforma",
-    "date": "2026-12-03",
-    "title": "PL 174/2026 na Alems: aumento do ICMS modal de 17% para 19%",
-    "summary": "A Alems aprovou em primeira discussão, em 03/12/2026, o PL 174/2026 (19 votos a 4), que eleva o ICMS modal de 17% para 19%, reduz de 100% para 75% a multa na maioria das infrações e permite crédito do ICMS antecipado na entrada de outros estados. Falta a segunda discussão (imprensa indica votação em 08/12); depois, sanção do governador.",
-    "impact": "alto",
-    "segs": [
-      "agro",
-      "frigorifico",
-      "mineracao",
-      "varejo"
-    ],
-    "esfera": "Estadual MS",
-    "status": "Em tramitação",
-    "tipo": "Estadual (MS)",
-    "acao": "Acompanhar a tramitação e levantar quais benefícios de ICMS do Grupo vencem em 31/12.",
-    "fonte": "Correio do Estado, 03/12/2026 (placar); conferir no site da Alems",
-    "url": "https://correiodoestado.com.br/politica/2026/12/03/aliquota-icms-17-19-assembleia-ms.html",
-    "urlLabel": "Ver notícia"
   },
   {
     "id": "2026-12-03-cooperativas-prazo",

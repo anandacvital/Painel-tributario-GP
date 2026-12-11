@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "168.112 pontos",
-      "ref": "fechamento de 09/12/2026 (+0,23%) · imprensa; conferir na B3",
+      "valor": "165.566 pontos",
+      "ref": "fechamento de 10/12/2026 (−1,51%) · imprensa; conferir na B3",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "10/12/2026 17:15",
-    "note": "Varredura da tarde: PTAX do dólar e do euro atualizadas para 10/12; Ibovespa mantido (fechamento do dia não confirmado); sem novidades de hoje para o feed."
+    "lastRun": "11/12/2026 07:42",
+    "note": "PL 174/2026 atualizado (aprovado em 2ª discussão na Alems em 09/12, falta sanção); Ibovespa de 10/12 gravado; PLP da CBS e Tema 1.348 do STF seguem sem confirmação oficial; sem itens novos."
   }
 }
