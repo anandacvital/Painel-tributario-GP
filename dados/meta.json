@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,7407",
-      "ref": "venda em 11/12/2026 · BCB",
+      "valor": "R$ 5,7686",
+      "ref": "venda em 14/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,1919",
-      "ref": "venda em 11/12/2026 · BCB",
+      "valor": "R$ 6,1961",
+      "ref": "venda em 14/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "14/12/2026 07:33",
-    "note": "PL 174/2026 confirmado como Lei 6.666 no Diário Oficial de MS (11/12) e atualizado para Publicado; Ibovespa de 11/12 atualizado. API do BCB indisponível (HTTP 503): Selic, IPCA, Copom e PTAX mantidos. Sem itens novos verificáveis."
+    "lastRun": "14/12/2026 17:12",
+    "note": "Varredura da tarde: PTAX dólar e euro de 14/12 atualizados; Ibovespa de hoje ainda não confirmado (mantido 11/12); Selic, IPCA e Copom inalterados; sem itens novos verificáveis."
   }
 }
