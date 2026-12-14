@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "165.566 pontos",
-      "ref": "fechamento de 10/12/2026 (−1,51%) · imprensa; conferir na B3",
+      "valor": "165.174 pontos",
+      "ref": "fechamento de 11/12/2026 (−0,24%) · B3 (Bora Investir)",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "11/12/2026 17:15",
-    "note": "Varredura da tarde: PTAX (dólar e euro) de 11/12 e IPCA em 12 meses (novembro) atualizados pela série oficial do BCB; fechamento do Ibovespa de hoje não confirmado (valor de 10/12 mantido); sem itens novos verificáveis de hoje."
+    "lastRun": "14/12/2026 07:33",
+    "note": "PL 174/2026 confirmado como Lei 6.666 no Diário Oficial de MS (11/12) e atualizado para Publicado; Ibovespa de 11/12 atualizado. API do BCB indisponível (HTTP 503): Selic, IPCA, Copom e PTAX mantidos. Sem itens novos verificáveis."
   }
 }

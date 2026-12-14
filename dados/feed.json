@@ -1,5 +1,26 @@
 [
   {
+    "id": "b-20261203-pl174",
+    "aba": "reforma",
+    "date": "2026-12-11",
+    "title": "MS sanciona a Lei 6.666/2026: ICMS modal sobe de 17% para 19%",
+    "summary": "A Lei 6.666, de 10/12/2026, publicada no Diário Oficial de MS de 11/12 (PL 174/2026), eleva a alíquota modal do ICMS para 19%, passa a regular a cobrança antecipada nas entradas interestaduais e reduz multas na maioria das infrações. Segundo a imprensa, os 19% valem após a noventena (a partir de março de 2027).",
+    "impact": "alto",
+    "segs": [
+      "agro",
+      "frigorifico",
+      "mineracao",
+      "varejo"
+    ],
+    "esfera": "Estadual MS",
+    "status": "Publicado",
+    "tipo": "Estadual (MS)",
+    "acao": "Simular o efeito dos 19% no caixa de 2027, revisar a antecipação nas compras de outros estados e levantar benefícios de ICMS que vencem em 31/12.",
+    "fonte": "Diário Oficial de MS nº 12.357, de 11/12/2026, p. 5 (texto da lei conferido); Correio do Estado e A Crítica (vigência)",
+    "url": "https://assets.imprensaoficial.ms.gov.br/public/prd/Diario%20Oficial/2026/12/11/DO12357_11_12_2026.pdf#page=5",
+    "urlLabel": "Ver a lei no Diário Oficial de MS"
+  },
+  {
     "id": "2026-12-09-copom-selic-mantida",
     "aba": "economia",
     "date": "2026-12-09",
@@ -88,27 +109,6 @@
     "fonte": "Agência Câmara, 09/12/2026",
     "url": "https://www.camara.leg.br/noticias/1328076-camara-aprova-isencoes-tributarias-a-bens-e-servicos-relacionados-a-copa-do-mundo-de-futebol-feminino",
     "urlLabel": "Agência Câmara"
-  },
-  {
-    "id": "b-20261203-pl174",
-    "aba": "reforma",
-    "date": "2026-12-09",
-    "title": "Alems aprova em 2ª discussão o PL 174/2026: ICMS modal de 17% para 19%",
-    "summary": "A Alems aprovou em 09/12/2026, em segunda discussão, o PL 174/2026 (em 1ª discussão, 03/12, foram 19 votos a 4), que eleva o ICMS modal de 17% para 19%, reduz de 100% para 75% a multa na maioria das infrações e permite crédito do ICMS antecipado na entrada de outros estados. Segue para redação final e sanção do governador; não encontrei sanção, veto nem publicação no Diário Oficial.",
-    "impact": "alto",
-    "segs": [
-      "agro",
-      "frigorifico",
-      "mineracao",
-      "varejo"
-    ],
-    "esfera": "Estadual MS",
-    "status": "Em tramitação",
-    "tipo": "Estadual (MS)",
-    "acao": "Aguardar a sanção e a publicação; levantar quais benefícios de ICMS do Grupo vencem em 31/12 e simular o efeito dos 19%.",
-    "fonte": "Alems, Ordem do Dia de 09/12/2026 (pacote de 13 projetos); Correio do Estado e Midiamax (PL 174 nominalmente). Sanção não confirmada",
-    "url": "https://al.ms.gov.br/Noticias/146284/bordem-do-dia-b-alems-aprova-13-projetos-com-mudancas-em-incentivos-fiscais",
-    "urlLabel": "Ver na Alems"
   },
   {
     "id": "2026-12-07-zfm-ipi-consulta",
