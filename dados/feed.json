@@ -21,40 +21,40 @@
     "urlLabel": "Ver a lei no Diário Oficial de MS"
   },
   {
-    "id": "2026-12-09-copom-selic-mantida",
-    "aba": "economia",
-    "date": "2026-12-09",
-    "title": "Copom mantém a Selic em 13,75% a.a. na última reunião de 2026",
-    "summary": "Segundo a imprensa econômica, o Copom decidiu por unanimidade manter a meta da Selic em 13,75% ao ano, sem indicar quando voltará a cortar. Comunicado oficial do BC ainda não conferido por este painel.",
-    "impact": "info",
-    "segs": [
-      "todos"
-    ],
-    "esfera": "Nacional",
-    "status": "A confirmar",
-    "tipo": "Decisão de política monetária",
-    "acao": "Manter premissas de custo de crédito e correção de dívidas com Selic em 13,75% até a próxima reunião.",
-    "fonte": "Imprensa econômica (Suno, Money Times); conferir no comunicado do Copom",
-    "url": "https://www.bcb.gov.br/",
-    "urlLabel": "Conferir em bcb.gov.br"
-  },
-  {
     "id": "2026-12-09-senado-aliquota-cbs-10-5",
     "aba": "reforma",
-    "date": "2026-12-09",
-    "title": "Senado fixa em 10,5% a alíquota de referência da CBS para 2027 (PRS 76/2026)",
-    "summary": "O Senado aprovou o PRS 76/2026, que fixa a alíquota de referência da CBS em 10,5% para 2027 (TCU calculou 11,3%). Como a alíquota é reduzida em 0,1 p.p. em 2027 e 2028 para compensar o IBS, a alíquota-padrão será de 10,4%. Compras governamentais terão redutor de 39,7% (TCU: 44,2%). O texto segue para promulgação.",
+    "date": "2026-12-11",
+    "title": "Senado fixa em 10,5% a alíquota de referência da CBS para 2027 (Resolução 61/2026)",
+    "summary": "O Plenário aprovou em 09/12/2026 o PRS 76/2026; a Resolução do Senado nº 61/2026, promulgada em 10/12 e publicada no DOU de 11/12, fixa a alíquota de referência da CBS em 10,5% (TCU calculou 11,3%) e o redutor das compras públicas em 39,7%. Segundo a Agência Senado, a alíquota-padrão de 2027 fica em 10,4%.",
     "impact": "alto",
     "segs": [
       "todos"
     ],
     "esfera": "Federal",
-    "status": "Em tramitação",
+    "status": "Publicado",
     "tipo": "Resolução do Senado",
-    "acao": "Atualizar parametrização de CBS para 2027 (10,4% padrão) e acompanhar a promulgação da resolução e a lei da alíquota.",
-    "fonte": "Agência Senado, 09/12/2026",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
-    "urlLabel": "Agência Senado"
+    "acao": "Usar 10,5% (referência) e 10,4% (padrão) nas simulações de preço e caixa de 2027.",
+    "fonte": "Senado Federal: página do PRS 76/2026 (transformada em norma jurídica) e Agência Senado",
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176876",
+    "urlLabel": "Ver a tramitação no Senado"
+  },
+  {
+    "id": "2026-12-09-copom-selic-mantida",
+    "aba": "economia",
+    "date": "2026-12-09",
+    "title": "Copom mantém a Selic em 13,75% a.a. na última reunião de 2026",
+    "summary": "Na 283ª reunião, o Copom manteve a meta da Selic em 13,75% ao ano, conforme nota do Banco Central.",
+    "impact": "info",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Nacional",
+    "status": "Publicado",
+    "tipo": "Decisão de política monetária",
+    "acao": "Manter premissas de custo de crédito e correção de dívidas com Selic em 13,75% até a próxima reunião.",
+    "fonte": "Banco Central: nota do Copom (283ª reunião)",
+    "url": "https://www.bcb.gov.br/en/pressdetail/2695/nota",
+    "urlLabel": "Ver a nota do Copom"
   },
   {
     "id": "2026-12-09-pl6155-ajuste-fiscal",
@@ -186,6 +186,24 @@
     ],
     "esfera": "Federal",
     "status": "Publicado"
+  },
+  {
+    "id": "2026-12-04-stf-adiamento-reforma",
+    "aba": "reforma",
+    "date": "2026-12-04",
+    "title": "Confederações pedem ao STF adiar a nova etapa da reforma; Toffoli dá 5 dias a governo e Congresso",
+    "summary": "Segundo a imprensa, três confederações empresariais pedem o adiamento do início da nova etapa de 1º/01/2027, alegando anterioridade e segurança jurídica. O ministro Dias Toffoli deu cinco dias corridos para manifestação. Não achei decisão; a página do STF não abriu.",
+    "impact": "info",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Judiciário",
+    "status": "A confirmar",
+    "tipo": "STF",
+    "acao": "Acompanhar; manter o cronograma de adaptação a 2027, pois não há decisão.",
+    "fonte": "Reformatributaria.com; Tribuna do Norte; O Liberal (notícia do STF não aberta)",
+    "url": "https://portal.stf.jus.br/",
+    "urlLabel": "Conferir no STF"
   },
   {
     "id": "2026-12-03-cooperativas-prazo",
