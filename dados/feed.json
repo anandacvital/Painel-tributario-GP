@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-14-ato-conjunto-12-documentos-fiscais",
+    "aba": "reforma",
+    "date": "2026-12-14",
+    "title": "Ato Conjunto RFB/CGIBS nº 12 consolida as regras de 18 documentos fiscais eletrônicos",
+    "summary": "O ato, de 09/12/2026 e divulgado pelo CGIBS em 14/12, uniformiza a emissão e o uso de NF-e, NFC-e, NFS-e, CT-e e outros documentos na reforma do consumo. Não altera incidência, base de cálculo nem alíquota; os novos prazos de cancelamento de nove documentos só valem a partir de 2028.",
+    "impact": "medio",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato Conjunto",
+    "acao": "Fiscal e TI devem comparar as regras de emissão, cancelamento e eventos com os sistemas emissores antes de 2027.",
+    "fonte": "CGIBS (notícia de 14/12/2026 e PDF do ato)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
+    "urlLabel": "Ler o Ato Conjunto 12 (PDF no CGIBS)"
+  },
+  {
     "id": "b-20261203-pl174",
     "aba": "reforma",
     "date": "2026-12-11",
@@ -192,7 +210,7 @@
     "aba": "reforma",
     "date": "2026-12-04",
     "title": "Confederações pedem ao STF adiar a nova etapa da reforma; Toffoli dá 5 dias a governo e Congresso",
-    "summary": "Segundo a imprensa, três confederações empresariais pedem o adiamento do início da nova etapa de 1º/01/2027, alegando anterioridade e segurança jurídica. O ministro Dias Toffoli deu cinco dias corridos para manifestação. Não achei decisão; a página do STF não abriu.",
+    "summary": "Segundo a imprensa, CNA, CNC e CNT pedem o adiamento do início da nova etapa de 1º/01/2027 (ADI com ADO). Toffoli, em despacho de 02/12, deu cinco dias a governo e Congresso. Em 09/12 a Receita informou ao STF impacto de R$ 65,5 bi em 12 meses de adiamento (R$ 24,1 bi em 90 dias). Não achei decisão; a página do STF não abriu.",
     "impact": "info",
     "segs": [
       "todos"
@@ -201,7 +219,7 @@
     "status": "A confirmar",
     "tipo": "STF",
     "acao": "Acompanhar; manter o cronograma de adaptação a 2027, pois não há decisão.",
-    "fonte": "Reformatributaria.com; Tribuna do Norte; O Liberal (notícia do STF não aberta)",
+    "fonte": "Reformatributaria.com; Jornal do Comércio (09/12); Tribuna do Norte; O Liberal (notícia do STF não aberta)",
     "url": "https://portal.stf.jus.br/",
     "urlLabel": "Conferir no STF"
   },
