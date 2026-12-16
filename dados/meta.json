@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,7868",
-      "ref": "venda em 15/12/2026 · BCB",
+      "valor": "R$ 5,7691",
+      "ref": "venda em 16/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,2208",
-      "ref": "venda em 15/12/2026 · BCB",
+      "valor": "R$ 6,1643",
+      "ref": "venda em 16/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "16/12/2026 07:33",
-    "note": "1 item novo (Ato Conjunto RFB/CGIBS 12) e 1 atualizado (STF/adiamento); PL 174 já publicado; PLP da CBS e Tema 1.348 seguem sem confirmação oficial; indicadores sem mudança (PTAX de 16/12 e Ibovespa de 15/12 não disponíveis)."
+    "lastRun": "16/12/2026 17:02",
+    "note": "Varredura da tarde: PTAX de 16/12 atualizada (dólar e euro); sem itens novos; Ibovespa de 16/12 não confirmado, mantido o valor gravado."
   }
 }
