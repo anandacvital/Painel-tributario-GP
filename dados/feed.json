@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-16-ato-conjunto-15-prazo-saldo-cbs-ibs",
+    "aba": "reforma",
+    "date": "2026-12-16",
+    "title": "Ato Conjunto RFB/CGIBS nº 15 amplia o prazo do saldo definitivo de CBS e IBS em 2027",
+    "summary": "Para os períodos de janeiro a outubro de 2027, o saldo definitivo passa a vencer no último dia útil do segundo mês seguinte (CBS jan–mai; IBS abr–mai), com IBS de jan–mar até o último dia útil de abril e CBS/IBS de jun–out até o dia 15 do segundo mês seguinte. O valor estimado continua vencendo no último dia útil do mês seguinte.",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "acao": "Atualizar o calendário de pagamento de CBS e IBS de 2027 e o fluxo de caixa, mantendo o pagamento do valor estimado no mês seguinte.",
+    "fonte": "CGIBS e Receita Federal (Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, DOU edição extra)",
+    "url": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+    "urlLabel": "Conferir no CGIBS"
+  },
+  {
     "id": "2026-12-14-ato-conjunto-12-documentos-fiscais",
     "aba": "reforma",
     "date": "2026-12-14",
@@ -321,7 +339,7 @@
     "aba": "reforma",
     "date": "2026-11-11",
     "title": "Receita anuncia projeto de lei complementar para a transição do recolhimento da CBS",
-    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar.",
+    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação.",
     "impact": "alto",
     "segs": [
       "todos"

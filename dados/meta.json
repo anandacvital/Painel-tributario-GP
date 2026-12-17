@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "165.174 pontos",
-      "ref": "fechamento de 11/12/2026 (−0,24%) · B3 (Bora Investir)",
+      "valor": "162.465 pontos",
+      "ref": "fechamento de 15/12/2026 (−0,66%) · imprensa; conferir na B3",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "16/12/2026 17:02",
-    "note": "Varredura da tarde: PTAX de 16/12 atualizada (dólar e euro); sem itens novos; Ibovespa de 16/12 não confirmado, mantido o valor gravado."
+    "lastRun": "17/12/2026 07:33",
+    "note": "1 item novo (Ato Conjunto RFB/CGIBS nº 15, prazos do saldo de CBS e IBS); pendências revisadas sem mudança de status; Ibovespa de 15/12 gravado (16/12 não confirmado)."
   }
 }
