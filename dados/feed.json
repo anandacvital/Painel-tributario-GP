@@ -18,6 +18,24 @@
     "urlLabel": "Conferir no CGIBS"
   },
   {
+    "id": "2026-12-16-toffoli-nega-adiamento-reforma",
+    "aba": "reforma",
+    "date": "2026-12-16",
+    "title": "Toffoli nega liminares e mantém o início da nova etapa da reforma em 1º/01/2027",
+    "summary": "Segundo a imprensa, em 16/12/2026 o ministro Toffoli rejeitou os pedidos de CNA, CNC, CNT e CNS para suspender ou adiar a próxima etapa da reforma do consumo. A decisão deve ser levada ao referendo do plenário virtual; a data da sessão não foi confirmada. Não consegui abrir a decisão no portal do STF.",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Judiciário",
+    "status": "A confirmar",
+    "tipo": "STF",
+    "acao": "Manter o cronograma de adaptação a 2027 e acompanhar o referendo do plenário.",
+    "fonte": "Times Brasil (CNBC); Rota da Jurisprudência (decisão não conferida no STF)",
+    "url": "https://portal.stf.jus.br/",
+    "urlLabel": "Conferir no STF"
+  },
+  {
     "id": "2026-12-14-ato-conjunto-12-documentos-fiscais",
     "aba": "reforma",
     "date": "2026-12-14",
@@ -228,7 +246,7 @@
     "aba": "reforma",
     "date": "2026-12-04",
     "title": "Confederações pedem ao STF adiar a nova etapa da reforma; Toffoli dá 5 dias a governo e Congresso",
-    "summary": "Segundo a imprensa, CNA, CNC e CNT pedem o adiamento do início da nova etapa de 1º/01/2027 (ADI com ADO). Toffoli, em despacho de 02/12, deu cinco dias a governo e Congresso. Em 09/12 a Receita informou ao STF impacto de R$ 65,5 bi em 12 meses de adiamento (R$ 24,1 bi em 90 dias). Não achei decisão; a página do STF não abriu.",
+    "summary": "Segundo a imprensa, CNA, CNC e CNT pedem o adiamento do início da nova etapa de 1º/01/2027 (ADI com ADO). Toffoli, em despacho de 02/12, deu cinco dias a governo e Congresso. Em 09/12 a Receita informou ao STF impacto de R$ 65,5 bi em 12 meses de adiamento (R$ 24,1 bi em 90 dias). Não achei decisão; a página do STF não abriu. Atualização: em 16/12 Toffoli negou os pedidos (ver item de 16/12).",
     "impact": "info",
     "segs": [
       "todos"

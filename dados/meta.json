@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "162.465 pontos",
-      "ref": "fechamento de 15/12/2026 (−0,66%) · imprensa; conferir na B3",
+      "valor": "165.026 pontos",
+      "ref": "fechamento de 17/12/2026 (+0,87%) · B3 (Bora Investir) e imprensa",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "17/12/2026 17:03",
-    "note": "Varredura da tarde: PTAX de dólar e euro atualizados para 17/12; sem novidades oficiais do dia nas buscas; Ibovespa de 17/12 não confirmado (mantido 15/12)."
+    "lastRun": "18/12/2026 07:40",
+    "note": "1 item novo (decisão de Toffoli em 16/12); pendências PLP, STF ITBI e adiamento seguem A confirmar; Ibovespa de 17/12 atualizado; PTAX e IPCA sem mudança."
   }
 }
