@@ -14,7 +14,7 @@
     {
       "nome": "IPCA em 12 meses",
       "valor": "4,82%",
-      "ref": "até novembro/2026 · IBGE (série 13522, BCB)",
+      "ref": "até novembro/2026 · IBGE (divulgado em 11/12)",
       "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html"
     },
     {
@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "165.026 pontos",
-      "ref": "fechamento de 17/12/2026 (+0,87%) · B3 (Bora Investir) e imprensa",
+      "valor": "165.061 pontos",
+      "ref": "fechamento de 18/12/2026 (+0,02%) · imprensa (Bora Investir/B3 e Trademap); conferir na B3",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "21/12/2026 09:14",
-    "note": "2 itens novos (referendo do STF em 18/12 e proposta de acordo CGIBS/AGU/Fazenda de 19/12) e 2 pendentes atualizados; indicadores conferidos."
+    "lastRun": "21/12/2026 09:17",
+    "note": "Varredura: Lei 15.588 (ex-PL 6.155 e MP 1.399) confirmada como publicada; Ato Conjunto 14 incluído; Ibovespa de 18/12 e IPCA de novembro conferidos."
   }
 }
