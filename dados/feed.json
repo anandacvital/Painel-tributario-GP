@@ -21,19 +21,19 @@
     "id": "2026-12-18-stf-referenda-cronograma-reforma",
     "aba": "reforma",
     "date": "2026-12-18",
-    "title": "STF referenda decisão de Toffoli e mantém início da CBS em 1º/01/2027 (7 a 3)",
-    "summary": "Segundo a imprensa, o plenário virtual encerrou em 18/12/2026 o referendo e manteve o cronograma; Fux, Mendonça e Nunes Marques divergiram parcialmente (noventena). Apenas as liminares foram julgadas; o mérito das ADIs 8.053 e 8.071 segue pendente. Em 19/12, governo e CGIBS propuseram acordo para adiar a cobrança plena para 1º/03/2027 (ver item de 19/12).",
+    "title": "STF referenda decisão de Toffoli e confirma início da CBS e do IBS em 1º/01/2027",
+    "summary": "Em sessão virtual extraordinária encerrada em 18/12/2026, o Plenário manteve, por maioria, a decisão de Toffoli que negou as cautelares nas ADIs 8.053 e 8.071. Acompanharam o relator Cármen Lúcia, Dino, Zanin, Moraes, Fachin e Gilmar (7 votos). Fux divergiu em parte (CBS só 90 dias após 11/12/2026; no IBS seguiu o relator), com Mendonça e Nunes Marques. Só as cautelares foram julgadas; o mérito segue pendente.",
     "impact": "alto",
     "segs": [
       "todos"
     ],
     "esfera": "Judiciário",
-    "status": "A confirmar",
+    "status": "Publicado",
     "tipo": "STF",
     "acao": "Seguir o cronograma de 2027 sem esperar adiamento; acompanhar o mérito.",
-    "fonte": "Notícia do STF 'STF confirma início da cobrança de CBS e IBS em janeiro de 2027' (título e resumo vistos em busca; página não aberta); placar 7 a 3 segundo a imprensa",
+    "fonte": "STF, notícia de 18/12/2026 (lida na íntegra)",
     "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
-    "urlLabel": "Notícia do STF (não abri; portal bloqueia acesso automático)"
+    "urlLabel": "Ver a notícia do STF"
   },
   {
     "id": "2026-12-16-ato-conjunto-15-prazo-saldo-cbs-ibs",
@@ -58,25 +58,25 @@
     "aba": "reforma",
     "date": "2026-12-16",
     "title": "Toffoli nega liminares e mantém o início da nova etapa da reforma em 1º/01/2027",
-    "summary": "Em 16/12/2026 Toffoli negou as liminares das confederações. Segundo a imprensa (Reformatributaria.com), o plenário virtual referendou a decisão em 18/12 por 7 a 3, mantendo o início da CBS em 1º/01/2027; só as liminares foram julgadas e o mérito (ADI 8.053 e 8.071) segue pendente. Não consegui abrir o portal do STF.",
+    "summary": "Em 16/12/2026 Toffoli negou os pedidos de adiar a CBS e o IBS nas ADIs 8.053 (CNA, CNC, CNT) e 8.071 (CNS). Entendeu que não há impedimento constitucional ao início em janeiro/2027, que a anterioridade anual foi respeitada e que o Senado já fixou a alíquota de referência da CBS em 10,5%. A decisão foi referendada pelo Plenário em 18/12.",
     "impact": "alto",
     "segs": [
       "todos"
     ],
     "esfera": "Judiciário",
-    "status": "A confirmar",
+    "status": "Publicado",
     "tipo": "STF",
     "acao": "Manter o cronograma de adaptação a 1º/01/2027 e acompanhar o mérito das ADIs.",
-    "fonte": "Notícia do STF 'STF confirma início da cobrança de CBS e IBS em janeiro de 2027' (título e resumo vistos em busca; página não aberta); placar 7 a 3 segundo a imprensa",
-    "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
-    "urlLabel": "Notícia do STF (não abri; portal bloqueia acesso automático)"
+    "fonte": "STF, notícia de 16/12/2026 (lida na íntegra)",
+    "url": "https://noticias.stf.jus.br/postsnoticias/relator-rejeita-pedido-para-adiar-cobranca-de-novos-tributos-sobre-consumo-a-partir-de-janeiro-de-2027/",
+    "urlLabel": "Ver a notícia do STF"
   },
   {
     "id": "2026-12-09-pl6155-ajuste-fiscal",
     "aba": "outras",
     "date": "2026-12-16",
     "title": "Lei 15.588/2026 sancionada sem vetos: CIDE-Digital, CSLL dos bancos a 25% e tributação de letras (LCI/LCA)",
-    "summary": "O PL 6.155/2026 foi aprovado pela Câmara em 09/12 (361 a 122), alterado pelo Senado em 10/12 e devolvido à Câmara, que o enviou à sanção em 11/12. Virou a Lei 15.588, de 15/12/2026 (DOU de 16/12, com retificação em 17/12). Segundo a imprensa, foi sancionada integralmente, com CIDE-Digital sobre big techs, CSLL dos bancos de 20% para 25% e IR sobre letras antes isentas.",
+    "summary": "Lei 15.588, de 15/12/2026 (texto lido no Senado, sem vetos no texto publicado). CIDE-Digital: alíquota de 5% sobre receita de big techs (limites de € 750 mi globais e R$ 100 mi no Brasil), com efeitos a partir de 1º/04/2027. CSLL de bancos sobe a 25%, também a partir de 1º/04/2027. IRRF de 5% sobre LCI, CRI, LCA, CRA e LIG de pessoas físicas, a partir de 1º/01/2027; títulos emitidos e integralizados até 31/12/2026 ficam como antes (art. 38).",
     "impact": "alto",
     "segs": [
       "todos"
@@ -84,8 +84,8 @@
     "esfera": "Federal",
     "status": "Publicado",
     "tipo": "Lei",
-    "acao": "Ler o texto da lei (vigência por capítulo e regras de transição das letras) e avaliar o efeito sobre aplicações em LCI/LCA do Grupo e dos sócios.",
-    "fonte": "Senado Federal (tramitação e publicação da Lei 15.588 no DOU de 16/12/2026); ausência de vetos segundo a imprensa",
+    "acao": "Rever a carteira de LCI/LCA/CRI/CRA do Grupo e dos sócios: títulos emitidos e integralizados até 31/12/2026 mantêm a isenção; novos pagam 5% a partir de 2027.",
+    "fonte": "Senado Federal, texto da Lei 15.588/2026 (lido); DOU de 16/12/2026",
     "url": "https://legis.senado.leg.br/norma/44661902/publicacao/44668630",
     "urlLabel": "Ver a Lei 15.588/2026"
   },
@@ -94,7 +94,7 @@
     "aba": "reforma",
     "date": "2026-12-16",
     "title": "Imposto Seletivo regulamentado na Lei 15.588/2026 (texto da MP 1.399 incorporado)",
-    "summary": "O texto da MP 1.399/2026 foi incorporado ao PL 6.155, convertido na Lei 15.588, de 15/12/2026 (DOU de 16/12). Segundo a imprensa, as alíquotas do Imposto Seletivo valem a partir de 02/02/2027, e o Executivo deve enviar projeto com as alíquotas de 2028 em diante até 31/05/2027. Alíquotas não conferidas no texto.",
+    "summary": "O texto da MP 1.399/2026 foi incorporado à Lei 15.588, de 15/12/2026 (Capítulo IV, lido no Senado). O Imposto Seletivo produz efeitos a partir de 02/02/2027. O Executivo deve enviar projeto com as alíquotas de 2028 em diante até 31/05/2027.",
     "impact": "medio",
     "segs": [
       "todos"
@@ -102,8 +102,8 @@
     "esfera": "Federal",
     "status": "Publicado",
     "tipo": "Lei",
-    "acao": "Conferir no texto da lei se algum produto do Grupo é alcançado pelo Imposto Seletivo (ex.: bens minerais extraídos) e a alíquota aplicável em 2027.",
-    "fonte": "Senado Federal (Lei 15.588/2026); vigência e alíquotas segundo a imprensa",
+    "acao": "Conferir no Capítulo IV da lei as alíquotas e se algum produto do Grupo (ex.: bem mineral extraído) é alcançado em 2027.",
+    "fonte": "Senado Federal, texto da Lei 15.588/2026 (lido)",
     "url": "https://legis.senado.leg.br/norma/44661902/publicacao/44668630",
     "urlLabel": "Ver a Lei 15.588/2026"
   },
@@ -201,6 +201,24 @@
     "fonte": "Senado Federal: página do PRS 76/2026 (transformada em norma jurídica) e Agência Senado",
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176876",
     "urlLabel": "Ver a tramitação no Senado"
+  },
+  {
+    "id": "2026-12-11-ato-conjunto-11-valor-mercado-imoveis",
+    "aba": "reforma",
+    "date": "2026-12-11",
+    "title": "Ato Conjunto RFB/CGIBS nº 11 regula a estimativa do valor de mercado de imóveis para o redutor de ajuste",
+    "summary": "Publicado no DOU de 11/12/2026 (Seção 1, p. 117), regulamenta o art. 375, § 2º, do Decreto 12.955/2026 para imóveis sem valor de referência no Sinter em 31/12/2026. Define a opção pela estimativa na NF-e de alienação (ABI), a comprovação por laudo ou estimativa simplificada (valores venais de IPTU e ITBI), regras para imóveis divididos e incorporações e o registro no CIB. Vigência na publicação.",
+    "impact": "medio",
+    "segs": [
+      "imobiliario"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "acao": "Mapear os lotes e imóveis sem valor no Sinter e definir se usar a estimativa de mercado, com laudo ou estimativa simplificada.",
+    "fonte": "CNM, notícia sobre o Ato Conjunto RFB/CGIBS 11/2026 (DOU 11/12/2026); texto do ato não lido",
+    "url": "https://cnm.org.br/comunicacao/noticias/receita-e-cgibs-publicam-ato-conjunto-sobre-estimativa-do-valor-de-mercado-de-imoveis-para-o-redutor-de-ajuste",
+    "urlLabel": "Ver a notícia da CNM"
   },
   {
     "id": "2026-12-09-copom-selic-mantida",
@@ -320,18 +338,18 @@
     "aba": "reforma",
     "date": "2026-12-04",
     "title": "Confederações pedem ao STF adiar a nova etapa da reforma; Toffoli dá 5 dias a governo e Congresso",
-    "summary": "Segundo a imprensa, CNA, CNC e CNT pedem o adiamento do início da nova etapa de 1º/01/2027 (ADI com ADO). Toffoli, em despacho de 02/12, deu cinco dias a governo e Congresso. Em 09/12 a Receita informou ao STF impacto de R$ 65,5 bi em 12 meses de adiamento (R$ 24,1 bi em 90 dias). Não achei decisão; a página do STF não abriu. Atualização: em 16/12 Toffoli negou os pedidos (ver item de 16/12).",
+    "summary": "Confederações pediram ao STF adiar a nova etapa de 1º/01/2027 (ADI 8.053 e ADI 8.071). Toffoli deu cinco dias a governo e Congresso em despacho de 02/12; em 09/12 a Receita informou, segundo a imprensa, impacto de R$ 65,5 bi em 12 meses de adiamento. Resolvido: em 16/12 Toffoli negou as cautelares e o Plenário referendou em 18/12.",
     "impact": "info",
     "segs": [
       "todos"
     ],
     "esfera": "Judiciário",
-    "status": "A confirmar",
+    "status": "Publicado",
     "tipo": "STF",
-    "acao": "Acompanhar; manter o cronograma de adaptação a 2027, pois não há decisão.",
-    "fonte": "Reformatributaria.com; Jornal do Comércio (09/12); Tribuna do Norte; O Liberal (notícia do STF não aberta)",
-    "url": "https://portal.stf.jus.br/",
-    "urlLabel": "Conferir no STF"
+    "acao": "Sem ação; ver o item de 18/12 sobre o referendo.",
+    "fonte": "STF, notícias de 16/12 e 18/12/2026; Receita (impacto) segundo a imprensa",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
+    "urlLabel": "Ver a notícia do STF"
   },
   {
     "id": "2026-12-03-cooperativas-prazo",

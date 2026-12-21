@@ -38,12 +38,12 @@
     {
       "nome": "Ibovespa",
       "valor": "165.061 pontos",
-      "ref": "fechamento de 18/12/2026 (+0,02%) · imprensa (Bora Investir/B3 e Trademap); conferir na B3",
+      "ref": "fechamento de 18/12/2026 (+0,02%) · B3 (confere com a variação do site em 21/12) e imprensa",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "21/12/2026 09:23",
-    "note": "Varredura: Lei 15.588, Atos Conjuntos 13 e 14 (lidos na íntegra), acordo de 19/12 e referendo do STF; indicadores conferidos."
+    "lastRun": "21/12/2026 09:28",
+    "note": "Itens do STF e da Lei 15.588 conferidos em texto oficial; Ato Conjunto 11 incluído; acordo de 19/12 segue pendente no STF."
   }
 }
