@@ -690,9 +690,11 @@ function viewSegmentos(v){
   v.append(grid);
 }
 function viewTimeline(v){
-  v.append(h('h2',{class:'sectitle'},'Linha do tempo'),h('p',{class:'secsub'},'Da PEC 45/2019 à extinção do ICMS e do ISS em 2033. Itens em âmbar ainda dependem de decisão.'));
+  v.append(h('h2',{class:'sectitle'},'Linha do tempo'),h('p',{class:'secsub'},'Do mais recente ao mais antigo: da extinção do ICMS e do ISS em 2033 à PEC 45/2019. Itens em âmbar ainda dependem de decisão.'));
   const q=state.q,tl=h('div',{class:'tl'});let cnt=0,pendingFase=null;
-  TL.forEach(x=>{
+  const TLR=[];let grp=null;TL.forEach(x=>{if(x.f){grp=[x];TLR.push(grp)}else grp.push(x)});
+  const TLD=[].concat(...TLR.reverse().map(g=>[g[0]].concat(g.slice(1).reverse())));
+  TLD.forEach(x=>{
     if(x.f){pendingFase=h('h2',null,x.f);return}
     if(q&&!norm(x.d+' '+x.t+' '+x.x).includes(norm(q)))return;
     if(pendingFase){tl.append(pendingFase);pendingFase=null}
@@ -703,7 +705,7 @@ function viewTimeline(v){
 }
 function viewNormas(v){
   v.append(h('h2',{class:'sectitle'},'Normas em vigor'),h('p',{class:'secsub'},'Normas que produzem efeitos em 21/12/2026. Itens sem link ou "A confirmar" ainda não tiveram fonte oficial localizada; confira antes de citar.'));
-  const q=state.q;const rows=NORMAS.filter(r=>!q||norm(r.join(' ')).includes(norm(q)));
+  const q=state.q;const nd=r=>{const m=/(\d{2})\/(\d{2})\/(\d{4})/.exec(r[2]);return m?+(m[3]+m[2]+m[1]):0};const rows=NORMAS.map((r,i)=>[r,i]).sort((x,y)=>nd(y[0])-nd(x[0])||x[1]-y[1]).map(x=>x[0]).filter(r=>!q||norm(r.join(' ')).includes(norm(q)));
   v.append(rows.length?h('div',{class:'tablewrap'},h('table',null,h('thead',null,h('tr',null,['Norma','Tipo','Data','O que estabelece','Situação','Fonte oficial'].map(c=>h('th',null,c)))),
    h('tbody',null,rows.map(r=>h('tr',null,h('td',{class:'code'},hlText(r[0],q)),h('td',null,r[1]),h('td',{class:'code'},r[2]),h('td',null,hlText(r[3],q)),h('td',null,r[4]),h('td',null,httpsUrl(r[5])?h('a',{href:r[5],target:'_blank',rel:'noopener noreferrer'},'Abrir'):'a localizar')))))):h('div',{class:'empty'},'Nenhuma norma encontrada.'));
 }
