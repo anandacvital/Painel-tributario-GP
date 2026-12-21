@@ -366,7 +366,7 @@ const SEGINFO={
   'Dízimos e ofertas ficam fora da incidência.'],warn:'Separar as receitas de cada atividade e emitir NFS-e com o NBS correto.'}
 };
 
-const TL=[
+let TL=[
  {f:'Fase 1 · Desenho constitucional (2019 a 2023)'},
  {d:'03/04/2019',t:'PEC 45/2019 apresentada na Câmara',x:'Modelo de IBS único. Base do texto que virou a EC 132.'},
  {d:'09/07/2019',t:'PEC 110/2019 lida no Senado',x:'Trazia o IVA dual. Declarada prejudicada em 08/11/2023.'},
@@ -415,7 +415,7 @@ const TL=[
  {d:'2033',t:'ICMS e ISS extintos',x:'IBS e CBS integrais.'}
 ];
 
-const NORMAS=[
+let NORMAS=[
  ['EC 132/2023','Emenda Constitucional','20/12/2023','Cria IBS, CBS e IS; transição nos arts. 124 a 135 do ADCT.','Vigente',''],
  ['LC 214/2025','Lei complementar','16/01/2025','Lei geral do IBS, da CBS e do IS. Cronograma nos arts. 343 a 353; PNCT nos arts. 471-A a 471-C.','Vigente; vetos em parte pendentes (conferir no Planalto)',''],
  ['LC 227/2026','Lei complementar','13/01/2026 (DOU 14/01)','Cria o CGIBS e o PAT do IBS; regras gerais do ITCMD.','Vigente; vetos em análise (número de dispositivos a confirmar)','https://planalto.gov.br/ccivil_03/leis/LCP/Lcp227.htm'],
@@ -449,7 +449,7 @@ const NORMAS=[
  ['LC 236/2026','Correlata','04/09/2026','Normas gerais do processo administrativo tributário e aduaneiro (altera o CTN).','Vigente','https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp236.htm']
 ];
 
-const MAPA=[
+let MAPA=[
  {t:'1. Constituição',g:[['EC 132/2023, promulgada em 20/12/2023',['IBS: art. 156-A','CBS: art. 195, V','IS: art. 153, VIII','Transição: ADCT arts. 124 a 135']]]},
  {t:'2. Leis complementares e MP',g:[['LC 214/2025 (lei geral)',['Núcleo: arts. 1 a 60','Regimes do agro e imobiliário','Split payment e Simples','Cronograma 2026 e 2027: arts. 343 a 353','PNCT: arts. 471-A a 471-C']],['LC 227/2026',['CGIBS e PAT do IBS','ITCMD (holdings)']],['MP 1.399/2026',['Alíquotas do IS em 2027','Texto incorporado à Lei 15.588/2026']],['Lei 15.588/2026 (15/12/2026)',['CIDE-Digital de 5% (a partir de 01/04/2027)','CSLL dos bancos a 25% (a partir de 01/04/2027)','IRRF de 5% sobre LCI, CRI, LCA, CRA e LIG (a partir de 01/01/2027)','Imposto Seletivo (a partir de 02/02/2027)','Projeto das alíquotas de 2028 em diante até 31/05/2027']],['Correlatas',['Lei 15.270/2025','LC 224/2025','LC 225/2026','LC 236/2026']]]},
  {t:'3. Regulamentos',g:[['CBS e IBS',['Decreto 12.955/2026 (CBS)','Decreto 13.194/2026 (a confirmar)','Resolução CGIBS 6/2026 (IBS)','Resoluções 13 e 23/2026 (a confirmar)','Portaria Conjunta MF/CGIBS 7/2026 (a confirmar)']]]},
@@ -779,6 +779,13 @@ async function loadStaticData(){
     state.ind=cleanInd(meta&&meta.indicadores);
     state.dbState='ok';
   }catch(e){state.dbState='off'}
+  /* Linha do tempo, normas e mapa mental: vêm de dados/estrutura.json; se falhar, valem as listas embutidas. */
+  try{
+    const st=await fetch('dados/estrutura.json?v='+Date.now(),{cache:'no-store'}).then(x=>{if(!x.ok)throw new Error(x.status);return x.json()});
+    if(Array.isArray(st.timeline)&&st.timeline.length)TL=st.timeline;
+    if(Array.isArray(st.normas)&&st.normas.length)NORMAS=st.normas;
+    if(Array.isArray(st.mapa)&&st.mapa.length)MAPA=st.mapa;
+  }catch(e){}
   render();
 }
 (async()=>{

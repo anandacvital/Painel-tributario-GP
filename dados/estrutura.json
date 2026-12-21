@@ -1,0 +1,634 @@
+{
+ "timeline": [
+  {
+   "f": "Fase 1 · Desenho constitucional (2019 a 2023)"
+  },
+  {
+   "d": "03/04/2019",
+   "t": "PEC 45/2019 apresentada na Câmara",
+   "x": "Modelo de IBS único. Base do texto que virou a EC 132."
+  },
+  {
+   "d": "09/07/2019",
+   "t": "PEC 110/2019 lida no Senado",
+   "x": "Trazia o IVA dual. Declarada prejudicada em 08/11/2023."
+  },
+  {
+   "d": "21/07/2020",
+   "t": "PL 3.887/2020 (CBS federal)",
+   "x": "Primeira proposta de unificar PIS e Cofins. Não avançou."
+  },
+  {
+   "d": "06 e 07/07/2023",
+   "t": "Câmara aprova a PEC 45 em dois turnos",
+   "x": "O texto segue ao Senado."
+  },
+  {
+   "d": "08/11/2023",
+   "t": "Senado aprova em dois turnos (53 a 24)",
+   "x": "Com alterações; volta à Câmara."
+  },
+  {
+   "d": "15/12/2023",
+   "t": "Câmara conclui a votação",
+   "x": "Vai à promulgação."
+  },
+  {
+   "d": "20/12/2023",
+   "t": "EC 132/2023 promulgada",
+   "x": "Cria IBS, CBS e Imposto Seletivo. Transição nos arts. 124 a 135 do ADCT."
+  },
+  {
+   "f": "Fase 2 · Leis complementares (2024 a jan/2026)"
+  },
+  {
+   "d": "24/04/2024",
+   "t": "PLP 68/2024 enviado ao Congresso",
+   "x": "Lei geral do IBS, da CBS e do IS."
+  },
+  {
+   "d": "05/06/2024",
+   "t": "PLP 108/2024 apresentado na Câmara",
+   "x": "Comitê Gestor, processo administrativo e ITCMD."
+  },
+  {
+   "d": "16/01/2025",
+   "t": "LC 214/2025 sancionada com vetos",
+   "x": "Regimes, créditos, split payment e transição (VET 7/2025)."
+  },
+  {
+   "d": "17/06/2025",
+   "t": "Congresso derruba veto ao art. 26 da LC 214",
+   "x": "Fundos de investimento e patrimoniais voltam a ser não contribuintes."
+  },
+  {
+   "d": "30/09/2025",
+   "t": "Senado aprova o PLP 108 com substitutivo",
+   "x": "Volta à Câmara."
+  },
+  {
+   "d": "26/11/2025",
+   "t": "Lei 15.270/2025 (correlata)",
+   "x": "Isenção de IR até R$ 5 mil; retenção de 10% sobre dividendos acima de R$ 50 mil por mês."
+  },
+  {
+   "d": "22/12/2025",
+   "t": "Ato Conjunto RFB/CGIBS 1/2025",
+   "x": "Apuração de 2026 apenas informativa, com dispensa de recolhimento se cumpridas as obrigações acessórias."
+  },
+  {
+   "d": "26/12/2025",
+   "t": "LC 224/2025 (correlata)",
+   "x": "Reduz incentivos federais e eleva a presunção do Lucro Presumido acima de R$ 5 milhões."
+  },
+  {
+   "f": "Fase 3 · Ano-teste e regulamentação (2026)"
+  },
+  {
+   "d": "01/01/2026",
+   "t": "Início do ano-teste",
+   "x": "CBS de 0,9% e IBS de 0,1% destacados, compensáveis com PIS e Cofins."
+  },
+  {
+   "d": "13/01/2026",
+   "t": "LC 227/2026 sancionada",
+   "x": "Cria o CGIBS e o PAT do IBS; regras gerais do ITCMD. Há vetos em análise (número de dispositivos a confirmar)."
+  },
+  {
+   "d": "29 e 30/04/2026",
+   "t": "Decreto 12.955/2026 e Resolução CGIBS 6/2026",
+   "x": "Regulamentos da CBS e do IBS."
+  },
+  {
+   "d": "mai/2026",
+   "t": "NF-e: NT 2025.002 v1.40 e NT 2026.002",
+   "x": "Campos de IBS e CBS obrigatórios; DANFE Simplificado Tipo 2 no varejo."
+  },
+  {
+   "d": "04/06/2026",
+   "t": "NT SE/CGNFS-e 009",
+   "x": "Consolida DPS e NFS-e com IBS e CBS."
+  },
+  {
+   "d": "01/07/2026",
+   "t": "Pessoas físicas contribuintes passam a se inscrever no CNPJ",
+   "x": "Relevante para o produtor rural que optar pelo regime regular."
+  },
+  {
+   "d": "28/08/2026",
+   "t": "Ato Conjunto 6/2026",
+   "x": "Nanoempreendedor dispensado de CNPJ e de DF-e até 31/12/2028."
+  },
+  {
+   "d": "14/09/2026",
+   "t": "RFB envia ao TCU a metodologia da alíquota da CBS",
+   "x": "Início do rito da alíquota de referência."
+  },
+  {
+   "d": "28/10/2026",
+   "t": "TCU calcula a alíquota de referência da CBS 2027",
+   "x": "11,3% (11,3468%). Base para a resolução do Senado."
+  },
+  {
+   "d": "29/10/2026",
+   "t": "Ato Técnico Conjunto 10/2026",
+   "x": "NF-e NT 2025.002 v1.53, NTs 2026.005 a 2026.008, cClassTrib v1.71 e NF-e ABI."
+  },
+  {
+   "d": "04/11/2026",
+   "t": "MP 1.399/2026 fixa as alíquotas do IS para 2027",
+   "x": "Alíquotas acompanham as do IPI, com efeitos de 02/02/2027 a 31/12/2027. Em 15/12 o texto foi incorporado à Lei 15.588; projeto das alíquotas de 2028 em diante até 31/05/2027."
+  },
+  {
+   "d": "11/11/2026",
+   "t": "RFB anuncia PLP de transição da CBS",
+   "x": "Recolhimento por estimativa, com acerto depois (um ou dois meses; as fontes divergem). Envio ao Congresso não confirmado.",
+   "c": 1
+  },
+  {
+   "d": "13/11/2026",
+   "t": "Ato Conjunto 7/2026 (substitui o Ato 4)",
+   "x": "Locações e serviços em 01/01/2027; plataformas, ISS, transporte e NF-e ABI em 01/03/2027."
+  },
+  {
+   "d": "18/11/2026",
+   "t": "Ato Conjunto 8/2026",
+   "x": "Produtor rural PF e transportador autônomo dispensados de CNPJ de 2027 a 2028."
+  },
+  {
+   "d": "02/12/2026",
+   "t": "Atos citados no material de estudo: ATC 13, Ato Conjunto 9, Decreto 13.194 e Resolução CGIBS 23",
+   "x": "Não localizei esses atos em fonte oficial. Confirmar antes de citar.",
+   "c": 1
+  },
+  {
+   "d": "01/12/2026",
+   "t": "Novo DANFE (NT 2026.010) em produção",
+   "x": "O DANFE passa a mostrar IBS e CBS."
+  },
+  {
+   "d": "14/12/2026",
+   "t": "Produção das NTs do ATC 13",
+   "x": "Data citada no material de estudo; o ATC 13 não foi localizado.",
+   "c": 1
+  },
+  {
+   "d": "11/12/2026",
+   "t": "Senado fixa a alíquota de referência da CBS em 10,5%",
+   "x": "Resolução publicada em 11/12, segundo o STF. O TCU havia calculado 11,3%. Ato Conjunto 11 (valor de mercado de imóveis) no DOU no mesmo dia."
+  },
+  {
+   "d": "14/12/2026",
+   "t": "Atos Conjuntos 12 a 15",
+   "x": "Documentos fiscais eletrônicos (12), atualização pelo IPCA (13), serviços financeiros importados (14) e prazo do saldo definitivo de jan. a out./2027 (15)."
+  },
+  {
+   "d": "15/12/2026",
+   "t": "Lei 15.588/2026 sancionada (DOU 16/12)",
+   "x": "CIDE-Digital, CSLL dos bancos a 25%, IRRF de 5% sobre letras e Imposto Seletivo (efeitos de 02/02/2027). Sem vetos no texto publicado."
+  },
+  {
+   "d": "16 a 18/12/2026",
+   "t": "STF mantém o início da CBS e do IBS em 01/01/2027",
+   "x": "Toffoli nega as cautelares em 16/12; o Plenário referenda em 18/12 (ADI 8.053 e 8.071). O mérito segue pendente."
+  },
+  {
+   "d": "19/12/2026",
+   "t": "Proposta de acordo CGIBS, Fazenda e AGU: testes até 01/03/2027",
+   "x": "Depende de acolhimento pelo STF; sem decisão, vale 01/01/2027. PIS, Cofins, IPI e IOF-Seguros seguiriam até 28/02/2027.",
+   "p": 1
+  },
+  {
+   "f": "Fase 4 · Transição (2027 a 2033)"
+  },
+  {
+   "d": "2027",
+   "t": "CBS plena e Imposto Seletivo",
+   "x": "CBS na referência menos 0,1 p.p. PIS e Cofins extintos. IPI zerado, exceto ZFM. IBS de 0,1%. Imposto Seletivo com efeitos da MP 1.399 a partir de 02/02/2027."
+  },
+  {
+   "d": "2028",
+   "t": "Mesmo modelo de 2027",
+   "x": "ADCT art. 127."
+  },
+  {
+   "d": "2029",
+   "t": "ICMS e ISS reduzidos em 10%",
+   "x": "O IBS sobe na mesma proporção."
+  },
+  {
+   "d": "2030 a 2032",
+   "t": "Reduções de 20%, 30% e 40%",
+   "x": "ADCT art. 128."
+  },
+  {
+   "d": "2033",
+   "t": "ICMS e ISS extintos",
+   "x": "IBS e CBS integrais."
+  }
+ ],
+ "normas": [
+  [
+   "EC 132/2023",
+   "Emenda Constitucional",
+   "20/12/2023",
+   "Cria IBS, CBS e IS; transição nos arts. 124 a 135 do ADCT.",
+   "Vigente",
+   ""
+  ],
+  [
+   "LC 214/2025",
+   "Lei complementar",
+   "16/01/2025",
+   "Lei geral do IBS, da CBS e do IS. Cronograma nos arts. 343 a 353; PNCT nos arts. 471-A a 471-C.",
+   "Vigente; vetos em parte pendentes (conferir no Planalto)",
+   ""
+  ],
+  [
+   "LC 227/2026",
+   "Lei complementar",
+   "13/01/2026 (DOU 14/01)",
+   "Cria o CGIBS e o PAT do IBS; regras gerais do ITCMD.",
+   "Vigente; vetos em análise (número de dispositivos a confirmar)",
+   "https://planalto.gov.br/ccivil_03/leis/LCP/Lcp227.htm"
+  ],
+  [
+   "MP 1.399/2026",
+   "Medida provisória",
+   "04/11/2026",
+   "Alíquotas do Imposto Seletivo, com efeitos de 02/02/2027 a 31/12/2027.",
+   "Texto incorporado à Lei 15.588/2026 (Capítulo IV)",
+   "https://legis.senado.leg.br/norma/44331919"
+  ],
+  [
+   "Lei 15.588/2026",
+   "Lei",
+   "15/12/2026 (DOU 16/12)",
+   "CIDE-Digital (5%), CSLL dos bancos a 25%, IRRF de 5% sobre LCI/CRI/LCA/CRA/LIG e Imposto Seletivo. Sem vetos no texto publicado.",
+   "Vigente; efeitos: letras em 01/01/2027, Imposto Seletivo em 02/02/2027, CIDE-Digital e CSLL em 01/04/2027",
+   "https://legis.senado.leg.br/norma/44661902/publicacao/44668630"
+  ],
+  [
+   "Resolução do Senado (alíquota de referência da CBS 2027)",
+   "Resolução",
+   "publicada em 11/12/2026",
+   "Fixa a alíquota de referência da CBS em 10,5% para 2027, segundo o STF.",
+   "Vigente (número da resolução não conferido)",
+   ""
+  ],
+  [
+   "Decreto 12.955/2026",
+   "Decreto",
+   "29/04/2026 (DOU 30/04)",
+   "Regulamento da CBS.",
+   "Vigente",
+   "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-norma-pe.html"
+  ],
+  [
+   "Decreto 13.194/2026",
+   "Decreto",
+   "02/12/2026",
+   "Segundo o material de estudo, revisa os regulamentos da CBS e do IBS.",
+   "A confirmar: não localizei em fonte oficial",
+   ""
+  ],
+  [
+   "Resolução CGIBS 4/2026",
+   "Resolução",
+   "08/04/2026",
+   "Regimento Interno Procedimental do CGIBS.",
+   "Vigente; já alterada por resoluções posteriores",
+   "https://www.cgibs.gov.br/upload/arquivos/202604/13174441-resolucao-cgibs-n-4-de-8-de-abril-de-2026-regimento-interno-procedimental.pdf"
+  ],
+  [
+   "Resolução CGIBS 6/2026",
+   "Resolução",
+   "30/04/2026",
+   "Regulamento do IBS.",
+   "Vigente; as alterações das Res. 13 e 23 estão a confirmar",
+   "https://www.cgibs.gov.br/regulamentos"
+  ],
+  [
+   "Resolução CGIBS 23/2026",
+   "Resolução",
+   "02/12/2026",
+   "Segundo o material de estudo, altera o Regulamento do IBS.",
+   "A confirmar: não localizei em fonte oficial",
+   ""
+  ],
+  [
+   "Portaria Conjunta MF/CGIBS 7/2026",
+   "Portaria",
+   "a confirmar",
+   "Segundo o material de estudo, reconhece as normas comuns dos regulamentos.",
+   "A confirmar: não localizei em fonte oficial",
+   ""
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 1/2025",
+   "Ato conjunto",
+   "22/12/2025",
+   "Apuração de 2026 em caráter informativo, sem efeitos tributários, desde que cumpridas as obrigações acessórias.",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 6/2026",
+   "Ato conjunto",
+   "28/08/2026",
+   "Dispensa o nanoempreendedor de CNPJ e de documento fiscal de IBS e CBS até 31/12/2028 (houve retificação em 31/08).",
+   "Vigente",
+   "https://www.reformatributaria.com/wp-content/uploads/2026/08/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado-1.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 7/2026",
+   "Ato conjunto",
+   "13/11/2026",
+   "Altera as datas de obrigatoriedade dos documentos fiscais (Ato 4/2026).",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 8/2026",
+   "Ato conjunto",
+   "18/11/2026",
+   "Produtor rural PF e transportador autônomo dispensados de CNPJ de 2027 a 2028.",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 9/2026",
+   "Ato conjunto",
+   "01/12/2026",
+   "Regulamenta o Programa Nacional de Conformidade Tributária de 2027 (boa-fé na transição). O Ato 5/2026 trata do PNCT de 2026.",
+   "Vigente (texto no site da Receita; não li na íntegra)",
+   "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 11/2026",
+   "Ato conjunto",
+   "11/12/2026 (DOU)",
+   "Estimativa do valor de mercado de imóveis sem valor no Sinter, para o redutor de ajuste.",
+   "Vigente (segundo a CNM; texto não lido)",
+   "https://cnm.org.br/comunicacao/noticias/receita-e-cgibs-publicam-ato-conjunto-sobre-estimativa-do-valor-de-mercado-de-imoveis-para-o-redutor-de-ajuste"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 12/2026",
+   "Ato conjunto",
+   "14/12/2026",
+   "Consolida as regras de 18 documentos fiscais eletrônicos.",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 13/2026",
+   "Ato conjunto",
+   "14/12/2026",
+   "Atualização pelo IPCA de limites da CBS e do IBS (inclui o limite do produtor rural).",
+   "Vigente",
+   "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 14/2026",
+   "Ato conjunto",
+   "14/12/2026",
+   "Fatores de redução e margens presumidas na importação de serviços financeiros.",
+   "Vigente; efeitos em 01/01/2027",
+   "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 15/2026",
+   "Ato conjunto",
+   "14/12/2026",
+   "Amplia o prazo do saldo definitivo de CBS e IBS de janeiro a outubro de 2027.",
+   "Vigente",
+   "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+  ],
+  [
+   "Ato Técnico Conjunto 10/2026",
+   "Ato técnico",
+   "29/10/2026",
+   "Aprova a NF-e NT 2025.002 v1.53, entre outros documentos técnicos.",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202610/30102301-atc-10-vf-assinado-assinado-261030-102245.pdf"
+  ],
+  [
+   "Ato Técnico Conjunto 13/2026",
+   "Ato técnico",
+   "02/12/2026",
+   "Segundo o material de estudo, novas NTs com produção em 14/12/2026.",
+   "A confirmar: não localizei em fonte oficial",
+   ""
+  ],
+  [
+   "NT 2025.002 v1.53",
+   "Nota técnica (NF-e)",
+   "29/10/2026",
+   "Nota técnica central da NF-e e da NFC-e.",
+   "Vigente (aprovada pelo ATC 10/2026)",
+   ""
+  ],
+  [
+   "NT 2026.010",
+   "Nota técnica (NF-e)",
+   "01/12/2026",
+   "Novo leiaute do DANFE com IBS, CBS e Imposto Seletivo.",
+   "Em produção desde 01/12/2026",
+   "https://www.nfe.fazenda.gov.br/portal/"
+  ],
+  [
+   "NT SE/CGNFS-e 004 v2.0",
+   "Nota técnica (NFS-e)",
+   "10/12/2025",
+   "Leiaute RTC da NFS-e Nacional.",
+   "Em produção desde 05/01/2026",
+   "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc-producao-restrita-piloto/nt-004-se-cgnfse-novo-layout-rtc-v2-00-20251210.pdf"
+  ],
+  [
+   "LC 224/2025",
+   "Correlata",
+   "26/12/2025",
+   "Acréscimo de 10% na presunção do Lucro Presumido sobre a receita acima de R$ 5 milhões.",
+   "Vigente; contestada na Justiça (há IRDR no TRF4)",
+   ""
+  ],
+  [
+   "Lei 15.270/2025",
+   "Correlata",
+   "26/11/2025",
+   "Retenção de 10% sobre dividendos acima de R$ 50 mil por mês; imposto mínimo.",
+   "Vigente desde 01/01/2026",
+   ""
+  ],
+  [
+   "LC 225/2026",
+   "Correlata",
+   "08/01/2026",
+   "Código de Defesa do Contribuinte.",
+   "Vigente",
+   "https://legis.senado.leg.br/norma/41964432"
+  ],
+  [
+   "LC 236/2026",
+   "Correlata",
+   "04/09/2026",
+   "Normas gerais do processo administrativo tributário e aduaneiro (altera o CTN).",
+   "Vigente",
+   "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp236.htm"
+  ]
+ ],
+ "mapa": [
+  {
+   "t": "1. Constituição",
+   "g": [
+    [
+     "EC 132/2023, promulgada em 20/12/2023",
+     [
+      "IBS: art. 156-A",
+      "CBS: art. 195, V",
+      "IS: art. 153, VIII",
+      "Transição: ADCT arts. 124 a 135"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "2. Leis complementares e MP",
+   "g": [
+    [
+     "LC 214/2025 (lei geral)",
+     [
+      "Núcleo: arts. 1 a 60",
+      "Regimes do agro e imobiliário",
+      "Split payment e Simples",
+      "Cronograma 2026 e 2027: arts. 343 a 353",
+      "PNCT: arts. 471-A a 471-C"
+     ]
+    ],
+    [
+     "LC 227/2026",
+     [
+      "CGIBS e PAT do IBS",
+      "ITCMD (holdings)"
+     ]
+    ],
+    [
+     "MP 1.399/2026",
+     [
+      "Alíquotas do IS em 2027",
+      "Texto incorporado à Lei 15.588/2026"
+     ]
+    ],
+    [
+     "Lei 15.588/2026 (15/12/2026)",
+     [
+      "CIDE-Digital de 5% (a partir de 01/04/2027)",
+      "CSLL dos bancos a 25% (a partir de 01/04/2027)",
+      "IRRF de 5% sobre LCI, CRI, LCA, CRA e LIG (a partir de 01/01/2027)",
+      "Imposto Seletivo (a partir de 02/02/2027)",
+      "Projeto das alíquotas de 2028 em diante até 31/05/2027"
+     ]
+    ],
+    [
+     "Correlatas",
+     [
+      "Lei 15.270/2025",
+      "LC 224/2025",
+      "LC 225/2026",
+      "LC 236/2026"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "3. Regulamentos",
+   "g": [
+    [
+     "CBS e IBS",
+     [
+      "Decreto 12.955/2026 (CBS)",
+      "Decreto 13.194/2026 (a confirmar)",
+      "Resolução CGIBS 6/2026 (IBS)",
+      "Resoluções 13 e 23/2026 (a confirmar)",
+      "Portaria Conjunta MF/CGIBS 7/2026 (a confirmar)"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "4. Atos e notas técnicas",
+   "g": [
+    [
+     "Atos Conjuntos RFB/CGIBS",
+     [
+      "Ato 1/2025: apuração informativa",
+      "Ato 7/2026: datas dos DF-e",
+      "Ato 8/2026: produtor rural PF",
+      "Ato 9/2026: PNCT 2027",
+      "Ato 11/2026: valor de mercado de imóveis (redutor de ajuste)",
+      "Ato 12/2026: 18 documentos fiscais eletrônicos",
+      "Ato 13/2026: atualização pelo IPCA (limite do produtor rural)",
+      "Ato 14/2026: serviços financeiros importados",
+      "Ato 15/2026: prazo do saldo definitivo (jan. a out./2027)"
+     ]
+    ],
+    [
+     "NF-e e NFC-e",
+     [
+      "NT 2025.002 v1.53 (central)",
+      "NT 2026.002 e 2026.003: DANFE simplificado",
+      "NT 2026.006: vínculo com o pagamento",
+      "NT 2026.008: valor líquido",
+      "NT 2026.010: novo DANFE"
+     ]
+    ],
+    [
+     "NFS-e e demais DF-e",
+     [
+      "NFS-e Nacional NT 004 v2.0",
+      "NT 005 e NT 009",
+      "NF-e ABI (modelo 77) em 01/03/2027",
+      "DeRE v1.3.0 e v1.4.0"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "5. Cronograma",
+   "g": [
+    [
+     "Datas-chave",
+     [
+      "01/01/2026: ano-teste",
+      "01/12/2026: novo DANFE",
+      "11/12/2026: Senado fixa a alíquota de referência da CBS em 10,5%",
+      "16 a 18/12/2026: STF mantém o início em 01/01/2027",
+      "14/12/2026: NTs do ATC 13 (a confirmar)",
+      "01/01/2027: CBS plena e locações",
+      "02/02/2027: Imposto Seletivo",
+      "01/03/2027: plataformas, ISS e NF-e ABI (e data proposta no acordo de 19/12)",
+      "01/04/2027: CIDE-Digital e CSLL dos bancos a 25%",
+      "2029 a 2033: ICMS e ISS reduzem até a extinção"
+     ]
+    ]
+   ]
+  },
+  {
+   "t": "6. Pendências",
+   "g": [
+    [
+     "Em aberto",
+     [
+      "Acordo CGIBS, Fazenda e AGU (19/12): testes até 01/03/2027, depende do STF",
+      "Mérito das ADIs 8.053 e 8.071 no STF",
+      "PLP da regra de transição da CBS (envio não confirmado)",
+      "Alíquotas do IS de 2028 em diante: projeto até 31/05/2027",
+      "IN do IRPFM e dos dividendos: consulta encerrada em 09/12, publicação não confirmada",
+      "Vetos da LC 214 e da LC 227 ainda não apreciados (conferir)",
+      "A validar: LC 224, NT 010, SINIEF 13/2026"
+     ]
+    ]
+   ]
+  }
+ ]
+}
