@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-18-stf-referenda-cronograma-reforma",
+    "aba": "reforma",
+    "date": "2026-12-18",
+    "title": "STF referenda decisão de Toffoli e mantém início da CBS em 1º/01/2027 (7 a 3)",
+    "summary": "Segundo a imprensa, o plenário virtual encerrou em 18/12/2026 o referendo e manteve o cronograma; Fux, Mendonça e Nunes Marques divergiram parcialmente (noventena). Apenas as liminares foram julgadas; o mérito das ADIs 8.053 e 8.071 segue pendente.",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Judiciário",
+    "status": "A confirmar",
+    "tipo": "STF",
+    "acao": "Seguir o cronograma de 2027 sem esperar adiamento; acompanhar o mérito.",
+    "fonte": "Reformatributaria.com; O Povo; A Crítica (portal do STF não conferido)",
+    "url": "https://portal.stf.jus.br/",
+    "urlLabel": "Conferir no STF"
+  },
+  {
     "id": "2026-12-16-ato-conjunto-15-prazo-saldo-cbs-ibs",
     "aba": "reforma",
     "date": "2026-12-16",
@@ -22,7 +40,7 @@
     "aba": "reforma",
     "date": "2026-12-16",
     "title": "Toffoli nega liminares e mantém o início da nova etapa da reforma em 1º/01/2027",
-    "summary": "Segundo a imprensa, em 16/12/2026 o ministro Toffoli rejeitou os pedidos de CNA, CNC, CNT e CNS para suspender ou adiar a próxima etapa da reforma do consumo. A decisão deve ser levada ao referendo do plenário virtual; a data da sessão não foi confirmada. Não consegui abrir a decisão no portal do STF.",
+    "summary": "Em 16/12/2026 Toffoli negou as liminares das confederações. Segundo a imprensa (Reformatributaria.com), o plenário virtual referendou a decisão em 18/12 por 7 a 3, mantendo o início da CBS em 1º/01/2027; só as liminares foram julgadas e o mérito (ADI 8.053 e 8.071) segue pendente. Não consegui abrir o portal do STF.",
     "impact": "alto",
     "segs": [
       "todos"
@@ -30,8 +48,8 @@
     "esfera": "Judiciário",
     "status": "A confirmar",
     "tipo": "STF",
-    "acao": "Manter o cronograma de adaptação a 2027 e acompanhar o referendo do plenário.",
-    "fonte": "Times Brasil (CNBC); Rota da Jurisprudência (decisão não conferida no STF)",
+    "acao": "Manter o cronograma de adaptação a 1º/01/2027 e acompanhar o mérito das ADIs.",
+    "fonte": "Reformatributaria.com; O Povo; A Crítica (decisão não conferida no portal do STF)",
     "url": "https://portal.stf.jus.br/",
     "urlLabel": "Conferir no STF"
   },
@@ -393,7 +411,7 @@
     "aba": "reforma",
     "date": "2026-10-19",
     "title": "STF (Tema 1.348): imunidade de ITBI na integralização de capital com imóveis",
-    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem.",
+    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado.",
     "impact": "info",
     "segs": [
       "holdings"
