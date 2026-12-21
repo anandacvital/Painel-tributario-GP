@@ -31,9 +31,9 @@
     "status": "A confirmar",
     "tipo": "STF",
     "acao": "Seguir o cronograma de 2027 sem esperar adiamento; acompanhar o mérito.",
-    "fonte": "Reformatributaria.com; O Povo; A Crítica (portal do STF não conferido)",
-    "url": "https://portal.stf.jus.br/",
-    "urlLabel": "Conferir no STF"
+    "fonte": "Notícia do STF 'STF confirma início da cobrança de CBS e IBS em janeiro de 2027' (título e resumo vistos em busca; página não aberta); placar 7 a 3 segundo a imprensa",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
+    "urlLabel": "Notícia do STF (não abri; portal bloqueia acesso automático)"
   },
   {
     "id": "2026-12-16-ato-conjunto-15-prazo-saldo-cbs-ibs",
@@ -67,9 +67,9 @@
     "status": "A confirmar",
     "tipo": "STF",
     "acao": "Manter o cronograma de adaptação a 1º/01/2027 e acompanhar o mérito das ADIs.",
-    "fonte": "Reformatributaria.com; O Povo; A Crítica (decisão não conferida no portal do STF)",
-    "url": "https://portal.stf.jus.br/",
-    "urlLabel": "Conferir no STF"
+    "fonte": "Notícia do STF 'STF confirma início da cobrança de CBS e IBS em janeiro de 2027' (título e resumo vistos em busca; página não aberta); placar 7 a 3 segundo a imprensa",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
+    "urlLabel": "Notícia do STF (não abri; portal bloqueia acesso automático)"
   },
   {
     "id": "2026-12-09-pl6155-ajuste-fiscal",
@@ -130,7 +130,7 @@
     "aba": "reforma",
     "date": "2026-12-14",
     "title": "Ato Conjunto RFB/CGIBS nº 14 fixa fatores de redução e margens presumidas na importação de serviços financeiros",
-    "summary": "O ato, de 14/12/2026, fixa fatores de redução e margens presumidas para a base de cálculo da CBS e do IBS na importação de serviços financeiros remunerados por margem, com efeitos a partir de 1º/01/2027 (conforme o título e a imprensa). Não li o texto completo.",
+    "summary": "Ato de 14/12/2026 (lido na íntegra) fixa fator de redução e margem presumida na importação de serviços financeiros por margem: crédito e valores mobiliários 85%/15%; leasing financeiro 35%/65%; securitização e faturização 60%/40%; seguros privados 58%/42%; previdência privada e seguro de vida 79%/21%; capitalização 63%/37%. Efeitos a partir de 1º/01/2027.",
     "impact": "info",
     "segs": [
       "holdings"
@@ -139,9 +139,29 @@
     "status": "Publicado",
     "tipo": "Ato conjunto",
     "acao": "Verificar se há importação de serviços financeiros e, se houver, aplicar os fatores a partir de 2027.",
-    "fonte": "CGIBS (Ato Conjunto RFB/CGIBS nº 14, de 14/12/2026)",
+    "fonte": "CGIBS (Ato Conjunto RFB/CGIBS nº 14, de 14/12/2026, PDF lido)",
     "url": "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf",
     "urlLabel": "Ver o Ato Conjunto nº 14"
+  },
+  {
+    "id": "2026-12-14-ato-conjunto-13-atualizacao-ipca",
+    "aba": "reforma",
+    "date": "2026-12-14",
+    "title": "Ato Conjunto RFB/CGIBS nº 13 define atualização pelo IPCA de limites da CBS/IBS (inclui limite do produtor rural)",
+    "summary": "Ato de 14/12/2026 (lido na íntegra) manda atualizar pelo IPCA valores como o limite de receita do produtor rural para ser não contribuinte, o redutor de ajuste e o redutor social de imóveis, a receita de pessoas físicas e a UPF. Valores mensais ou anuais serão divulgados nos sites do CGIBS e da Receita; sem IPCA, usa-se média provisória com documento fiscal de ajuste. Vigência na publicação.",
+    "impact": "medio",
+    "segs": [
+      "agro",
+      "imobiliario",
+      "holdings"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "acao": "Acompanhar a divulgação mensal dos valores atualizados (limite do produtor rural e redutores de imóveis) e parametrizar o sistema fiscal.",
+    "fonte": "CGIBS (Ato Conjunto RFB/CGIBS nº 13, de 14/12/2026, PDF lido)",
+    "url": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
+    "urlLabel": "Ver o Ato Conjunto nº 13"
   },
   {
     "id": "b-20261203-pl174",
