@@ -1,10 +1,28 @@
 [
   {
+    "id": "2026-12-19-acordo-stf-adiamento-cbs-ibs-marco",
+    "aba": "reforma",
+    "date": "2026-12-19",
+    "title": "Governo e CGIBS propõem ao STF acordo para adiar a cobrança plena de CBS e IBS para 1º/03/2027",
+    "summary": "Em nota de 19/12/2026, o CGIBS informa que Fazenda, AGU e CGIBS preparam acordo judicial pedido pelas confederações: se o STF acolher, o período de testes vai até 1º/03/2027. PIS, Cofins, IPI e IOF-Seguros seguem até 28/02/2027, a exigibilidade não é suspensa e a fiscalização priorizaria orientação. Sem acolhimento pelo STF, vale 1º/01/2027.",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Judiciário",
+    "status": "Em tramitação",
+    "tipo": "STF",
+    "acao": "Manter a preparação para 1º/01/2027 e acompanhar o acolhimento do acordo pelo STF, sem data definida.",
+    "fonte": "CGIBS (nota de 19/12/2026, 16h04); Agência Brasil (19/12/2026)",
+    "url": "https://cgibs.gov.br/mni",
+    "urlLabel": "Ver a nota do CGIBS"
+  },
+  {
     "id": "2026-12-18-stf-referenda-cronograma-reforma",
     "aba": "reforma",
     "date": "2026-12-18",
     "title": "STF referenda decisão de Toffoli e mantém início da CBS em 1º/01/2027 (7 a 3)",
-    "summary": "Segundo a imprensa, o plenário virtual encerrou em 18/12/2026 o referendo e manteve o cronograma; Fux, Mendonça e Nunes Marques divergiram parcialmente (noventena). Apenas as liminares foram julgadas; o mérito das ADIs 8.053 e 8.071 segue pendente.",
+    "summary": "Segundo a imprensa, o plenário virtual encerrou em 18/12/2026 o referendo e manteve o cronograma; Fux, Mendonça e Nunes Marques divergiram parcialmente (noventena). Apenas as liminares foram julgadas; o mérito das ADIs 8.053 e 8.071 segue pendente. Em 19/12, governo e CGIBS propuseram acordo para adiar a cobrança plena para 1º/03/2027 (ver item de 19/12).",
     "impact": "alto",
     "segs": [
       "todos"
