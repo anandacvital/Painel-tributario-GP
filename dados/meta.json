@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,6635",
-      "ref": "venda em 22/12/2026 · BCB",
+      "valor": "R$ 5,6568",
+      "ref": "venda em 23/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,0622",
-      "ref": "venda em 22/12/2026 · BCB",
+      "valor": "R$ 6,0358",
+      "ref": "venda em 23/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "23/12/2026 07:35",
-    "note": "1 item novo (homologação do adiamento pelo STF em 21/12, Em tramitação); 3 pendentes rechecados sem confirmação oficial; indicadores do BCB conferidos, sem mudança; Ibovespa de 22/12 não confirmado."
+    "lastRun": "23/12/2026 17:05",
+    "note": "Varredura da tarde: PTAX de dólar e euro atualizados para 23/12; Selic e IPCA sem mudança; Ibovespa de hoje não confirmado (mantido); nenhuma novidade nova de hoje encontrada."
   }
 }
