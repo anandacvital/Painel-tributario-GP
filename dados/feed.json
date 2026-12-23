@@ -1,10 +1,28 @@
 [
   {
+    "id": "2026-12-21-toffoli-homologa-acordo-marco-2027",
+    "aba": "reforma",
+    "date": "2026-12-21",
+    "title": "Toffoli homologa acordo que adia CBS, novo IBS e Imposto Seletivo para 1º/03/2027; Dino pede destaque",
+    "summary": "Segundo a imprensa, o ministro homologou em 21/12/2026 o acordo, com efeito imediato e ad referendum do Plenário: PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027. Fux e Mendonça acompanharam; Dino pediu destaque e o referendo será reiniciado no plenário físico, sem data.",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Judiciário",
+    "status": "Em tramitação",
+    "tipo": "STF",
+    "acao": "Manter apuração pelo regime atual até fevereiro/2027, usar o prazo para ajustar sistemas e acompanhar o referendo do Plenário.",
+    "fonte": "Agência Brasil (21/12/2026); InfoMoney e Migalhas (21/12/2026); página do STF não abriu (403)",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+    "urlLabel": "Ver a notícia da Agência Brasil"
+  },
+  {
     "id": "2026-12-19-acordo-stf-adiamento-cbs-ibs-marco",
     "aba": "reforma",
     "date": "2026-12-19",
     "title": "Governo e CGIBS propõem ao STF acordo para adiar a cobrança plena de CBS e IBS para 1º/03/2027",
-    "summary": "Em nota de 19/12/2026, o CGIBS informa que Fazenda, AGU e CGIBS preparam acordo judicial pedido pelas confederações: se o STF acolher, o período de testes vai até 1º/03/2027. PIS, Cofins, IPI e IOF-Seguros seguem até 28/02/2027, a exigibilidade não é suspensa e a fiscalização priorizaria orientação. Sem acolhimento pelo STF, vale 1º/01/2027.",
+    "summary": "Em nota de 19/12/2026, o CGIBS informa que Fazenda, AGU e CGIBS preparam acordo judicial pedido pelas confederações: se o STF acolher, o período de testes vai até 1º/03/2027. PIS, Cofins, IPI e IOF-Seguros seguem até 28/02/2027, a exigibilidade não é suspensa e a fiscalização priorizaria orientação. Sem acolhimento pelo STF, vale 1º/01/2027. Atualização (23/12): o acordo foi homologado por Toffoli em 21/12 (ver item de 21/12).",
     "impact": "alto",
     "segs": [
       "todos"
@@ -449,7 +467,7 @@
     "aba": "reforma",
     "date": "2026-11-11",
     "title": "Receita anuncia projeto de lei complementar para a transição do recolhimento da CBS",
-    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação. Nova busca (22/12): segue sem número de projeto nem tramitação localizada.",
+    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação. Nova busca (22/12): segue sem número de projeto nem tramitação localizada. Nova busca (23/12): segue sem número de projeto nem tramitação localizada.",
     "impact": "alto",
     "segs": [
       "todos"
@@ -485,7 +503,7 @@
     "aba": "reforma",
     "date": "2026-10-19",
     "title": "STF (Tema 1.348): imunidade de ITBI na integralização de capital com imóveis",
-    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado. Nova busca (22/12): fontes divergem sobre a publicação do acórdão (Machado Meyer diz não publicado; agregador lista como publicado, sem data); não confirmado no STF.",
+    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado. Nova busca (22/12): fontes divergem sobre a publicação do acórdão (Machado Meyer diz não publicado; agregador lista como publicado, sem data); não confirmado no STF. Nova busca (23/12): acórdão segue não confirmado no STF.",
     "impact": "info",
     "segs": [
       "holdings"
