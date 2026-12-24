@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "165.061 pontos",
-      "ref": "fechamento de 18/12/2026 (+0,02%) · B3 (confere com a variação do site em 21/12) e imprensa",
+      "valor": "167.388 pontos",
+      "ref": "fechamento de 21/12/2026 (+1,41%) · imprensa (Folha de Pernambuco e Brasil 61); conferir na B3",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "23/12/2026 17:05",
-    "note": "Varredura da tarde: PTAX de dólar e euro atualizados para 23/12; Selic e IPCA sem mudança; Ibovespa de hoje não confirmado (mantido); nenhuma novidade nova de hoje encontrada."
+    "lastRun": "24/12/2026 07:32",
+    "note": "Varredura diária: nenhuma novidade nova (Dino pediu destaque no referendo do STF, já registrado); PL 174 já Publicado; PLP da CBS e Tema 1.348 seguem A confirmar; Ibovespa atualizado para 21/12; Selic, IPCA, dólar e euro sem mudança."
   }
 }
