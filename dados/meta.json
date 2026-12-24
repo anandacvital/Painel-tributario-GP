@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,6568",
-      "ref": "venda em 23/12/2026 · BCB",
+      "valor": "R$ 5,6779",
+      "ref": "venda em 24/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,0358",
-      "ref": "venda em 23/12/2026 · BCB",
+      "valor": "R$ 6,0765",
+      "ref": "venda em 24/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "24/12/2026 07:32",
-    "note": "Varredura diária: nenhuma novidade nova (Dino pediu destaque no referendo do STF, já registrado); PL 174 já Publicado; PLP da CBS e Tema 1.348 seguem A confirmar; Ibovespa atualizado para 21/12; Selic, IPCA, dólar e euro sem mudança."
+    "lastRun": "24/12/2026 17:05",
+    "note": "Varredura da tarde: dólar e euro PTAX atualizados para 24/12; nenhuma novidade nova do dia nas buscas; Ibovespa mantido (fechamento de hoje não confirmado)."
   }
 }
