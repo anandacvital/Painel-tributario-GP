@@ -18,6 +18,26 @@
     "urlLabel": "Ver a notícia da Agência Brasil"
   },
   {
+    "id": "2026-12-21-cinco-atos-conjuntos-rfb-cgibs",
+    "aba": "reforma",
+    "date": "2026-12-21",
+    "title": "Receita e CGIBS publicam 5 atos conjuntos: importação, incorporação, imóveis, carros PcD e seguros",
+    "summary": "Edição extra do DOU de 21/12 trouxe cinco atos conjuntos: base de cálculo na importação de bens, alocação de créditos em incorporação e parcelamento do solo, recálculo em vendas de imóveis, laudo de deficiência/TEA para alíquota zero em automóveis e base de cálculo em seguros. Números dos atos não localizados na notícia.",
+    "impact": "medio",
+    "segs": [
+      "imobiliario",
+      "varejo",
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "A confirmar",
+    "tipo": "Ato conjunto",
+    "acao": "Conferir os textos no DOU e avaliar o impacto nas vendas de lotes/imóveis e nos créditos de CBS e IBS.",
+    "fonte": "O Povo (notícia de 22/12/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br",
+    "urlLabel": "Conferir em Receita Federal"
+  },
+  {
     "id": "2026-12-19-acordo-stf-adiamento-cbs-ibs-marco",
     "aba": "reforma",
     "date": "2026-12-19",
@@ -467,7 +487,7 @@
     "aba": "reforma",
     "date": "2026-11-11",
     "title": "Receita anuncia projeto de lei complementar para a transição do recolhimento da CBS",
-    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação. Nova busca (22/12): segue sem número de projeto nem tramitação localizada. Nova busca (24/12): segue sem número de projeto nem tramitação localizada.",
+    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação. Nova busca (22/12): segue sem número de projeto nem tramitação localizada. Nova busca (25/12): segue sem número de projeto nem tramitação localizada.",
     "impact": "alto",
     "segs": [
       "todos"
@@ -503,7 +523,7 @@
     "aba": "reforma",
     "date": "2026-10-19",
     "title": "STF (Tema 1.348): imunidade de ITBI na integralização de capital com imóveis",
-    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado. Nova busca (22/12): fontes divergem sobre a publicação do acórdão (Machado Meyer diz não publicado; agregador lista como publicado, sem data); não confirmado no STF. Nova busca (24/12): acórdão segue não confirmado no STF.",
+    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado. Nova busca (22/12): fontes divergem sobre a publicação do acórdão (Machado Meyer diz não publicado; agregador lista como publicado, sem data); não confirmado no STF. Nova busca (25/12): coluna do Migalhas de 08/12 diz que o resultado foi proclamado e o acórdão não estava publicado; acórdão segue não confirmado no STF.",
     "impact": "info",
     "segs": [
       "holdings"

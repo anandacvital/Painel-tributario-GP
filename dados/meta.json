@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "167.388 pontos",
-      "ref": "fechamento de 21/12/2026 (+1,41%) · imprensa (Folha de Pernambuco e Brasil 61); conferir na B3",
+      "valor": "166.987 pontos",
+      "ref": "fechamento de 23/12/2026 (+0,63%) · imprensa (Brasil 61 e Money Times); conferir na B3",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "24/12/2026 17:05",
-    "note": "Varredura da tarde: dólar e euro PTAX atualizados para 24/12; nenhuma novidade nova do dia nas buscas; Ibovespa mantido (fechamento de hoje não confirmado)."
+    "lastRun": "25/12/2026 07:40",
+    "note": "1 item novo (5 atos conjuntos RFB/CGIBS de 21/12, a confirmar); pendências PLP e Tema 1.348 rechecadas sem confirmação oficial; PL 174 já publicado; Ibovespa de 23/12 atualizado (sem pregão 24 e 25/12)."
   }
 }
