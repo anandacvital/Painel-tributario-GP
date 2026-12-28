@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,6779",
-      "ref": "venda em 24/12/2026 · BCB",
+      "valor": "R$ 5,6691",
+      "ref": "venda em 28/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,0765",
-      "ref": "venda em 24/12/2026 · BCB",
+      "valor": "R$ 6,0529",
+      "ref": "venda em 28/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "28/12/2026 07:32",
-    "note": "Varredura de 25 a 28/12: nenhum item novo; indicadores conferidos (Selic, IPCA, PTAX de 24/12 inalterados; sem pregão desde 23/12); itens pendentes sem confirmação oficial."
+    "lastRun": "28/12/2026 17:05",
+    "note": "Varredura da tarde: PTAX de dólar e euro atualizados para 28/12; Selic, IPCA e Copom inalterados; Ibovespa de hoje não confirmado (mantido 23/12); nenhum item novo."
   }
 }
