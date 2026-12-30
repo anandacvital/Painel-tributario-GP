@@ -25,14 +25,14 @@
     },
     {
       "nome": "Dólar PTAX (oficial do BC)",
-      "valor": "R$ 5,6797",
-      "ref": "venda em 29/12/2026 · BCB",
+      "valor": "R$ 5,6768",
+      "ref": "venda em 30/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,0546",
-      "ref": "venda em 29/12/2026 · BCB",
+      "valor": "R$ 6,0288",
+      "ref": "venda em 30/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "30/12/2026 07:32",
-    "note": "Varredura diária: Selic, IPCA, PTAX (29/12) inalterados; Ibovespa atualizado para 28/12; nenhum item novo com fonte oficial; 3 itens pendentes rechecados sem confirmação."
+    "lastRun": "30/12/2026 17:05",
+    "note": "Varredura da tarde: PTAX do dólar e do euro atualizadas para 30/12; Selic, IPCA e Copom inalterados; fechamento do Ibovespa de hoje não confirmado (mantido o de 28/12); nenhum item novo de hoje."
   }
 }
