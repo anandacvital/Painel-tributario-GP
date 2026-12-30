@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "166.987 pontos",
-      "ref": "fechamento de 23/12/2026 (+0,63%) · imprensa (Brasil 61 e Money Times); conferir na B3",
+      "valor": "166.997 pontos",
+      "ref": "fechamento de 28/12/2026 (+0,01%) · imprensa (Jornal do Comércio e Visno Invest); conferir na B3",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "29/12/2026 17:05",
-    "note": "Varredura da tarde: PTAX de dólar e euro atualizadas para 29/12; Selic e IPCA inalterados; fechamento do Ibovespa de hoje não confirmado (mantido 23/12); nenhum item novo com fonte confiável."
+    "lastRun": "30/12/2026 07:32",
+    "note": "Varredura diária: Selic, IPCA, PTAX (29/12) inalterados; Ibovespa atualizado para 28/12; nenhum item novo com fonte oficial; 3 itens pendentes rechecados sem confirmação."
   }
 }
