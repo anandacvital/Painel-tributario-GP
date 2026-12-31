@@ -223,8 +223,8 @@
   },
   {
    "d": "30/12/2026",
-   "t": "CGSN 200 e instalação do CHAT",
-   "x": "A Resolução CGSN 200/2026 leva para 01/03/2027 as mudanças do Simples pela reforma. O CHAT, comitê que uniformiza a interpretação de IBS e CBS, foi instalado e publicou sua Resolução 1/2026."
+   "t": "Ato Conjunto 30, CGSN 200 e instalação do CHAT",
+   "x": "A Resolução CGSN 200/2026 leva para 01/03/2027 as mudanças do Simples pela reforma. O CHAT, comitê que uniformiza a interpretação de IBS e CBS, foi instalado e publicou sua Resolução 1/2026. O Ato Conjunto 30 ajusta datas ao adiamento e leva o CNPJ técnico de pessoa física para 01/03/2027."
   },
   {
    "f": "Fase 4 · Transição (2027 a 2033)"
@@ -543,6 +543,14 @@
    "Alíquotas de 2027: CBS de 10,4% (10,5% menos 0,1 p.p.), IBS de 0,05% estadual e 0,05% municipal; alíquotas agregadas dos regimes específicos (3,65% para loteamentos e locações dos optantes).",
    "Vigente; efeitos para fatos geradores de 2027",
    "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 30/2026",
+   "Ato conjunto",
+   "30/12/2026 (DOU extra 30/12)",
+   "Ajusta datas dos Atos 11, 21, 22 e 23 ao adiamento para 01/03/2027 e fixa essa data para a inscrição de pessoa física no CNPJ.",
+   "Vigente",
+   "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
   ],
   [
    "Acordo nas ADIs 8.053 e 8.071 (STF)",

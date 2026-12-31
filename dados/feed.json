@@ -72,6 +72,24 @@
     "urlLabel": "Notícia da Receita Federal"
   },
   {
+    "id": "2026-12-30-ato-conjunto-30-datas-marco-cnpj",
+    "aba": "reforma",
+    "date": "2026-12-30",
+    "title": "Ato Conjunto 30: ajusta datas ao adiamento e CNPJ técnico de pessoa física passa a valer em 01/03/2027",
+    "summary": "Publicado em edição extra do DOU de 30/12, o ato leva para 28/02 e 01/03/2027 as datas dos Atos 11, 21, 22 e 23. A inscrição no CNPJ da pessoa física contribuinte passa a produzir efeitos em 01/03/2027. O saldo a recuperar em 28/02/2027 não será ressarcido nem aproveitado depois.",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "acao": "Contábil/Fiscal: conferir o CNPJ técnico de sócios e prestadores pessoa física até 28/02/2027 e rever saldos de créditos a recuperar nessa data.",
+    "fonte": "DOU (edição extra de 30/12/2026), Ato Conjunto RFB/CGIBS 30; resumo conferido em Atlas Público, texto do DOU não aberto",
+    "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551",
+    "urlLabel": "Ato Conjunto 30 (DOU)"
+  },
+  {
     "aba": "reforma",
     "esfera": "Federal",
     "status": "Publicado",
@@ -147,25 +165,6 @@
     "fonte": "CGIBS (página de atos conjuntos)",
     "url": "https://www.cgibs.gov.br/atos-conjuntos",
     "urlLabel": "Ver os atos no CGIBS"
-  },
-  {
-    "id": "2026-12-23-cnpj-tecnico-prazo-marco-2027",
-    "aba": "reforma",
-    "date": "2026-12-23",
-    "title": "CNPJ técnico: inscrição de pessoas físicas é adiada para 01/03/2027 (comunicado RFB/CGIBS)",
-    "summary": "Segundo a imprensa, comunicado conjunto RFB/CGIBS de 23/12 levou de 01/01 para 01/03/2027 a exigência do CNPJ técnico para pessoas físicas com atividade econômica; a regularização cadastral fica aberta até 28/02/2027. Já a dispensa do nanoempreendedor (Ato Conjunto 6/2026) e a do produtor rural PF e transportador autônomo (Ato 8/2026) vão até 31/12/2028. Não achei o ato do prazo de março: os Atos 27 e 28 não tratam de CNPJ.",
-    "impact": "medio",
-    "segs": [
-      "agro",
-      "externos"
-    ],
-    "esfera": "Federal",
-    "status": "A confirmar",
-    "tipo": "Comunicado",
-    "acao": "Contábil/Fiscal: conferir se sócios ou prestadores pessoa física que emitem documentos fiscais já têm CNPJ técnico até 28/02/2027.",
-    "fonte": "Imprensa (Migalhas, Istoé Dinheiro, Agência Brasil); comunicado RFB/CGIBS de 23/12 não localizado",
-    "url": "https://www.cgibs.gov.br/",
-    "urlLabel": "Conferir em CGIBS"
   },
   {
     "id": "2026-12-21-cinco-atos-conjuntos-rfb-cgibs",
