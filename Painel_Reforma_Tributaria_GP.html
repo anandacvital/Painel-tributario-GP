@@ -83,6 +83,7 @@ details.card>summary::-webkit-details-marker{display:none}
 .pill.alto{background:var(--alto-soft);color:var(--alto)} .pill.medio{background:var(--medio-soft);color:var(--medio)} .pill.info{background:var(--info-soft);color:var(--info)}
 .status{border:1px solid var(--line);border-radius:4px;padding:0 8px;font-size:14px;font-weight:600;color:var(--ink)}
 .status.confirmar{border-style:dashed;color:var(--medio)}
+.status.naopub{border-style:dashed;color:var(--medio);background:transparent;text-transform:uppercase;font-size:12px;letter-spacing:.03em}
 .card h3{font-size:18px;font-weight:600}
 .segs{margin-top:6px;font-size:14px;color:var(--muted)}
 .cbody{padding:0 18px 16px;border-top:1px solid var(--line);margin:0 0 0 0}
@@ -564,7 +565,7 @@ function feedCard(i,q,def){
   const isNew=LAST_VISIT&&i.date>LAST_VISIT;
   return h('details',{class:'card '+imp,open:(q||openState(key,def))?true:null,ontoggle:q?null:remember(key)},
     h('summary',null,
-      h('div',{class:'line1'},isNew?h('span',{class:'new'},'Novo'):null,h('span',{class:'pill '+imp},IMPACT[imp]),h('span',null,i.esfera||i.tipo||'Federal'),h('span',{class:'status'+(st==='A confirmar'?' confirmar':'')},st),h('span',null,when)),
+      h('div',{class:'line1'},isNew?h('span',{class:'new'},'Novo'):null,h('span',{class:'pill '+imp},IMPACT[imp]),h('span',null,i.esfera||i.tipo||'Federal'),h('span',{class:'status'+(st==='A confirmar'?' confirmar':'')},st),st!=='Publicado'?h('span',{class:'status naopub',title:'Ainda sem publicação oficial confirmada'},'Não publicado'):null,h('span',null,when)),
       h('h3',null,hlText(i.title,q)),
       segs?h('div',{class:'segs'},segs):null,
       url?h('a',{class:'lawlink',href:url,target:'_blank',rel:'noopener noreferrer',onclick:e=>e.stopPropagation()},'↗ ',i.urlLabel||'Abrir a norma'):null),
