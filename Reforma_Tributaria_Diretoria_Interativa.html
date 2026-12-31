@@ -182,7 +182,7 @@
   <div class="selo">GP</div>
   <div>
     <h1>Reforma Tributária por segmento · Grupo Paraná</h1>
-    <p>Grupo Paraná · Departamento Contábil e Fiscal · Situação em 03/12/2026</p>
+    <p>Grupo Paraná · Departamento Contábil e Fiscal · Apresentação de 09/12/2026</p>
   </div>
   <div class="marca">Material de estudo interno<br>Clique em um bloco para detalhar</div>
 </header>
@@ -266,7 +266,7 @@ const TELAS = [
     chave:"As conclusões do estudo dependem destes pontos. Os quatro primeiros mudam números do Grupo; os demais mudam procedimentos.",
     blocos:[
       { rot:"Alíquota da CBS 2027", valor:"15/12/2026", tipo:"alerta", txt:"Simulações atualizadas a 11,2% (cálculo do TCU de 28/10/2026).",
-        det:["Refazer as simulações quando o Senado publicar a resolução."] },
+        det:["CAE vota o tema em 08/12, na véspera da reunião; o relator defende revisar o cálculo. Conferir o resultado antes de apresentar.","Refazer as simulações quando o Senado publicar a resolução."] },
       { rot:"Gado in natura", valor:"Art. 137", tipo:"alerta", txt:"Redução de 60% como produto in natura; define a carga do PF e o caixa do frigorífico.",
         det:["O Anexo IX trata de insumos; a venda do animal é analisada pelo art. 137.","Conferir texto oficial da LC 214 e do Decreto 12.955/2026 antes de parametrizar."] },
       { rot:"GD compartilhada", valor:"Regulamento", tipo:"alerta", txt:"Exclusão da energia compensada não alcança consórcio, pelos regulamentos.",
@@ -716,6 +716,7 @@ const TELAS = [
   { id:"plano", grupo:"Plano de ação", titulo:"Plano de ação", plano:true,
     chave:"Prioridade para o que fecha até 31/12/2026: redutor de ajuste dos imóveis, inventário do supermercado, parametrização dos sistemas e rotinas de crédito. Em seguida, Funrural (31/01) e opções do Simples (março).",
     marcos:[
+      { data:"08/12/2026", txt:"CAE do Senado vota a alíquota da CBS" },
       { data:"15/12/2026", txt:"Senado fixa a alíquota da CBS de 2027", urg:true },
       { data:"20/12/2026", txt:"Cancelamento do regime regular no Simples", urg:true },
       { data:"31/12/2026", txt:"Redutor de ajuste dos imóveis e inventário do supermercado", urg:true },
@@ -827,7 +828,7 @@ function criarTela(t, i){
     const nVal = val && val.extra ? val.extra.tabela.linhas.length : 0, nAc = pl ? pl.acoes.length : 0;
     s.innerHTML = `<div class="capa"><div class="heroi">
       <div class="sobre">Estudo da Reforma Tributária · por segmento</div>
-      <div class="grande" data-k="${k}-tit">28 dias para decidir como entramos em 2027</div>
+      <div class="grande" data-k="${k}-tit">22 dias para decidir como entramos em 2027</div>
       <div class="sub" data-k="${k}-sub">Grupo Paraná: CBS, IBS e Imposto Seletivo em 10 segmentos</div>
       <div class="kpis">
         <div class="kpi"><b>${segs}</b><span>segmentos analisados</span></div>
