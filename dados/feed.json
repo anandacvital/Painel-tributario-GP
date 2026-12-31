@@ -1,5 +1,77 @@
 [
   {
+    "id": "2026-12-31-atc-18-dere",
+    "aba": "reforma",
+    "date": "2026-12-31",
+    "title": "Ato Técnico Conjunto 18: documentação técnica da Declaração de Regimes Específicos (DeRE)",
+    "summary": "A RFB e o CGIBS aprovaram o Manual de Orientação do Usuário, os leiautes e as regras de validação da DeRE (versão 1.4.1) para CBS e IBS. O ato é de 23/12 e foi publicado em 31/12/2026.",
+    "impact": "medio",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato técnico",
+    "acao": "Contábil/Fiscal: repassar os leiautes da DeRE ao fornecedor do ERP e verificar se algum segmento do Grupo opera em regime específico.",
+    "fonte": "CGIBS, Ato Técnico Conjunto 18/2026",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/31101854-atc-18-2026-dere-assinado-assinado-261231-101840.pdf",
+    "urlLabel": "ATC 18 (PDF)"
+  },
+  {
+    "id": "2026-12-31-in-rfb-2349-fator-ajuste-obras",
+    "aba": "outras",
+    "date": "2026-12-31",
+    "title": "Receita extingue fator de ajuste na regularização de obras de pessoa física (IN RFB 2.349/2026)",
+    "summary": "A IN extingue o fator de ajuste que reduzia a contribuição previdenciária na regularização de obras e revoga dispositivos da IN RFB 2.021/2021. A isenção para obras de até 70 m² permanece. Vale a partir de 01/01/2027.",
+    "impact": "medio",
+    "segs": [
+      "imobiliario"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Instrução normativa",
+    "acao": "Contábil/Fiscal: avaliar o custo previdenciário de regularizações de obras em andamento antes de 01/01/2027.",
+    "fonte": "Receita Federal, notícia de 31/12/2026 (IN RFB 2.349/2026)",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil",
+    "urlLabel": "Notícia da Receita Federal"
+  },
+  {
+    "id": "2026-12-30-cgsn-200-simples-marco-2027",
+    "aba": "reforma",
+    "date": "2026-12-30",
+    "title": "Resolução CGSN 200/2026: mudanças do Simples pela reforma ficam para 1º/03/2027",
+    "summary": "O CGSN adiou para março de 2027 a cobrança de IBS e CBS no Simples, seguindo o acordo homologado no STF. Em janeiro e fevereiro valem as tabelas de 2026; o fim do regime de caixa e o sublimite único de R$ 3,6 milhões de ICMS/ISS continuam em janeiro.",
+    "impact": "alto",
+    "segs": [
+      "simples"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Resolução",
+    "acao": "Contábil/Fiscal: manter apuração do Simples pelas tabelas de 2026 até fevereiro e preparar a passagem do regime de caixa para competência.",
+    "fonte": "Receita Federal, notícia de 30/12/2026 sobre a Resolução CGSN 200/2026",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+    "urlLabel": "Notícia da Receita Federal"
+  },
+  {
+    "id": "2026-12-30-chat-resolucao-1-instalacao",
+    "aba": "reforma",
+    "date": "2026-12-30",
+    "title": "Instalado o CHAT, comitê que unifica a interpretação de IBS e CBS (Resolução CHAT 1/2026)",
+    "summary": "O Comitê de Harmonização das Administrações Tributárias foi instalado em 28/12 e a Resolução CHAT 1/2026, com o regimento interno, saiu no DOU de 30/12. Suas resoluções vinculam os fiscos e uniformizam consultas sobre IBS e CBS.",
+    "impact": "info",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Nacional",
+    "status": "Publicado",
+    "tipo": "Resolução",
+    "acao": "Contábil/Fiscal: acompanhar as resoluções do CHAT como referência para consultas e interpretação.",
+    "fonte": "Receita Federal, notícia sobre a instalação do CHAT",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais",
+    "urlLabel": "Notícia da Receita Federal"
+  },
+  {
     "aba": "reforma",
     "esfera": "Federal",
     "status": "Publicado",

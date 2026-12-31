@@ -222,6 +222,11 @@
    "x": "PNCT do Ato 5 estendido a jan. e fev./2027 (28). Alíquotas de 2027 (29): CBS de 10,4% (referência de 10,5% menos 0,1 p.p.) e IBS de 0,1% (0,05% estadual e 0,05% municipal); 3,65% para loteamentos e locações de imóveis dos optantes."
   },
   {
+   "d": "30/12/2026",
+   "t": "CGSN 200 e instalação do CHAT",
+   "x": "A Resolução CGSN 200/2026 leva para 01/03/2027 as mudanças do Simples pela reforma. O CHAT, comitê que uniformiza a interpretação de IBS e CBS, foi instalado e publicou sua Resolução 1/2026."
+  },
+  {
    "f": "Fase 4 · Transição (2027 a 2033)"
   },
   {
@@ -604,6 +609,14 @@
    "https://www.cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf"
   ],
   [
+   "Ato Técnico Conjunto 18/2026",
+   "Ato técnico",
+   "23/12/2026 (publicado 31/12)",
+   "Aprova a documentação técnica da Declaração de Regimes Específicos (DeRE), versão 1.4.1.",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202612/31101854-atc-18-2026-dere-assinado-assinado-261231-101840.pdf"
+  ],
+  [
    "NT 2025.002 v1.53",
    "Nota técnica (NF-e)",
    "29/10/2026",
@@ -658,6 +671,22 @@
    "Normas gerais do processo administrativo tributário e aduaneiro (altera o CTN).",
    "Vigente",
    "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp236.htm"
+  ],
+  [
+   "Resolução CGSN 200/2026",
+   "Resolução",
+   "28/12/2026",
+   "Adia para 01/03/2027 as mudanças do Simples Nacional decorrentes da reforma; mantém fim do regime de caixa e sublimite único em 2027.",
+   "Vigente",
+   "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027"
+  ],
+  [
+   "Resolução CHAT 1/2026",
+   "Resolução",
+   "28/12/2026 (DOU 30/12)",
+   "Formaliza a instalação do Comitê de Harmonização das Administrações Tributárias e aprova seu regimento interno.",
+   "Vigente",
+   "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais"
   ]
  ],
  "mapa": [
