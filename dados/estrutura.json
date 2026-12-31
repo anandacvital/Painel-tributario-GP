@@ -186,6 +186,11 @@
    "x": "Retorno de mercadoria exportada em consignação (16), dispensa de habilitação no drawback suspensão (17) e transferência de bens do Reporto (18)."
   },
   {
+   "d": "03 a 17/12/2026",
+   "t": "Atos Técnicos Conjuntos 14 a 17",
+   "x": "Documentação técnica de documentos fiscais específicos (14), NFS-e (15), NF-e e NFC-e (16) e Plataforma Pública do Split Payment (17)."
+  },
+  {
    "d": "16 a 18/12/2026",
    "t": "STF mantém o início da CBS e do IBS em 01/01/2027",
    "x": "Toffoli nega as cautelares em 16/12; o Plenário referenda em 18/12 (ADI 8.053 e 8.071). O mérito segue pendente."
@@ -565,6 +570,38 @@
    "Aprova a versão 1.4.0 da documentação técnica da DeRE.",
    "Vigente",
    "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere"
+  ],
+  [
+   "Ato Técnico Conjunto 14/2026",
+   "Ato técnico",
+   "03/12/2026",
+   "Aprova a documentação técnica de documentos fiscais específicos.",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf"
+  ],
+  [
+   "Ato Técnico Conjunto 15/2026",
+   "Ato técnico",
+   "09/12/2026",
+   "Aprova a documentação técnica da NFS-e.",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf"
+  ],
+  [
+   "Ato Técnico Conjunto 16/2026",
+   "Ato técnico",
+   "15/12/2026",
+   "Aprova a documentação técnica da NF-e (modelo 55) e da NFC-e (modelo 65).",
+   "Vigente",
+   "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
+  ],
+  [
+   "Ato Técnico Conjunto 17/2026",
+   "Ato técnico",
+   "17/12/2026",
+   "Aprova a documentação técnica sobre procedimentos e padrões operacionais da Plataforma Pública do Split Payment.",
+   "Vigente",
+   "https://www.cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf"
   ],
   [
    "NT 2025.002 v1.53",

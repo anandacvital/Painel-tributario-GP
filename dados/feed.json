@@ -101,7 +101,7 @@
     "aba": "reforma",
     "date": "2026-12-21",
     "title": "Toffoli homologa acordo que adia CBS, novo IBS e Imposto Seletivo para 1º/03/2027; Dino pede destaque",
-    "summary": "O ministro homologou em 21/12/2026 o acordo, com efeito imediato e ad referendum do Plenário: PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027 e a cobrança da CBS e do IBS começa em 01/03/2027. O Ato Conjunto 28, de 29/12, cita a decisão. Dino pediu destaque e o referendo recomeça no plenário presencial, sem data (depois do recesso).",
+    "summary": "O ministro homologou em 21/12/2026 o acordo, com efeito imediato e ad referendum do Plenário: PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027 e a cobrança da CBS e do IBS começa em 01/03/2027. O Ato Conjunto 28, de 29/12, cita a decisão. Dino pediu destaque e o referendo recomeça no plenário presencial, sem data (depois do recesso). Verificação (31/12): referendo do Plenário presencial segue sem julgamento e sem data.",
     "impact": "alto",
     "segs": [
       "todos"
@@ -168,6 +168,24 @@
     "fonte": "CGIBS (página de atos conjuntos)",
     "url": "https://www.cgibs.gov.br/atos-conjuntos",
     "urlLabel": "Ver os atos no CGIBS"
+  },
+  {
+    "id": "2026-12-17-atos-tecnicos-conjuntos-14-a-17",
+    "aba": "reforma",
+    "date": "2026-12-17",
+    "title": "Atos Técnicos Conjuntos 14 a 17: documentos fiscais, NFS-e, NF-e/NFC-e e Split Payment",
+    "summary": "A RFB e o CGIBS aprovaram a documentação técnica de documentos fiscais específicos (ATC 14, de 03/12), da NFS-e (15, de 09/12), da NF-e modelo 55 e NFC-e modelo 65 (16, de 15/12) e dos procedimentos e padrões operacionais da Plataforma Pública do Split Payment (17, de 17/12).",
+    "impact": "medio",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato técnico",
+    "acao": "Contábil/Fiscal: repassar os leiautes ao fornecedor do ERP e conferir a emissão de NF-e, NFC-e e NFS-e com IBS e CBS.",
+    "fonte": "CGIBS, Atos Técnicos Conjuntos 14 a 17/2026",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf",
+    "urlLabel": "ATC 17 (Split Payment, PDF)"
   },
   {
     "id": "2026-12-16-ato-conjunto-15-prazo-saldo-cbs-ibs",
@@ -583,7 +601,7 @@
     "aba": "reforma",
     "date": "2026-11-11",
     "title": "Receita anuncia projeto de lei complementar para a transição do recolhimento da CBS",
-    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação. Nova busca (22/12): segue sem número de projeto nem tramitação localizada. Nova busca (25/12): segue sem número de projeto nem tramitação localizada. Nova busca (30/12): segue sem número de projeto nem tramitação do PLP de transição da CBS na Câmara/Senado.",
+    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação. Nova busca (22/12): segue sem número de projeto nem tramitação localizada. Nova busca (25/12): segue sem número de projeto nem tramitação localizada. Nova busca (30/12): segue sem número de projeto nem tramitação do PLP de transição da CBS na Câmara/Senado. Nova busca (31/12): segue sem número de projeto nem tramitação localizada.",
     "impact": "alto",
     "segs": [
       "todos"
@@ -619,7 +637,7 @@
     "aba": "reforma",
     "date": "2026-10-19",
     "title": "STF (Tema 1.348): imunidade de ITBI na integralização de capital com imóveis",
-    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado. Nova busca (22/12): fontes divergem sobre a publicação do acórdão (Machado Meyer diz não publicado; agregador lista como publicado, sem data); não confirmado no STF. Nova busca (25/12): coluna do Migalhas de 08/12 diz que o resultado foi proclamado e o acórdão não estava publicado; acórdão segue não confirmado no STF. Nova busca (30/12): fontes seguem divergentes sobre a publicação do acórdão; não confirmado no STF.",
+    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado. Nova busca (22/12): fontes divergem sobre a publicação do acórdão (Machado Meyer diz não publicado; agregador lista como publicado, sem data); não confirmado no STF. Nova busca (25/12): coluna do Migalhas de 08/12 diz que o resultado foi proclamado e o acórdão não estava publicado; acórdão segue não confirmado no STF. Nova busca (30/12): fontes seguem divergentes sobre a publicação do acórdão; não confirmado no STF. Nova busca (31/12): fontes seguem divergentes sobre a publicação do acórdão; não confirmado no STF.",
     "impact": "info",
     "segs": [
       "holdings"
