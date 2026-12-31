@@ -90,6 +90,60 @@
     "urlLabel": "Ato Conjunto 30 (DOU)"
   },
   {
+    "id": "2026-12-30-ato-conjunto-31-combustiveis-20c",
+    "title": "Ato Conjunto 31: volume de combustíveis convertido a 20 °C na base do IBS e da CBS",
+    "summary": "O ato define a conversão do volume dos combustíveis líquidos vendidos por litro à temperatura de 20 °C para a base de cálculo. A nota fiscal deve informar o volume a 20 °C, o volume observado, a temperatura e a massa específica. Efeitos a partir de 01/01/2027.",
+    "impact": "info",
+    "segs": [
+      "todos"
+    ],
+    "tipo": "Ato conjunto",
+    "acao": "Contábil/Fiscal: informar ao fornecedor do ERP os novos campos de volume nas notas de combustíveis.",
+    "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-31-de-30-de-dezembro-de-2026-753415635",
+    "urlLabel": "Ato Conjunto 31 (DOU)",
+    "aba": "reforma",
+    "date": "2026-12-30",
+    "esfera": "Federal",
+    "status": "Publicado",
+    "fonte": "DOU (edição extra de 30/12/2026); texto conferido em Atlas Público, página do DOU não aberta"
+  },
+  {
+    "id": "2026-12-30-ato-conjunto-32-oea-importacao",
+    "title": "Ato Conjunto 32: importador OEA paga CBS e IBS após a entrega dos bens",
+    "summary": "Importadores certificados no Programa OEA podem pagar CBS e IBS até o 20º dia do mês seguinte à entrega ou liberação dos bens, nas importações com DUIMP. O atraso gera acréscimos e bloqueia nova opção. Vale de 01/01 a 31/12/2027.",
+    "impact": "info",
+    "segs": [
+      "todos"
+    ],
+    "tipo": "Ato conjunto",
+    "acao": "Contábil/Fiscal: verificar se algum importador do Grupo tem certificação OEA antes de planejar o caixa de 2027.",
+    "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-32-de-30-de-dezembro-de-2026-753415658",
+    "urlLabel": "Ato Conjunto 32 (DOU)",
+    "aba": "reforma",
+    "date": "2026-12-30",
+    "esfera": "Federal",
+    "status": "Publicado",
+    "fonte": "DOU (edição extra de 30/12/2026); texto conferido em Atlas Público, página do DOU não aberta"
+  },
+  {
+    "id": "2026-12-30-ato-conjunto-33-remessas-internacionais",
+    "title": "Ato Conjunto 33: pagamento de CBS e IBS em remessas internacionais por correio ou courier",
+    "summary": "O destinatário paga CBS e IBS à empresa postal ou courier, que recolhe os dois tributos separadamente com seu CNPJ e entrega demonstrativo e comprovante. Vale desde 30/12/2026.",
+    "impact": "info",
+    "segs": [
+      "todos"
+    ],
+    "tipo": "Ato conjunto",
+    "acao": "Contábil/Fiscal: guardar o comprovante com CBS e IBS separados nas compras internacionais por remessa.",
+    "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-33-de-30-de-dezembro-de-2026-753415268",
+    "urlLabel": "Ato Conjunto 33 (DOU)",
+    "aba": "reforma",
+    "date": "2026-12-30",
+    "esfera": "Federal",
+    "status": "Publicado",
+    "fonte": "DOU (edição extra de 30/12/2026); texto conferido em Atlas Público, página do DOU não aberta"
+  },
+  {
     "aba": "reforma",
     "esfera": "Federal",
     "status": "Publicado",

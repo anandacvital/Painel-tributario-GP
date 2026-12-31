@@ -224,7 +224,7 @@
   {
    "d": "30/12/2026",
    "t": "Ato Conjunto 30, CGSN 200 e instalação do CHAT",
-   "x": "A Resolução CGSN 200/2026 leva para 01/03/2027 as mudanças do Simples pela reforma. O CHAT, comitê que uniformiza a interpretação de IBS e CBS, foi instalado e publicou sua Resolução 1/2026. O Ato Conjunto 30 ajusta datas ao adiamento e leva o CNPJ técnico de pessoa física para 01/03/2027."
+   "x": "A Resolução CGSN 200/2026 leva para 01/03/2027 as mudanças do Simples pela reforma. O CHAT, comitê que uniformiza a interpretação de IBS e CBS, foi instalado e publicou sua Resolução 1/2026. O Ato Conjunto 30 ajusta datas ao adiamento e leva o CNPJ técnico de pessoa física para 01/03/2027. Os Atos Conjuntos 31 a 33 tratam de combustíveis (volume a 20 °C), importador OEA e remessas internacionais."
   },
   {
    "f": "Fase 4 · Transição (2027 a 2033)"
@@ -551,6 +551,30 @@
    "Ajusta datas dos Atos 11, 21, 22 e 23 ao adiamento para 01/03/2027 e fixa essa data para a inscrição de pessoa física no CNPJ.",
    "Vigente",
    "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 31/2026",
+   "Ato conjunto",
+   "30/12/2026 (DOU extra 30/12)",
+   "Converte a 20 °C o volume dos combustíveis líquidos para a base do IBS e da CBS.",
+   "Vigente (efeitos a partir de 01/01/2027)",
+   "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-31-de-30-de-dezembro-de-2026-753415635"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 32/2026",
+   "Ato conjunto",
+   "30/12/2026 (DOU extra 30/12)",
+   "Permite ao importador OEA pagar CBS e IBS após a entrega dos bens, de 01/01 a 31/12/2027.",
+   "Vigente",
+   "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-32-de-30-de-dezembro-de-2026-753415658"
+  ],
+  [
+   "Ato Conjunto RFB/CGIBS 33/2026",
+   "Ato conjunto",
+   "30/12/2026 (DOU extra 30/12)",
+   "Disciplina o pagamento de CBS e IBS nas remessas internacionais via correio ou courier.",
+   "Vigente",
+   "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-33-de-30-de-dezembro-de-2026-753415268"
   ],
   [
    "Acordo nas ADIs 8.053 e 8.071 (STF)",
