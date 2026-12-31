@@ -26,13 +26,13 @@
     {
       "nome": "Dólar PTAX (oficial do BC)",
       "valor": "R$ 5,6768",
-      "ref": "venda em 30/12/2026 · BCB",
+      "ref": "venda em 31/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
       "nome": "Euro PTAX (oficial do BC)",
-      "valor": "R$ 6,0288",
-      "ref": "venda em 30/12/2026 · BCB",
+      "valor": "R$ 6,0106",
+      "ref": "venda em 31/12/2026 · BCB",
       "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
     },
     {
@@ -43,7 +43,7 @@
     }
   ],
   "status": {
-    "lastRun": "31/12/2026 10:04",
-    "note": "8 itens novos (Atos Conjuntos 30 a 33, ATC 18, CGSN 200, CHAT, IN RFB 2.349); indicadores inalterados; pendentes (PLP, referendo STF) sem novidade."
+    "lastRun": "31/12/2026 17:03",
+    "note": "Varredura da tarde: PTAX do dólar e do euro atualizadas para 31/12; Ibovespa sem fechamento confirmado de hoje (mantido); sem itens novos."
   }
 }
