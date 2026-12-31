@@ -821,7 +821,11 @@
       "Atos 24 a 26: exportação, imóveis e nafta",
       "Ato 27: locações e Simples em 01/03/2027",
       "Ato 28: PNCT até 28/02/2027",
-      "Ato 29: alíquotas de 2027 (CBS 10,4%, IBS 0,1%)"
+      "Ato 29: alíquotas de 2027 (CBS 10,4%, IBS 0,1%)",
+      "Ato 30: datas ajustadas ao adiamento e CNPJ técnico em 01/03/2027",
+      "Ato 31: volume de combustíveis a 20 °C",
+      "Ato 32: importador OEA paga após a entrega",
+      "Ato 33: remessas internacionais por correio ou courier"
      ]
     ],
     [
@@ -840,7 +844,16 @@
       "NFS-e Nacional NT 004 v2.0",
       "NT 005 e NT 009",
       "NF-e ABI (modelo 77) em 01/03/2027",
-      "DeRE v1.3.0 e v1.4.0"
+      "DeRE v1.3.0 e v1.4.0",
+      "DeRE v1.4.1 (ATC 18, de 23/12)"
+     ]
+    ],
+    [
+     "Outras normas de 28 a 30/12/2026",
+     [
+      "Resolução CGSN 200: Simples suspende regras de IBS e CBS até 28/02/2027 (texto oficial a conferir)",
+      "Resolução CHAT 1: instalação do comitê de harmonização das administrações tributárias",
+      "IN RFB 2.349: fim do fator de ajuste em obras de pessoa física (01/01/2027)"
      ]
     ]
    ]
@@ -858,8 +871,8 @@
       "21/12/2026: Toffoli homologa o acordo e adia a cobrança para 01/03/2027",
       "01/01/2027: janeiro e fevereiro em teste; PIS e Cofins seguem",
       "02/02/2027: Imposto Seletivo pela Lei 15.588 (a imprensa cita 01/03)",
-      "28/02/2027: fim do PNCT estendido (Ato 28)",
-      "01/03/2027: cobrança da CBS (10,4%) e do IBS (0,1%); locações, plataformas, ISS e NF-e ABI",
+      "28/02/2027: fim do PNCT estendido (Ato 28); prazo para regularizar CNPJ técnico e saldo a recuperar (Ato 30)",
+      "01/03/2027: cobrança da CBS (10,4%) e do IBS (0,1%); locações, plataformas, ISS e NF-e ABI; CNPJ técnico de pessoa física obrigatório (Ato 30)",
       "01/04/2027: CIDE-Digital e CSLL dos bancos a 25%",
       "2029 a 2033: ICMS e ISS reduzem até a extinção"
      ]
