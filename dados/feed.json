@@ -1,28 +1,87 @@
 [
   {
-    "id": "2026-12-21-toffoli-homologa-acordo-marco-2027",
     "aba": "reforma",
-    "date": "2026-12-21",
-    "title": "Toffoli homologa acordo que adia CBS, novo IBS e Imposto Seletivo para 1º/03/2027; Dino pede destaque",
-    "summary": "Segundo a imprensa, o ministro homologou em 21/12/2026 o acordo, com efeito imediato e ad referendum do Plenário: PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027. Fux e Mendonça acompanharam; Dino pediu destaque e o referendo será reiniciado no plenário físico, sem data.",
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "id": "2026-12-29-ato-conjunto-29-aliquotas-2027",
+    "date": "2026-12-29",
     "impact": "alto",
     "segs": [
       "todos"
     ],
-    "esfera": "Judiciário",
-    "status": "Em tramitação",
-    "tipo": "STF",
-    "acao": "Manter apuração pelo regime atual até fevereiro/2027, usar o prazo para ajustar sistemas e acompanhar o referendo do Plenário.",
-    "fonte": "Agência Brasil (21/12/2026); InfoMoney e Migalhas (21/12/2026); página do STF não abriu (403)",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
-    "urlLabel": "Ver a notícia da Agência Brasil"
+    "title": "Ato Conjunto RFB/CGIBS nº 29 fixa as alíquotas de 2027: CBS de 10,4% e IBS de 0,1%",
+    "summary": "Com base na Resolução do Senado 61/2026, a CBS de 2027 é a referência de 10,5% menos 0,1 ponto (10,4%) e o IBS é de 0,05% estadual mais 0,05% municipal. O ato fixa ainda alíquotas agregadas dos regimes específicos, como 3,65% para loteamentos e locações de imóveis dos optantes e 2,08% ou 0,53% para incorporação no RET, e o redutor de 39,7% nas compras públicas.",
+    "acao": "Parametrizar 10,4% de CBS e 0,1% de IBS nos sistemas e conferir as alíquotas dos regimes específicos do imobiliário.",
+    "fonte": "CGIBS e Receita Federal (Ato Conjunto RFB/CGIBS nº 29, de 29/12/2026)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+    "urlLabel": "Abrir o Ato 29 no CGIBS"
+  },
+  {
+    "aba": "reforma",
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "id": "2026-12-29-ato-conjunto-28-pnct-fevereiro",
+    "date": "2026-12-29",
+    "impact": "medio",
+    "segs": [
+      "todos"
+    ],
+    "title": "Ato Conjunto nº 28 estende o PNCT a jan. e fev./2027 e cita o adiamento da cobrança para 01/03",
+    "summary": "O Ato 5/2026 (Programa Nacional de Conformidade Tributária) vale de 01/01 a 28/02/2027 enquanto durarem os efeitos da homologação do acordo nas ADIs 8.053 e 8.071, que adia de 01/01 para 01/03/2027 o início da cobrança do IBS e da CBS. O prazo para corrigir inconsistências comunicadas pelo Fisco passa a 28/02/2027.",
+    "acao": "Usar janeiro e fevereiro para testar emissão e apuração e corrigir até 28/02/2027 as inconsistências apontadas.",
+    "fonte": "CGIBS e Receita Federal (Ato Conjunto RFB/CGIBS nº 28, de 29/12/2026)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+    "urlLabel": "Abrir o Ato 28 no CGIBS"
+  },
+  {
+    "aba": "reforma",
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "id": "2026-12-23-ato-conjunto-27-locacoes-simples-marco",
+    "date": "2026-12-23",
+    "impact": "alto",
+    "segs": [
+      "imobiliario",
+      "holdings",
+      "simples",
+      "externos"
+    ],
+    "title": "Ato Conjunto nº 27 adia para 01/03/2027 os documentos fiscais de locações, condomínios e do Simples",
+    "summary": "Altera o Ato 4/2026: locações de bens móveis e imóveis, cobranças de condomínio e fornecimento de bens imateriais passam a exigir os documentos com IBS e CBS a partir de 01/03/2027. Para optantes do Simples fora do regime regular, a obrigatoriedade também começa em 01/03/2027.",
+    "acao": "Ajustar para 01/03/2027 o cronograma de emissão das locações das holdings e das empresas do Simples.",
+    "fonte": "CGIBS e Receita Federal (Ato Conjunto RFB/CGIBS nº 27, de 22/12/2026)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+    "urlLabel": "Abrir o Ato 27 no CGIBS"
+  },
+  {
+    "aba": "reforma",
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "id": "2026-12-23-atos-conjuntos-24-a-26",
+    "date": "2026-12-23",
+    "impact": "info",
+    "segs": [
+      "agro",
+      "imobiliario",
+      "holdings"
+    ],
+    "title": "Atos Conjuntos nº 24 a 26: habilitação na exportação, valor de mercado de imóveis e nafta",
+    "summary": "Ato 24: habilitação para suspensão de CBS e IBS nas vendas a comerciais exportadoras e de produtos agropecuários à indústria exportadora. Ato 25: limites para o valor de mercado de imóveis como base em locações e cessões não onerosas ou abaixo do mercado. Ato 26: suspensão na compra de nafta por centrais petroquímicas. Os arquivos dos Atos 25 e 26 no CGIBS têm nome de minuta.",
+    "acao": "Avaliar a habilitação do Ato 24 nas vendas de grãos e gado para exportação e o Ato 25 nas cessões de imóveis entre empresas do Grupo.",
+    "fonte": "CGIBS (página de atos conjuntos)",
+    "url": "https://www.cgibs.gov.br/atos-conjuntos",
+    "urlLabel": "Ver os atos no CGIBS"
   },
   {
     "id": "2026-12-21-cinco-atos-conjuntos-rfb-cgibs",
     "aba": "reforma",
-    "date": "2026-12-21",
-    "title": "Receita e CGIBS publicam 5 atos conjuntos: importação, incorporação, imóveis, carros PcD e seguros",
-    "summary": "Edição extra do DOU de 21/12 trouxe cinco atos conjuntos: base de cálculo na importação de bens, alocação de créditos em incorporação e parcelamento do solo, recálculo em vendas de imóveis, laudo de deficiência/TEA para alíquota zero em automóveis e base de cálculo em seguros. Números dos atos não localizados na notícia. Nova busca (30/12): página de atos conjuntos do gov.br não listou os números; segue sem confirmação oficial.",
+    "date": "2026-12-22",
+    "title": "Atos Conjuntos RFB/CGIBS nº 19 a 23: importação, incorporação, imóveis, carros PcD e seguros",
+    "summary": "Atos de 18/12/2026, publicados em edição extra do DOU: base de cálculo na importação de bens (19), alocação de créditos na incorporação e no parcelamento do solo (20), recálculo nas vendas de imóveis com valor estimado no redutor de ajuste (21), laudo de PcD/TEA para alíquota zero em automóveis (22) e base de cálculo em seguros (23).",
     "impact": "medio",
     "segs": [
       "imobiliario",
@@ -30,12 +89,30 @@
       "todos"
     ],
     "esfera": "Federal",
-    "status": "A confirmar",
+    "status": "Publicado",
     "tipo": "Ato conjunto",
-    "acao": "Conferir os textos no DOU e avaliar o impacto nas vendas de lotes/imóveis e nos créditos de CBS e IBS.",
-    "fonte": "O Povo (notícia de 22/12/2026)",
-    "url": "https://www.gov.br/receitafederal/pt-br",
-    "urlLabel": "Conferir em Receita Federal"
+    "acao": "Ler os Atos 20 e 21 e avaliar o efeito nos créditos e no recálculo das vendas de lotes e imóveis.",
+    "fonte": "CGIBS (página de atos conjuntos)",
+    "url": "https://www.cgibs.gov.br/atos-conjuntos",
+    "urlLabel": "Ver os atos no CGIBS"
+  },
+  {
+    "id": "2026-12-21-toffoli-homologa-acordo-marco-2027",
+    "aba": "reforma",
+    "date": "2026-12-21",
+    "title": "Toffoli homologa acordo que adia CBS, novo IBS e Imposto Seletivo para 1º/03/2027; Dino pede destaque",
+    "summary": "O ministro homologou em 21/12/2026 o acordo, com efeito imediato e ad referendum do Plenário: PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027 e a cobrança da CBS e do IBS começa em 01/03/2027. O Ato Conjunto 28, de 29/12, cita a decisão. Dino pediu destaque e o referendo recomeça no plenário presencial, sem data (depois do recesso).",
+    "impact": "alto",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Judiciário",
+    "status": "Publicado",
+    "tipo": "STF",
+    "acao": "Manter apuração pelo regime atual até fevereiro/2027, usar o prazo para ajustar sistemas e acompanhar o referendo do Plenário.",
+    "fonte": "Ato Conjunto RFB/CGIBS nº 28 (cita a decisão); Agência Brasil, InfoMoney e Migalhas (21/12/2026)",
+    "url": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+    "urlLabel": "Ver o Ato 28, que cita a decisão"
   },
   {
     "id": "2026-12-19-acordo-stf-adiamento-cbs-ibs-marco",
@@ -72,6 +149,25 @@
     "fonte": "STF, notícia de 18/12/2026 (lida na íntegra)",
     "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/",
     "urlLabel": "Ver a notícia do STF"
+  },
+  {
+    "aba": "reforma",
+    "esfera": "Federal",
+    "status": "Publicado",
+    "tipo": "Ato conjunto",
+    "id": "2026-12-17-atos-conjuntos-16-a-18",
+    "date": "2026-12-17",
+    "impact": "info",
+    "segs": [
+      "agro",
+      "frigorifico"
+    ],
+    "title": "Atos Conjuntos nº 16 a 18: consignação na exportação, drawback e Reporto",
+    "summary": "Atos de 15/12/2026, publicados em edição extra do DOU de 17/12: retorno de mercadoria exportada em consignação e não vendida (16), dispensa de habilitação para a suspensão de CBS e IBS no drawback suspensão (17) e transferência de bens do Reporto antes de cinco anos (18).",
+    "acao": "Conferir se alguma exportação do Grupo usa drawback ou consignação.",
+    "fonte": "CGIBS (página de atos conjuntos)",
+    "url": "https://www.cgibs.gov.br/atos-conjuntos",
+    "urlLabel": "Ver os atos no CGIBS"
   },
   {
     "id": "2026-12-16-ato-conjunto-15-prazo-saldo-cbs-ibs",
