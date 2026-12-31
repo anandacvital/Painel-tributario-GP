@@ -39,8 +39,8 @@
     "id": "2026-12-30-cgsn-200-simples-marco-2027",
     "aba": "reforma",
     "date": "2026-12-30",
-    "title": "Resolução CGSN 200/2026: mudanças do Simples pela reforma ficam para 1º/03/2027",
-    "summary": "O CGSN adiou para março de 2027 a cobrança de IBS e CBS no Simples, seguindo o acordo homologado no STF. Em janeiro e fevereiro valem as tabelas de 2026; o fim do regime de caixa e o sublimite único de R$ 3,6 milhões de ICMS/ISS continuam em janeiro.",
+    "title": "Resolução CGSN 200/2026 suspende, de 01/01 a 28/02/2027, as regras do Simples ligadas a IBS e CBS",
+    "summary": "O CGSN, em ato de 28/12, suspendeu os efeitos de dispositivos das Resoluções CGSN 186, 190, 196 e 199 de 2026, após a homologação do acordo nas ADIs 8.053 e 8.071. Valem as regras de 31/12/2026; seguem o fim do regime de caixa e o sublimite único. A data de publicação no DOU varia entre as fontes (29 ou 30/12); o texto oficial não foi aberto.",
     "impact": "alto",
     "segs": [
       "simples"
@@ -49,7 +49,7 @@
     "status": "Publicado",
     "tipo": "Resolução",
     "acao": "Contábil/Fiscal: manter apuração do Simples pelas tabelas de 2026 até fevereiro e preparar a passagem do regime de caixa para competência.",
-    "fonte": "Receita Federal, notícia de 30/12/2026 sobre a Resolução CGSN 200/2026",
+    "fonte": "Receita Federal (notícia de 30/12/2026); resumo do texto: Tax Prático",
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
     "urlLabel": "Notícia da Receita Federal"
   },
@@ -147,6 +147,25 @@
     "fonte": "CGIBS (página de atos conjuntos)",
     "url": "https://www.cgibs.gov.br/atos-conjuntos",
     "urlLabel": "Ver os atos no CGIBS"
+  },
+  {
+    "id": "2026-12-23-cnpj-tecnico-prazo-marco-2027",
+    "aba": "reforma",
+    "date": "2026-12-23",
+    "title": "CNPJ técnico: inscrição de pessoas físicas é adiada para 01/03/2027 (comunicado RFB/CGIBS)",
+    "summary": "Segundo a imprensa, comunicado conjunto da RFB e do CGIBS de 23/12 levou de 01/01 para 01/03/2027 a exigência do CNPJ técnico para pessoas físicas com atividade econômica, e a regularização cadastral fica aberta até 28/02/2027. A dispensa de produtor rural PF e transportador autônomo segue pelo Ato Conjunto 8/2026. Não achei o comunicado nem ato no DOU.",
+    "impact": "medio",
+    "segs": [
+      "agro",
+      "externos"
+    ],
+    "esfera": "Federal",
+    "status": "A confirmar",
+    "tipo": "Comunicado",
+    "acao": "Contábil/Fiscal: conferir se sócios ou prestadores pessoa física que emitem documentos fiscais já têm CNPJ técnico até 28/02/2027.",
+    "fonte": "Imprensa (Migalhas, Istoé Dinheiro, Agência Brasil); comunicado RFB/CGIBS de 23/12 não localizado",
+    "url": "https://www.cgibs.gov.br/",
+    "urlLabel": "Conferir em CGIBS"
   },
   {
     "id": "2026-12-21-cinco-atos-conjuntos-rfb-cgibs",
