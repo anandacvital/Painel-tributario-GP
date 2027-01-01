@@ -37,13 +37,13 @@
     },
     {
       "nome": "Ibovespa",
-      "valor": "168.225 pontos",
-      "ref": "fechamento de 29/12/2026 (+0,74%) · imprensa (Money Times, Metropoles, TradeMap); conferir na B3",
+      "valor": "168.104 pontos",
+      "ref": "fechamento de 30/12/2026 (−0,07%) · B3 (borainvestir.b3.com.br) e Metropoles",
       "url": "https://www.b3.com.br/"
     }
   ],
   "status": {
-    "lastRun": "31/12/2026 17:03",
-    "note": "Varredura da tarde: PTAX do dólar e do euro atualizadas para 31/12; Ibovespa sem fechamento confirmado de hoje (mantido); sem itens novos."
+    "lastRun": "01/01/2027 07:35",
+    "note": "1 item novo (IN RFB 2.356, a confirmar); pendentes sem mudança; sem atos novos no CGIBS; Ibovespa atualizado para 30/12."
   }
 }

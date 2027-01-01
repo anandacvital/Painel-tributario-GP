@@ -245,7 +245,7 @@
     "aba": "reforma",
     "date": "2026-12-21",
     "title": "Toffoli homologa acordo que adia CBS, novo IBS e Imposto Seletivo para 1º/03/2027; Dino pede destaque",
-    "summary": "O ministro homologou em 21/12/2026 o acordo, com efeito imediato e ad referendum do Plenário: PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027 e a cobrança da CBS e do IBS começa em 01/03/2027. O Ato Conjunto 28, de 29/12, cita a decisão. Dino pediu destaque e o referendo recomeça no plenário presencial, sem data (depois do recesso). Verificação (31/12): referendo do Plenário presencial segue sem julgamento e sem data.",
+    "summary": "O ministro homologou em 21/12/2026 o acordo, com efeito imediato e ad referendum do Plenário: PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027 e a cobrança da CBS e do IBS começa em 01/03/2027. O Ato Conjunto 28, de 29/12, cita a decisão. Dino pediu destaque e o referendo recomeça no plenário presencial, sem data (depois do recesso). Verificação (31/12): referendo do Plenário presencial segue sem julgamento e sem data. Verificação (01/01): referendo segue sem julgamento e sem data.",
     "impact": "alto",
     "segs": [
       "todos"
@@ -402,6 +402,24 @@
     "fonte": "Senado Federal, texto da Lei 15.588/2026 (lido)",
     "url": "https://legis.senado.leg.br/norma/44661902/publicacao/44668630",
     "urlLabel": "Ver a Lei 15.588/2026"
+  },
+  {
+    "id": "2026-12-16-in-rfb-2356-retencao-irrf-csll",
+    "aba": "outras",
+    "date": "2026-12-16",
+    "title": "IN RFB 2.356/2026 consolida retenção de IRRF e CSLL e tira PIS/Cofins da retenção em 2027",
+    "summary": "Segundo imprensa especializada, a instrução normativa saiu em edição extra do DOU de 16/12/2026, vale a partir de 01/01/2027 e reúne as regras de retenção na fonte de IR e CSLL. Em 2027 permanece a retenção de 1% de CSLL nas operações sujeitas; PIS e Cofins deixam de ser retidos. Texto oficial não conferido em fonte governamental.",
+    "impact": "medio",
+    "segs": [
+      "todos"
+    ],
+    "esfera": "Federal",
+    "status": "A confirmar",
+    "tipo": "Instrução normativa",
+    "acao": "Conferir o texto no DOU e ajustar no Fiscal o cálculo e o código de DARF das retenções a partir de janeiro/2027.",
+    "fonte": "Mix Vale (18/12/2026); Jornal Contábil; Trivium (texto oficial não aberto)",
+    "url": "https://www.gov.br/receitafederal/pt-br",
+    "urlLabel": "Conferir em Receita Federal"
   },
   {
     "id": "2026-12-14-ato-conjunto-12-documentos-fiscais",
@@ -745,7 +763,7 @@
     "aba": "reforma",
     "date": "2026-11-11",
     "title": "Receita anuncia projeto de lei complementar para a transição do recolhimento da CBS",
-    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação. Nova busca (22/12): segue sem número de projeto nem tramitação localizada. Nova busca (25/12): segue sem número de projeto nem tramitação localizada. Nova busca (30/12): segue sem número de projeto nem tramitação do PLP de transição da CBS na Câmara/Senado. Nova busca (31/12): segue sem número de projeto nem tramitação localizada.",
+    "summary": "Recolhimento inicial por estimativa, com ajuste no mês seguinte e acerto final em março, segundo a Migalhas; outras fontes divergem no prazo. Não encontrei o envio ao Congresso nem número de projeto. Depende de lei complementar. Em 16/12/2026 o CGIBS divulgou o Ato Conjunto RFB/CGIBS nº 15, que amplia por ato os prazos do saldo definitivo; envio do projeto ao Congresso segue sem confirmação. Nova busca (22/12): segue sem número de projeto nem tramitação localizada. Nova busca (25/12): segue sem número de projeto nem tramitação localizada. Nova busca (30/12): segue sem número de projeto nem tramitação do PLP de transição da CBS na Câmara/Senado. Nova busca (31/12): segue sem número de projeto nem tramitação localizada. Nova busca (01/01): segue sem número de projeto nem tramitação localizada.",
     "impact": "alto",
     "segs": [
       "todos"
@@ -781,7 +799,7 @@
     "aba": "reforma",
     "date": "2026-10-19",
     "title": "STF (Tema 1.348): imunidade de ITBI na integralização de capital com imóveis",
-    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado. Nova busca (22/12): fontes divergem sobre a publicação do acórdão (Machado Meyer diz não publicado; agregador lista como publicado, sem data); não confirmado no STF. Nova busca (25/12): coluna do Migalhas de 08/12 diz que o resultado foi proclamado e o acórdão não estava publicado; acórdão segue não confirmado no STF. Nova busca (30/12): fontes seguem divergentes sobre a publicação do acórdão; não confirmado no STF. Nova busca (31/12): fontes seguem divergentes sobre a publicação do acórdão; não confirmado no STF.",
+    "summary": "Segundo escritórios e imprensa, o plenário reconheceu a imunidade na integralização de capital, inclusive em empresa de atividade predominantemente imobiliária, limitada ao valor do capital social (a parte levada a reserva é tributável). Placar, tese, modulação e acórdão não foram conferidos em fonte oficial; as fontes divergem. Em nova busca (21/12), fontes seguem apontando 9 a 2 e sessão encerrada em 19/10, mas o acórdão não foi confirmado como publicado. Nova busca (22/12): fontes divergem sobre a publicação do acórdão (Machado Meyer diz não publicado; agregador lista como publicado, sem data); não confirmado no STF. Nova busca (25/12): coluna do Migalhas de 08/12 diz que o resultado foi proclamado e o acórdão não estava publicado; acórdão segue não confirmado no STF. Nova busca (30/12): fontes seguem divergentes sobre a publicação do acórdão; não confirmado no STF. Nova busca (31/12): fontes seguem divergentes sobre a publicação do acórdão; não confirmado no STF. Nova busca (01/01): fontes seguem divergentes sobre a publicação do acórdão; não confirmado no STF.",
     "impact": "info",
     "segs": [
       "holdings"
